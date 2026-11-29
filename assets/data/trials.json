@@ -1,6 +1,17 @@
 {
-  "generated": "2026-11-28T15:50:39+00:00",
+  "generated": "2026-11-29T15:52:50+00:00",
   "trials": [
+    {
+      "date": "2026-11-29",
+      "headline": "Annovis Bio Trial Advances After Safety Review - Wisevoter",
+      "source": "Wisevoter",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUDhEY25pcDNycC0zZEE2MGZFcTctTnRmNFk2SHlQN1NiZzlOUnh0aEtobGJ3TGhCQlY4Zkl3UkQyczNQOU1zeDRJMUR6ZnNYY2dZYlNtU3JqOHNiOXpna0p5NE5PMUc5OVV0dkk2OTNVMXc4b3RsRVRWcDVodlJ1MTI5MjZiQ2RoV2FFZw?oc=5",
+      "outcome": "Readout",
+      "phase": "",
+      "significance": "",
+      "target": "",
+      "moa": ""
+    },
     {
       "date": "2026-11-28",
       "headline": "Cognito’s Spectris Anti-Alzheimer Headset Misses Its Primary Endpoint in the 673-Patient HOPE Trial - Technology Org",
@@ -86,6 +97,17 @@
       "outcome": "Readout",
       "phase": "",
       "significance": "",
+      "target": "",
+      "moa": ""
+    },
+    {
+      "date": "2026-11-27",
+      "headline": "Weekly Buzz: RDNT, COGT Win FDA Nod; SNY Buys INSM; GSK, DWTX Hit Goals; RCUS Halts Phase 3 Trial - RTTNews",
+      "source": "RTTNews",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObTR3bXQwWEdoLWhlMUZQU3QwT1pOb3RraVVGNEN3MlpZMGp4YlBmVFdFN1h3R1NvVHhUd1dKSzFHcFJxaVNyV1pnNVMzM3ZNMHg4YnhLNjZ4VGprNlRtZzZEREttRHZ2NVZFQUVyeUNPVmpZaUp5czl1N0paU1pzUG92ektuZnNvSUlmc3RVZzYtS0dUS2NnMVNlcFZ0WnNYb2JWSS12aTJqdVFsM3NrbXd0TFRGc1dUaW1rMDY3OS05X1ZmbUJB?oc=5",
+      "outcome": "Failed",
+      "phase": "Phase 3",
+      "significance": "Missed primary",
       "target": "",
       "moa": ""
     },
@@ -1199,6 +1221,39 @@
       "significance": "",
       "target": "",
       "moa": "CAR-T / cell therapy"
+    },
+    {
+      "date": "2026-11-23",
+      "headline": "Kymera Eczema Pill KT-621 Cuts Skin Severity 72% Versus 27% on Placebo in Phase 2b Trial - Tech Times",
+      "source": "Tech Times",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNU3VfUzVsZlpqaG5KUDJsM3EzRzRaZENEQVVMMkdHeDhqUm1HS0xqclVkWmhlRm9CUGdtQ0RpcERjd0xKRTdHX0NOWUU0QndDakIyUXdzeEpEd21yZm9MTUpGcGpMemhBc1hYajFZZ3dCcW0ySnFmQzZ0TGlXOVdUdmhhODNJVW5uRGVId2htQXM5Um1wcjFwSFJ4b2ktOExIeFVrM181RG9tZ3l0VEZqczR2RjI3d0dHZk8zYnhsZlByNnNRclZWSHFfY09sMk92?oc=5",
+      "outcome": "Readout",
+      "phase": "Phase 2",
+      "significance": "",
+      "target": "",
+      "moa": ""
+    },
+    {
+      "date": "2026-11-23",
+      "headline": "European stocks edge higher on AI bounce and strong German PMI; Novartis flags Leqvio trial data - Seeking Alpha",
+      "source": "Seeking Alpha",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNN3NrM1lfTmJLVW9sUzM3Zk1YZ0dRTzVWQXE4eHRwak12T1JwVkhYSlZtSnBGbUhaVkQwRDNFWmpoZkRXVnQzZy1XY0lZMEJQZnZGeVlTVlNYa2c0aVhRS0cyVjJ2YjdXbWxweFNnRDh0R1lWTXJaNl9tbGZubkxfQ2xjQ3o0WjhTUm5BSXlWWVV1TXZ6eWZCMGllYVRpY2JiWDBRc0dtc3JBdWF5cFo2OGlfTEg1clpfMXdpMWJlSVY0aERvOERjcVJSQzBkdw?oc=5",
+      "outcome": "Readout",
+      "phase": "",
+      "significance": "",
+      "target": "",
+      "moa": ""
+    },
+    {
+      "date": "2026-11-23",
+      "headline": "Kymera Therapeutics Announces Positive BROADEN2 Phase 2b Trial Results for KT-621 in Atopic Dermatitis - Kalkine Media",
+      "source": "Kalkine Media",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNRVY2dlVQVXpkaUlMcmxIZ1dvcVNHYVZQUlVROXJBS0dkUHpYUTlzZ01mUGhaYVdiYmdVVXpxV0I3bnF2Q0NkdTVWRm1zU20yd2hKbGZ3Y21XU1RxUlprdHhBVHFEWldsY3liNUMyXzdoRWZIUy0zMm5kRlREU3JGR3hJREQ0MGYxeDQ1M1laSW9yX3I2UVRGeUN1bVVkU2p6UERGeDBra2ZyT0RKVTZwd2E4TGF2UHBPV1pQbzZJSmJNeGFCcDc0eGVHTUNVR2M2b3JCZ3RnZWs1WExDdk93b2g3SQ?oc=5",
+      "outcome": "Readout",
+      "phase": "Phase 2",
+      "significance": "",
+      "target": "",
+      "moa": ""
     },
     {
       "date": "2026-11-22",
@@ -2690,61 +2745,6 @@
       "headline": "Helus Pharma Announces Scheduled Presentation of Phase 3 APPROACH Topline Results - TipRanks",
       "source": "TipRanks",
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOVlpCaVlydGd5eW9DYzJfQmFtZlVmVkRpN3doTGlSRThWeDJzSkx3QU83NmlWVC11a1R6Wkh3X3FjVjNNOHl3N29oUnNMN24tQi12aFRsR3pxdFl6VC1HaWNWS3MySDhXcmRtdWZFYTh1SEI1Q2hLOTFDMmw0X3pRaV9QQkFIdlRMYzREZTJqVkF6cldWakZTRlNEbXFVUTl4OFZPMzFCNE5NRl9lZkxLQW5hYTFqSVZQcExXOHc2WDhnQXFWV0VCM25ybmVkQQ?oc=5",
-      "outcome": "Readout",
-      "phase": "Phase 3",
-      "significance": "",
-      "target": "",
-      "moa": ""
-    },
-    {
-      "date": "2026-11-16",
-      "headline": "Helus Pharma Announces Positive Topline Results from Phase 3 APPROACH Study evaluating HLP003 as Adjunctive Treatment in Major Depressive Disorder - Mon, 11/16/2026 - 07:00 - Helus Pharma",
-      "source": "Helus Pharma",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQ01iU0hwWWU0cjcxQlo2WmVqWU13WC1OME42LXY2N3RqOXd0RDFLY3gybnhhNkJSbkM4T1hQNUtZOUtmN1ZVb1J0R3FuZTV0OEJlUjlRYzBRb0NzQ1cwSlA5QTk3ZU1ZMlVQVFg0VWpheHBGMFpYcGswZWVxbTdJejFKeU40a0FqdHZwSU5ENzROcmIyYWxLYThUMEEwNXJZa0pmSFgwZVdrNXpyNmhYODVsTGxUTkN1Wno4UQ?oc=5",
-      "outcome": "Success",
-      "phase": "Phase 3",
-      "significance": "Met primary",
-      "target": "",
-      "moa": ""
-    },
-    {
-      "date": "2026-11-16",
-      "headline": "CG Oncology Announces Positive Phase 3 PIVOT-006 Topline Results for Cretostimogene in Intermediate-Risk and High-Grade Ta NMIBC - Quiver Quantitative",
-      "source": "Quiver Quantitative",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPaF9od2JrcHh1Z3dRZ21QNGx1bFItT2Y4MkNmejNCcWxWNDJCamdBeWVWdExUZ0FERmIxSHp3emhkQXU4UUl5MDZ3VWJfU3dYd3M0UEtQbi04TXN4aHZOR0VMcUU2ZHIxOElTUjdfRlZBQWNNejl1VEJwdGVXMjJEM2piUmZuNnQwSGhHeW9ZcVo1UGFlaHdXZEVrNGF1Q20xMzBiVXp6Vk9tZXBtajlfdWpuUHlJeEl3c0hvTHpfd3hWRGlMVTluaXliMzRaOThJNDM5VnlTTXhiellVZENCSVdNN3RIVHNMZ0VXSHdYbHRlaUk?oc=5",
-      "outcome": "Readout",
-      "phase": "Phase 3",
-      "significance": "",
-      "target": "",
-      "moa": ""
-    },
-    {
-      "date": "2026-11-16",
-      "headline": "PIVOT-006 Phase 3 Registrational Trial Demonstrates... - Howl.Link",
-      "source": "Howl.Link",
-      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE04Y1M2LVNmTW9VSjl0Y0tjRkhoTjU0bTFTYkllYVNoQmR4a2JzV2lfVDA4RklFU0ZCX0dR?oc=5",
-      "outcome": "Readout",
-      "phase": "Phase 3",
-      "significance": "",
-      "target": "",
-      "moa": ""
-    },
-    {
-      "date": "2026-11-16",
-      "headline": "CG Oncology Reports Positive Phase 3 Bladder Cancer Trial Results - TipRanks",
-      "source": "TipRanks",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNS1N5TlBfaEc4MllRb091LTVuODVTWkNKekxoQkZ1dUU1QlFQREhHZlAtTDhiZHhUZ1F2RTE3RXc5OVQ0eUlCWXdTOUxtQzRrZloxY2d1SFhCaWJ4clFpaC1ZNURUN0hORW54cFA3NzFGN3Q3bGVYaVI1UnVSSHlSQW5fX2F6WTU4ZEFkc3hGckZoOXc5VFE0dWpIMklGb2QyZjFtbVRmV3hLcEp3bkRFWTdQTElSY3R4?oc=5",
-      "outcome": "Readout",
-      "phase": "Phase 3",
-      "significance": "",
-      "target": "",
-      "moa": ""
-    },
-    {
-      "date": "2026-11-16",
-      "headline": "Helus Pharma Reports Positive Phase 3 HLP003 Results in Depression Study - TipRanks",
-      "source": "TipRanks",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOElMQkV3Q3FpSGpHWHdVSk1tX051ZUlMc21hLVZhUkxwN3dxNUVRZmV5MEM5dFF4LXprNjBJY0MwNjNyd29ENWZUMEdQdGRnMVZkNnBGWU1KaGhPUm1ZOFpNX1pFYUtQeWpqQWkxeXRfQWZkWXJDU0diYUhGeUVmbWpYd0NnalF0WlE5ZG1peUtpb3NocFc4TGZfdkN0dGxzSVZvOXdRSGxiREMtZUtnNkRCMHVibjhRNXJncU1MQ3ZCdw?oc=5",
       "outcome": "Readout",
       "phase": "Phase 3",
       "significance": "",
