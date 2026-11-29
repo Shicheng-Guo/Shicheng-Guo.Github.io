@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28T15:27:09+00:00",
+  "generated": "2026-11-29T15:28:39+00:00",
   "deals": [
     {
       "date": "2026-11-27",
@@ -90,6 +90,28 @@
       "stage": ""
     },
     {
+      "date": "2026-11-27",
+      "headline": "Alivus Life Sciences Completes 76% IQGEN-X Pharma Stake Purchase - Multibagg AI",
+      "source": "Multibagg AI",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZzJLT2xwNlR4b0xETlNlcy02WEpYWjdqaFIydEZOdTJCR1RMVWxpMWxVZHJMUmxXR0t0aFFwU3V0YnpZU2k0a203R29lMVRhWXc3TkVreWR1NEx5TllOOFpfYlc4OFBZb3dwcm1OamU3MEJwYndXMmhYamtUNVEwelZkSThjNWhKcDVsTF94dkRNY1RvR3dpZG83amxXbW55ck9hdzR4dEs0dGtNWXc?oc=5",
+      "type": "Deal",
+      "value": "",
+      "area": "",
+      "modality": "",
+      "stage": ""
+    },
+    {
+      "date": "2026-11-27",
+      "headline": "Advanced Enzyme Technologies Completes JC Biotech Buyout - Multibagg AI",
+      "source": "Multibagg AI",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQmp3TWY4T0VyUGFuVkpnOTRlZS01UEY1dUFtSl9uTVR6QXhpY3JzRWl3VllTYUs2bzlOZ1lsSlcydk92M2I4Z0w0M0hkNzN4MXZ2Y3EyRnhubVhtQzBWUEdCLUVuTEdOM2NJWUV0UThLYXF4YktDZlJhcWNfUGt0Mk0yTkJNLU4xLU9oQXZiOFVCNHFnQ0d1MHhiUnF5MUZsdkVVMnYtSzd2Zw?oc=5",
+      "type": "M&A",
+      "value": "",
+      "area": "",
+      "modality": "",
+      "stage": ""
+    },
+    {
       "date": "2026-11-26",
       "headline": "Bayer Signs $3.25 Billion Cancer Drug Deal with Hansoh - Voice of Healthcare",
       "source": "Voice of Healthcare",
@@ -141,6 +163,17 @@
       "type": "Licensing",
       "value": "",
       "area": "Oncology",
+      "modality": "",
+      "stage": ""
+    },
+    {
+      "date": "2026-11-25",
+      "headline": "Bacil Pharma Limited Signs MOU for ₹12.50 Crore R&D Site - Multibagg AI",
+      "source": "Multibagg AI",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQmViMzBNM0lPN3lwM3ItdXNxNnRXYVRLRmVtNlVQd1pZa2QwV3NYeVdrQUZSanItTkFYc1VFUEVZOTJ3ano5LWE4T1FjZ1Q5aDlqbXdOT3ptYjRnUUZqVHYzM29XRURfNmhtUktDUmJ2SkN2QWE2SE5ZbnA5cHZILW5kS2lrLWhaUjl0aGxuLURNS0E1RGJyWUhmeTNfY0RMUzBB?oc=5",
+      "type": "Deal",
+      "value": "",
+      "area": "",
       "modality": "",
       "stage": ""
     },
@@ -2715,39 +2748,6 @@
       "type": "Licensing",
       "value": "",
       "area": "",
-      "modality": "",
-      "stage": ""
-    },
-    {
-      "date": "2026-10-11",
-      "headline": "Avalon Pharma Signs Licensing Agreement with Pharmaceutical Development and Manufacturing Company - صحيفة مال",
-      "source": "صحيفة مال",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9jVUFFeWgzSVppMG1HX19fbmJrcGpTTnF0YzFIU0d5UUNFYUdSalg4cVhkTEREVVJjWC1OendjT0pRbEprOFpkNG9FazhOMmlUNzJyVE1vM09TMmNaNFRGc1ltN0ZBNm10SHk4?oc=5",
-      "type": "Licensing",
-      "value": "",
-      "area": "",
-      "modality": "",
-      "stage": ""
-    },
-    {
-      "date": "2026-10-09",
-      "headline": "Chai Discovery signs GSK deal to make biologics with AI",
-      "source": "",
-      "link": "https://endpoints.news/chai-discovery-signs-gsk-deal-to-make-biologics-with-ai/",
-      "type": "Deal",
-      "value": "",
-      "area": "",
-      "modality": "",
-      "stage": ""
-    },
-    {
-      "date": "2026-10-08",
-      "headline": "argenx's Forte acquisition delivers coeliac trial win - pharmaphorum",
-      "source": "pharmaphorum",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZTBIbE90MGE4MWFzNEJHZW9CWGpsaWl4SHJPZnZoYmdZMVA2cDNSRHVzNDYwMU9TSjhDeFVGQ203SlJXNnN4YzVZOGtSZEcycGRaOGVibmFlNXVLTkNxSEVvV3NxWEhzVEdnOWMwWnV1emY0ZEE3SUpEekF6a3FzQ1dXSEpUN0hTQ1E?oc=5",
-      "type": "M&A",
-      "value": "",
-      "area": "Hepatology",
       "modality": "",
       "stage": ""
     }
