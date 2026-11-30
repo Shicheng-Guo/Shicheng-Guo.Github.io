@@ -1,6 +1,293 @@
 {
-  "generated": "2026-11-29T16:11:05+00:00",
+  "generated": "2026-11-30T20:09:27+00:00",
   "items": [
+    {
+      "date": "2026-11-30",
+      "headline": "Chemistry raises $500 million second fund to back physical AI, robotics, and drug discovery - Fortune",
+      "source": "Fortune",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSWU0cTRJRUNsZWc1TUpUUWNIR3dEOEhnVUduSkNzMnVhd1dtY0Iya2YzTWc4N20xcjdxVmdHNnJ1RTkydzRlWmVkMEtCNHNSRmRjTk1QWGRxbGZhQkd0OXpTYy15aXYxc2xJNVgtRmk5VHpuaDlJNVotTEJqdW82OHNnd2plSnRrYktEYS1IOUFQbUJtT1lMcHB4RFNUTXJUMEF3eDdHRm5aUDNTUzdfalVkNA?oc=5",
+      "category": "Funding/Deal"
+    },
+    {
+      "date": "2026-11-30",
+      "headline": "Enamine and NamuICT Sign MoU on AI-Guided Drug Discovery - The Des Moines Register",
+      "source": "The Des Moines Register",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOT0ZVZ0ZnNDFmNHF3RWFwbk1JWXU2UV9PTERyY1N6bDBEX1Q3VjZjT1VQbzVrY1NNcG1feTdOaUNsb3MyYWVZaWNTVEpMNTc1TG1iblBRbjNVdlZSclNqRkpvV3NNc3lxWkp2MlVGekRZVWQxOHRJcTNITWd5ZlNHaV9JNzBOS1lxVGNOSlpmNTRlSVNHT0lWbnEtWjBmTGdKZkpMa3lpcTRkckx4S1pPVUJhTU9rUlNDVHc?oc=5",
+      "category": "Research"
+    },
+    {
+      "date": "2026-11-30",
+      "headline": "Competitions Give AI Drug Discovery a Reality Check - The Scientist",
+      "source": "The Scientist",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPc28xdm5zOXo5dHRhSUFuVlVLNkI5WEVHMk1BZzlxaG1TS2lhMXVMcFJwYmdkc24xbXo0bkg0MExpUk5KcGJCNXZQNERoQWZLb1BBWkxKUW5GTENQckExNnF1RktaRnRsRVJEb2dNVmlpME92LW9veE1fVDdRYlB1ZHdMMnhBWWNSMDVGMk00Nlg?oc=5",
+      "category": "Research"
+    },
+    {
+      "date": "2026-11-30",
+      "headline": "Enamine and NamuICT Sign MoU on AI-Guided Drug Discovery - The Courier-Journal",
+      "source": "The Courier-Journal",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZVdwZ3lnZ3RqX0RVMWZRTzl2YWx5TS1FZFdvTVAzam9CVExjaVhMTnBRQ3VjeXh0NGhJdm5MVzV0d0liM3RnVlFpdDlfWkc5NWx5dUo5bWJWMnVEM244TUxmRWVuOGVldFFWb2NoVzc2cUpXb2RLVG1QXzNENlo2NFpncXBMdm5jVzhZRnhuY3FOTGo3bUkyc3dQNHhENFRhVnFEYUhnRWNWcFF1VkRTTU1MZDRiV1k?oc=5",
+      "category": "Research"
+    },
+    {
+      "date": "2026-11-30",
+      "headline": "AWS previews Quick AI plugins to vet biomarkers and drug targets - R&D World",
+      "source": "R&D World",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQTdpYjMzcnEzQWdUa1QwdnJyM1A0WC1WQzF1QlZhWW41bHlVaEpJT2FnNnRULVFYTHlBNGdiWU85U1pMMzY2bDJJTTFmN1hzZjFCbFpuZHQ1U3dYQzlOd2xLSzJJTVRFMGZNVG03X2w2V1huZFRUUHp0SWRnSk1jUTBzT2ZoZzZSYkhKRA?oc=5",
+      "category": "News"
+    },
+    {
+      "date": "2026-11-30",
+      "headline": "Absci (NASDAQ:ABSI): Can Generative AI Make A Difference In Drug Discovery? This Company Is Seeking To Find Out! - Stocks Down Under",
+      "source": "Stocks Down Under",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE11NzBvZ055ZkUzQS1zNncxaWNPTzhtWGZZNWpyblhveDNXaVMydzZOUUkxSS1rcGdnWFRqNnMyMVBBdWNYZUpDcnVSU09IN3loRkM4c0thdkU?oc=5",
+      "category": "Research"
+    },
+    {
+      "date": "2026-11-30",
+      "headline": "Exclusive: New AI-driven chemistry discovery points the way to ‘alien science’ - TechCrunch",
+      "source": "TechCrunch",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeEpadWh2Q0tqR3pTWk82QTF6cXlSUEVtc3oyLThkQUZDYzBISEs0TUl0U0ZqN2Z6M2xXR1pjcTh2ZUZOZUVZNVpNa2xVaXdiZVh0VFg5R24tOS1VUEVMLVp6am1SamxBWEpwWk5sQ1owcE1fd2lfWEVfOVd3aVdrX1dIdnJlUXVuZGVTOEtFclFpMHVteVBKUjVUTnk3cnQ5dHc?oc=5",
+      "category": "Research"
+    },
+    {
+      "date": "2026-11-30",
+      "headline": "XJTLU opens Centre of Excellence for AI-native drug discovery - EIN Presswire",
+      "source": "EIN Presswire",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQM1dxQ2NoYkJRUG5qRGZiUUlTNElPVlgxU1JXRFZmcXVJUkhISkh0b3VaSDAycUs5blF2c1dRbWtJWmRXM2JvVm5USWQwbFVLeEJ4X19LWTI0WUV6VUl5aEVIRG4tdkItbUV2emtuRHVubjlyRHF1UnhFSzEySl81ck11aTZrdzJhWk1WMDh6V3U1WUw3YUJXeGFwN1FjdVY2X2JyUWh4M2JVN1VZ?oc=5",
+      "category": "Research"
+    },
+    {
+      "date": "2026-11-30",
+      "headline": "Chemistry raises $500M second fund for physical AI, robotics, and drug discovery - Dealroom",
+      "source": "Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcHJBa1VCYUFsOTR1TkF4dS1zTURlajNNWkM3ZDc3WGl2S2Mtdzl2MTlPcFh2Rm80MGdPcTdwd1phLWR4d1JldzY5UHVWUHJQMjlYQnBsQ1Bfa3VCR1dwcVJ1bzFjQmdNeHRiN2QyNlhEQ3psTk9fX20wMmZPMzV2X2Y1LUItQ2dreU0zaDdTZko4R3hZdFFZWXZhWHdoLVlhS1hiaUV5Q1otTE4wWm0zbQ?oc=5",
+      "category": "Funding/Deal"
+    },
+    {
+      "date": "2026-11-30",
+      "headline": "AI Drug Candidates Show Steep Drop In Clinical Trial Success - Dataconomy",
+      "source": "Dataconomy",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdG9LcV9SNHJZWTlIWGNMUUJZZnlGNWJld1VpdGt3N2Z4N21rMHNXQU9qcnB5eENsQnRZbHVLQWIwN3Y4YWhwNmJfQ0tyUkc0Qm4xZnR4ajRRbmxHS3Z0eGt3MEtpS0VkR1pLUGtjMl9pRTRnX0szenBtdGpjb2x4dmQ2YWIzZVJKcTNqSnJpZjFLdnJYQjZqZEJ1SQ?oc=5",
+      "category": "News"
+    },
+    {
+      "date": "2026-11-30",
+      "headline": "Boltz Raises $110 Million To Expand Its AI Platform For Drug Discovery - Pulse 2.0",
+      "source": "Pulse 2.0",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbEk1OE9CRWRyUE1UTjFvLWxSRVFoMnowU1cxVDRlOU9CaTZiaFl4WHdMd0ZFczRKWnpyNmd3ekN4TmZ3emVjVWIyYm1XcGpDWFd0cUQxUENpb3l4NjRNQ251MjNwUHVsNXZ2NGFjeWR1OVlNZFl0bk9HOXhHcU9JbXJIbzFxUmRKSEtuenYzZDVxaVE?oc=5",
+      "category": "Funding/Deal"
+    },
+    {
+      "date": "2026-11-30",
+      "headline": "Oncocross launches AI drug development business, targeting ADCs and siRNA with Anthropic technology - 머니투데이",
+      "source": "머니투데이",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14WEpMOGdLaXNUcWEzOGc2eU0wTzRQVVZlcGU2R1RwanNuSW1kc01DaVpfTHJfUExUaEFwUEs3UGZfQ284RjdvaXIweVE0dnIwbXQ4VGNLVVJ1bmhTY0JGckNfb2U3d1ZXNldqdkhB?oc=5",
+      "category": "Product"
+    },
+    {
+      "date": "2026-11-30",
+      "headline": "Chemistry Raises $500 Million Fund for Physical AI and Drug Discovery - www.tokenpost.com",
+      "source": "www.tokenpost.com",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE14YmlFOEk1T3dUMVUtcDNiRWFKRG54RV8xZnpFUjVQbjFXNWRZZ3BuMEVERmRtUXRuaGlhS2VIZnlxYzJ2b3A2RjEwYzg1bTUzOWVhenpRNk8?oc=5",
+      "category": "Funding/Deal"
+    },
+    {
+      "date": "2026-11-30",
+      "headline": "Enamine, NamuICT Partner on AI Drug Discovery - Wisevoter",
+      "source": "Wisevoter",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONzZudlRMUkVhRHBxS2d4bVh6OEFXZy1Nb0t5amd4Mmo1bVVXNldmX1VUZmNwWHYwRk9xZ09GRWZZWjRqQldvUHhFNENoM1RBN184ZTdvOVFGenBWOElNLXgya1RRUllaLUFCMjc2Q2F0VW5WZndLMTB6WXNEbmZ0RkVlcnRuYnVkc0ZMXw?oc=5",
+      "category": "Research"
+    },
+    {
+      "date": "2026-11-30",
+      "headline": "LNPsolution to showcase no-code AI drug discovery platform Smartbench.bio at CES 2027 - openPR.com",
+      "source": "openPR.com",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYjdWZDFjak8zcTM0N1VpZWItN29hR1NPV1Q4aUhfYXhVMkRzM2hoTnNFN0FhQmowTC16WnJXbGdqSDVISV90aWd3ZGFwZUZ3UTJaNkkzbHRBNlFKQzFMRkFzMm5PYkxabVphTV9QU0xTcXFFQWVaVEpkUW9QTVVxeDhNWU9mQmdNbXVzQkg2d0xYR3p4OFFsQWt3?oc=5",
+      "category": "Research"
+    },
+    {
+      "date": "2026-11-30",
+      "headline": "Biology is outsmarting investors betting billions on AI drugs - Livemint",
+      "source": "Livemint",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVzFDMGgzaHVpdmtCbzVyTFhxZTNKOUVqb1dUUnJORnR3eW5jY2k2YXFackRnU2VQZjFYTVNrNXEzQTNXTTZoNVBOXzhfYjB2THFUcHEzM0VSSUlBVDYwUF8wX2Rkem85SUhfcWN5b25tT0tkTm9RZ040dS1MSzRTU19iOGVlN0VDY2F1OFd2YldWVDR5QndhM25ybTduY3JTSkFKY1BETU92VTJoZGc?oc=5",
+      "category": "Funding/Deal"
+    },
+    {
+      "date": "2026-11-30",
+      "headline": "Anthropic wants biotech companies' drug data to train AI, but startups fear creating a powerful new rival - Business Upturn",
+      "source": "Business Upturn",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNdVo1djlWZ0RqbzhvWmxTVGhzYVYtYXJGSVI4X2djNTZoTFRHMm50X0NNdXZIb0tLY0ltSmxtWDkxU3BRcHNFbmF4WU5GeURQV05KakM0b3FvTzNYRDFITnNpZ2F0b2owSjRaNURDZ0RZZFhKWjlUT0FEbm1wNkIyOUpoYktZMnRMS2lNZWxYYUJ3OUxqdVFma000QldKTkFsUVNMOUY2RktoNVhBcktkTjNNTXViV0VSaWdPb3ZReVVFeTVZeUU4WXhPWGlFNTlTaFg0VnhpQW1aQ1NsZ0RadlNWcy1ObFhQ?oc=5",
+      "category": "News"
+    },
+    {
+      "date": "2026-11-30",
+      "headline": "AI in life sciences: Why pilots stall and how to turn experiments into impact - Fierce Pharma",
+      "source": "Fierce Pharma",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdms5VmVJczhlUnh2R1FVMVJRM3RxbHpsRWx5Z2tqUUw1M3ZPLTRjcHdwSExRZU9BcG1XOG15RnNfa0tOZGxGWGZPM0doZnFZclp4LXI2aWVoc0laMFI2OGc1ZXJaX0pDOV9yUzZubXN4UmZ5ajRFUGZ3RndaWEpMS0dQeG5tNDJtOWFQZW9TQTRMQUQxZExqMTFSaVZkLVRmSXFmd19fTQ?oc=5",
+      "category": "Opinion"
+    },
+    {
+      "date": "2026-11-30",
+      "headline": "The Human Role In An AI-Dominated Pharma Landscape - Bioprocess Online",
+      "source": "Bioprocess Online",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcVFraklUTjRLTmF4c0RfTlIwNHBiQnBVVVZYMVU3X2hiVzF1Zzc2R2c1LXFYd2c3eFkxRWp6MHlLQzhTdGVyVlVILW1nT0JiRzBhNVlDRlBFNzNySS12SzVfWGNneDdjcVk1MkV3ZllkSmozMXZOSVc0VVhoblFEdGY4UWJPOGtRdkpWdjFsaXVsNk1kNW9Z?oc=5",
+      "category": "News"
+    },
+    {
+      "date": "2026-11-30",
+      "headline": "Beyond Speed: How AI Can Assist in the Decision-Making Process - PharmExec.com",
+      "source": "PharmExec.com",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNGluV0tTU2NTbWNQbjlBQVpQbE1JV1FaNklEYTRUcVpxZWNwQ2hacl9IWU9ZMlg1WVp1bDJZUGZ1eE4tQ2hkOFRHa0ZEVFdFQW1OdEMyYmo2dG9QaVo3bTQyY2lBM19ZcFl3R0huZ2hUWk8xUTQ1Uk56c0ZqSUFlTXlfcFdBVzFEOW43NnV0RXI1XzNJQkdJ?oc=5",
+      "category": "Opinion"
+    },
+    {
+      "date": "2026-11-30",
+      "headline": "HEALWELL AI Provides Corporate Update Highlighting Six New Global Pharma Programs as Its AI Technology Gains Commercial Traction - TradingView",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQbUdSV0o5ZzJiVjQzS1VFTGNPTnR0Yk53OERjZGRmVndWU0lMd2xpTTY2YWJqcm12Ykx6ZVdsSC15X0I4bXRjYzV6eXpvd29UVjhEZjRaRUx4ZVRlLVNuUG5Kdkk0M21xQmJOU3JoSG1ZWjBYSV9RTjJGbGtaSlRzOVJWd2JIWHNWQzI1VVJodV9nNVRwSkxYYlBYclRKdENEYXdjcVBmb24wcnlLd094eHpybVhqLXF3UjlKMW9NWDB5LXR3cTBLSTBSeHRfWVBkNDZGcWJxUjJuNTcyb3hkT3VLTkRaamZYUWJXQjNqS18wM2hXLWJXRDY2ZUJEYW9yM3NRY19obWlNT2lzbmFTa0p4SHZYdnJkWjVF?oc=5",
+      "category": "News"
+    },
+    {
+      "date": "2026-11-30",
+      "headline": "AI in Clinical Trials Market to Hit USD 77.30 Billion by 2034, Driven by AI-Powered Drug Development and a 39.14% CAGR | Fortune Business Insights™ - PR Newswire UK",
+      "source": "PR Newswire UK",
+      "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNcHptdWktUVNocXpVUkhRd0xFaTBEWVg1UldZcHIzamxjZnVrRnprTTlVT3hUUGtJV3Z1UFExV0pNMkhNU1FTMWkyOS1VTnE0MmRKQ1QxUjAtbFJEeVA5eWIyUkt1N1VNZVBFY2VLZjJGZzBROVdmZFktTWhoTW1GamdRX1RORzJJTm9zQmFkLXg1ODNSblN1QlF2eno3ZVVnRFk4NkV1WFRKS0luNGMxVGVTbWl1dzFYSl94Z2pyUVY2cWFKTThqRWhUY1B3azJYVFFRNWVrM3YxbjFXNTZrSmJEcDRzUXRIWHdtc01UaGV6aHY4ZkVRTE5ydm5RQlhLZkhsODk2a1JERWVrdVFQYVlxWnBONnQ3NzBCRVhZRWlaakNrZVdFZWF3?oc=5",
+      "category": "Funding/Deal"
+    },
+    {
+      "date": "2026-11-30",
+      "headline": "Pharmaceutical industry innovates training under pressure on human resources and artificial intelligence - Laodong.vn",
+      "source": "Laodong.vn",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQR2hWX2xLYW90aE83NWtmQlp6M1lUTXlQbGFJSk9LRnlSWVdJcFJkUlFVZXk5V3FxZ1dGZktZdWxPZ0NUWFk5LTM2Zjd6d2tuZHhNTzRJXzFFN1BGWi03dFE4NXZwelVhWDVzRkVrQmx4Y1BXTGtiS1N6OGpmM2RuQTFQcVBGS2JkYnNjLTh5QzJ6OUdfMzhaRUFJOFBLdGpuamJHT2gydllrOVJRNUxnY0xDT2J3R1g3SnhV?oc=5",
+      "category": "News"
+    },
+    {
+      "date": "2026-11-30",
+      "headline": "HEALWELL AI Update Highlights Six New Pharma Programs and Six Health-System Contract Renewals - TipRanks",
+      "source": "TipRanks",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOclVCLU1nWjNkTXJTamRSLVdJU3lfYjlLV0pqbnRMcmNCazdnXzA2UjBoRDdkQUdzaEpmYk9GelZjUElQd1EwWGVBdVd0RzNtNUk2Nk5DdkpMWUdybXg4UjFia0tGSlVhSXVPT0tjdmgtY2pXVEtIeV9BbDJPSV8zZ3pPcFd1NExFem9jcTRuZGc4UklyWFJwWmNCLWhBSmFJU1Q0U3I5XzFSbjlDLUFubWVnWm1WTUZwMExrNHJyeWV3RVJHQUpFN2FjRXV3LU5uX01YRDZKcE45eXRSYnc?oc=5",
+      "category": "News"
+    },
+    {
+      "date": "2026-11-30",
+      "headline": "Putting machine learning to use in drug discovery: How to build a Virtual Assay - Pharmaceutical Technology",
+      "source": "Pharmaceutical Technology",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOalBmU21Rd1BEM2VObFBxZ3hCaWpmQWFBMWNXTWY0b2RGbzBVVFpYT2pGZkZuaFRpcXRkVGYxcjJhTXVkTGpZRmJqTUc4elRjSWFwYmRnVXZUemNBS3BQQXJSVHVWQ0RJN2psdkVJVWpROWVhVUR4VFZxQUFDTWg2ZXZ5LWFYRnN5eEdxX2hETzd2TER4OFlZUWIxczgyeGVNSGQ1SHZVaDU4Ym5pcmxiSURGV3BOXzZrR0UxVWNBNUVINDVzbUpyYTdyRQ?oc=5",
+      "category": "Opinion"
+    },
+    {
+      "date": "2026-11-30",
+      "headline": "AI in Clinical Study Design: What Sponsors Need to Know About LLMs, Data, and Decision Support - Applied Clinical Trials Online",
+      "source": "Applied Clinical Trials Online",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRnBPRGxYRmFwRjRfUXQtR2lJdW5vX29Deml4b3ZNZkEwSFVjSDN3VGxYRERIWkJpZnVWR2NfVDZfOXdMWEFyWU1LUkdoVWprQUNDSjA2WHNCYW93Mk9oaWd4a2dUTlR0WGVtMmlIN2JoRXVsaTdxZHlNUzdfcE91Uld3U0NLdmxRTGlUYThZYlF0MDM1dTR4My1ORXZvOW5WblhPY05pcnFaZkVKRmFBM1FjWnNLZHozUEFqRTB0b0taYlJOckdFYg?oc=5",
+      "category": "Opinion"
+    },
+    {
+      "date": "2026-11-30",
+      "headline": "AI in Clinical Trials Market to Hit USD 77.30 Billion by 2034, Driven by AI-Powered Drug Development and a 39.14% CAGR | Fortune Business Insights™ - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTExUcGlrUWo1N3dQeUgyUndHUFIwSmxwNzhUVHR4bmxQcW9jYjlJUjBBQWdNbUsyVXRDcHVkZmhCbk5SZmdZRTBpQjUtclNvdmZ0NjBnLW1LSXZLZ2tPYVFzMmdkalhHd21hak5EeFdscER0MUFRUzlkSlBHRGhrRVp1SUZ1UzBXTkt3TmlSdk5HT2p3?oc=5",
+      "category": "Funding/Deal"
+    },
+    {
+      "date": "2026-11-30",
+      "headline": "The Nail in the Coffin of SDV and Unlocking AI’s Potential - The Clinical Trial Vanguard",
+      "source": "The Clinical Trial Vanguard",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWHdZeXNlT0VkY2R0eUdLOS1xdDFZS0NBV3VDYTctcEdoUC1GMkI5VkZvc1VSVXcxV2NZRm9RQWVYRGxjRW5EV3lQX0duUzl2dlprRGdnZG9tVC1iTVFWUlFPVmxySTBNWE1RckxLei1DMHZIcEF6a2Z4R3BfYVJTN1N3ZVlVUHJHZThUUGF2TzN0eURucERWanYtS25wSmRORVg5ck5GMXQwaUVRc3piT0NtQzdCMTQ?oc=5",
+      "category": "News"
+    },
+    {
+      "date": "2026-11-30",
+      "headline": "NHS brings open-weight AI into clinical trials - Computing UK",
+      "source": "Computing UK",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcDF3c0NVUk45Y3oxSTlQYzJhbXZTaWwzM2JQWGtVVS1UcnFEcG5yY0NFb3dGQXViQ1VpVW1oQ2NJd2JrOWttN2lEQWNGRlpqNVdhQkoyVkg2LVRHRW82S2lZWjB6Z05GNUItTEdfQU9vVTZXWGl5eU04QjhNY3ZDM0hYNmU2NldYamp3WlkwRkI?oc=5",
+      "category": "News"
+    },
+    {
+      "date": "2026-11-30",
+      "headline": "Video: Regeneron’s Clinical Development Leader Bari Kowal on AI and Automation - The Medicine Maker",
+      "source": "The Medicine Maker",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORzFCTVJkVFNrM2pQR1gwOUgtb3JZWjMwT3JmRjRWUDJGMHZrTUprSDBYVXE0Si1FaWE0M3E2ZlJfamxKWDIyaGlaUHp6WGxZWS03YTV5Y3paVDhBYWJ0eVBTRVlOZmZxT3MwRTE5ZE9tQWFtVndkOFNXVkZWaW1lWTFVLUVUcmlSb3ZHQ0pCWGZNVVZTZUExMFYtVGU4TExodGtJM1VHM3NacVlhc3ZhdHZ4NUpmbUNzS1ZzaXhwV1p1Q3RSYU9WMXBTNEM1UUhidm5F?oc=5",
+      "category": "News"
+    },
+    {
+      "date": "2026-11-30",
+      "headline": "NHS to use AI to identify patients for clinical drug trials in London initiative - Financial Times",
+      "source": "Financial Times",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVnhXTm0waVloTEJYXzhIT3NkSmFSZFZJaEk0T1RWQW5oa1lYOFNwTnVpYnRCdlVNVmxWNzl4WkRFSkM5TnRxWEJDcXBIamd0V3lhTndleHZ6SHRnT0FPRHVDQmNqblNROEw1SzROQXlCWENKM3BqTUJjbTlDeFNvSUJfMWc?oc=5",
+      "category": "News"
+    },
+    {
+      "date": "2026-11-30",
+      "headline": "Genomics, pathology and AI converge to redefine precision oncology - BioSpace",
+      "source": "BioSpace",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSEhIZUxSbEU2clRIZkJjOWJNSnpuMVJXNk5MeWRGV1ZRc1AtZkJKRENlSDF5eUdwb3dUazNlYlFjUDREeE9vWWY1VU5WV0xXWGlSbjdFVmJXSFhuTEhDRkl4XzctMHFsTDlqeTc1LVIzeWZZN182bmg2MXVkUnVqVXlCRmFBWnBSMWE1MHZjRDl3dVZUX3JiTC1OZFNOZEw0MVkwbGhfYmRLR0k?oc=5",
+      "category": "News"
+    },
+    {
+      "date": "2026-11-30",
+      "headline": "Taiwan's National Science and Technology Council and Ministry of Health and Welfare Alliances Join Forces; Semiconductors and AI Technology to Boost New Drug Development - BigGo Finance",
+      "source": "BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5yNndaMUtEbFdGVVNjeWVCcHlabjBJNGlhdzZsNkp0bkthQkxRZnBBa1hHNUtMNXJSUzJHaEZMMlppa3NadFdYcE0xSHNqQTNTck1EdXQ2eW5pT1VPOTJBQnNuRXlNTG5HbEZmUDg5UUVqVU9oRFE?oc=5",
+      "category": "Research"
+    },
+    {
+      "date": "2026-11-30",
+      "headline": "Enamine and NamuICT Sign MoU on AI-Guided Drug Discovery - The Detroit News",
+      "source": "The Detroit News",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWmJGNHZGbGdKaHlWdDBjNDE4eE9uNmNSMk4zRFlSWlRPQTZmQVdwQkVlcm84a0FsM2pyUDl1bl9JUE5Qd1BJSGFHYlZXVE1Banc4SktnNnNMdGt3cHJ4Sy1IN003ZnN3c3ZyVGVsNGRCSE5pMXlYc2JRbklPd1hBSDR3MXRvYjMtX28yNjlUY3JwV0xGZWVPRG5vZGZhdjBrQnZ0Qlp1MF9fS2p5b1ZHQnVB?oc=5",
+      "category": "Research"
+    },
+    {
+      "date": "2026-11-30",
+      "headline": "FDA Authorized Over 1,200 Medical AI Devices as Critical Safety Gaps Emerge - Bioengineer.org",
+      "source": "Bioengineer.org",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWE5EY3ljWXJ4RXduekh5VE04eVFSNVRrSS1pSXdZMXdLSzNGMmNQeVRraDQ3T2FPLXIwcUxZdGU2TlFHV09vOGxxdHNyN3pSZENRVHFSTUlSaUJkUEZJaTNjeFJvX0lIUHRpc01EMHlualk4MFIyWUpaRVhVM1pLRVZQV3doWUV1S3JqNnhoLWdNOEp5U2k0eDFuQktwRkVS?oc=5",
+      "category": "Regulatory"
+    },
+    {
+      "date": "2026-11-30",
+      "headline": "Mediwhale nabs FDA clearance for AI-powered cardiovascular risk assessment tool - Medical Device Network",
+      "source": "Medical Device Network",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcVVQLUM1LUpTa2lJYTQ3cWp3eEFEaGprdDVtVU9kNThDcGFEVWdGaHJVSTR6eElITkdTaEFnSEx4ejQ0UTY4dW5HbzU2ZlpOYW14S1BBdkx5TnB5b1NNNm94VFVvYkFjM2pncjdWNmhoOWwxWFFGNU52b0RET2szbjZWczM1UmFkMkJRRk9BOFJEWGQ0c2F0TjVERHNtbHZkcDRjeEdqbmZjWGRxTGNzQ2Vad3g?oc=5",
+      "category": "Regulatory"
+    },
+    {
+      "date": "2026-11-30",
+      "headline": "ACG Launches AI-Powered Empty Vial Inspection System for Pharma Manufacturing - Contract Pharma",
+      "source": "Contract Pharma",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTTFsNlhHNGFyVjRDd25BUG5mUVZXMENsV1ljRnRzQmlBa0EwZS1QUV9kcmI0OXMxY05SeUh3b1ZtRlZDMHJCb2xWUlN5NlZMX0hlOVg4Yi1Dbnk4QkxFU24tYWlJdlR4cG9aY1czOGFTUFRLakJ2cjk5TXNTRFhYclJoZjIxY1c5ZWZheWtkYVd1OFcyQklFZk5ZWmZTVGlMS243ZC0xR1pWZ3JXMzhtT3VjNlF5MUFremtCRy1LSGw?oc=5",
+      "category": "Product"
+    },
+    {
+      "date": "2026-11-30",
+      "headline": "AI-Integrated 3D Printing Drug Platforms Emerge as an Underexplored Frontier in Pharmaceutical Investment - GlobeNewswire",
+      "source": "GlobeNewswire",
+      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOaFJlY2hiQXZ1TXhobUt4U2w1XzU2TlBrWlZqLTBNaDBNdG95T0RDQzV6UEg2WEpyTHlhTFpkMzhvRGpoOElfdEJERWw0WU4zQnp2QkxTSzdUOVF4SVE0N0VrdEpBVnhoMVBsMVBQXy1GUGhoOElkQk5JQ2hNY1ZPTS1aV1RUOEhsWVRXNERjUkEyVVRYSkRMSXhiR0JpazF3QmNGdzVmenkwZWdZM3dkeDFUeTZyeDBSa3MtQTNNVVBZWFdjSkozSGV4RXFiU01fTThlc2NQbGdLUjNKVzN0RnV2V2VUZGUxZ1JRb1NvRFFrMHRwd19LeEZ0QjNsWERqVkFtVWMxWHk?oc=5",
+      "category": "Funding/Deal"
+    },
+    {
+      "date": "2026-11-30",
+      "headline": "Enamine and NamuICT Sign MoU on AI-Guided Drug Discovery - EIN News",
+      "source": "EIN News",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWUJkdkJqdGFDUWMtWGtTcGxEYnZOWnp4V0xVOC02YnNvYzdWVHMwWGpKcHBILUllYXJERU5qRzBqNjRQajdBWmI2a3Zib1RTQkpPbWZud0JIb0xxdHlYbk9JdjdTd0NsdkFaN2xESExmRGtzNFI1SkJaVkNtN3Ixd2pYdVE4dlJ0MlA0RlJDMnZmVEZTUk4zWHFpVVp3Qkk?oc=5",
+      "category": "Research"
+    },
+    {
+      "date": "2026-11-30",
+      "headline": "VAMIM 2026: Promoting the integration of AI, robotics, and precision medicine into clinical practice. - Vietnam.vn",
+      "source": "Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNX05Lc0NhQklGVUluc2VrOVdPWkhYN2pnLTNCSVIySWNlQmgyTHM3S0pDZHFKa3MxN3Z4WWVCZHZmSFFMakdjbVo4V1ZwMGhzalhvTXl5dUtXMnY2OUxkVXhDaWNjSHY4REVOQTdxcGowc1BUWmF3MlVnOTlmaGR3X0dzUWhsZ3p3Uld3eUdrcVRReFpmNkpmam9telp4eUU3RHc?oc=5",
+      "category": "News"
+    },
+    {
+      "date": "2026-11-30",
+      "headline": "BDMS Advances Commitments Fostering AI for Precision and Value-Based Healthcare - Bangkok Post",
+      "source": "Bangkok Post",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZFFkZ3lhdUwybmtZSXRVbmx3WWY1ZDk3ZnNvTml2SmI3WnlObEdRTTlmdlVZMTZEV2dqNXVzU3pkOGs0X1hwY1UzOEdkTXlCeVBwSVRRMGdFWnZXN2dXQWpnSTVhQVFLWkEybkJ4Z3B4WUMxck1OdFFaOGtwY05SSDBWS3BvdHZ1QUstVTY3anYtTnpWRm1pUFdsbndwbnZrTjlhQmdKXzFlUWg1YUJPV1N1cF9MTk1KWTdmSlVGSTdBVEVt?oc=5",
+      "category": "News"
+    },
     {
       "date": "2026-11-29",
       "headline": "From Obesity Drugs to Cancer Treatments, Chinese Biotech Expands Its Role in AI-Driven Drug Discovery - https://economy.ac/",
@@ -72,17 +359,31 @@
       "category": "Regulatory"
     },
     {
+      "date": "2026-11-29",
+      "headline": "David Sinclair’s Longevity Update: Aging Reversed in Humans, Cancer Cure, and AI Drug Discovery #317 - BigGo Finance",
+      "source": "BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3TXRiNUVxd3hiUThsQTJsSWJLZ1N0NFZSbEdyUUNoN21reFZTb0EtUUlBcWkyVDJJZUNqTF81OWhCVkhzSjFuYXd6emNFQy1Sb1VnX2IyMUNIMjVUZlhz?oc=5",
+      "category": "Research"
+    },
+    {
+      "date": "2026-11-29",
+      "headline": "Renowned biomedical scientist: China at the forefront of AI-driven drug discovery - Modern Ghana",
+      "source": "Modern Ghana",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1aTzdQUUhucFFrU0s5Y29GR3R2bG9vS2NUaFozMUN3SjdmVnRIamQ0OG1ySXNaTFV4NE9CQWM4dlF3Ync4YXV3Z1F2WGtLSFo2SUk2ejZ1M04wRlNmb0ZKWtIBXEFVX3lxTFBhRW1QOHdFLXVKbWhmSXdEcVFENFR0Y0JYUWdRQUc0bEFoR2I2bWRZZVhwa2tQaDl6QXVwckFDZ0dYbjNUSHA1ZlMxQVVEXzdsU1RIdDd1aG85blJa?oc=5",
+      "category": "Research"
+    },
+    {
+      "date": "2026-11-29",
+      "headline": "Yuyu Pharma cuts costs with AI, robots and solar power, expects standalone sales to top 100 billion won - 머니투데이",
+      "source": "머니투데이",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE52VkdjdHFOMG0ydmVoS3Q2Q01pNHVCb21FZHgyT0d1ZlY1UnByb3didkt2dWZTRXJEWU5JOU11bEctZzRjS0UySkxReXp2dWZfSXc0aGJNWFN6bVN4cHhVeC1taERuNWNHcHVBdkNn?oc=5",
+      "category": "Funding/Deal"
+    },
+    {
       "date": "2026-11-28",
       "headline": "China achieves breakthrough in drug discovery using AI. - Vietnam.vn",
       "source": "Vietnam.vn",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVUlTS0pzaEl2eXZZbkJrVHJmQlVGeU5ISTU1ZmRlblhPZDlFTEl6dXl5c19SdF9KcTRjanAyUy1GZHFHMUdnR0RsSUd6RXJSTFlmendWWWRyYWlCUDRPRUxjZFR3UkhreFlmVVNGckRGVWo5Z184emplTFlHTElVQkpQYlhtRDYxOU1VWmNMSVg4UQ?oc=5",
-      "category": "Research"
-    },
-    {
-      "date": "2026-11-28",
-      "headline": "David Sinclair’s Longevity Update: Aging Reversed in Humans, Cancer Cure, and AI Drug Discovery #317 - BigGo Finance",
-      "source": "BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3TXRiNUVxd3hiUThsQTJsSWJLZ1N0NFZSbEdyUUNoN21reFZTb0EtUUlBcWkyVDJJZUNqTF81OWhCVkhzSjFuYXd6emNFQy1Sb1VnX2IyMUNIMjVUZlhz?oc=5",
       "category": "Research"
     },
     {
@@ -98,6 +399,13 @@
       "source": "Oncodaily",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9JVkZBcVQxLWJJSTl0VFFhOFRuTFQtUlBDTHhpV21lMWtqNjJ1SkpHU3BYLVgxbUg5LTNuU2dHaDhxZDB6WnRIb0dkdGhFRk5maXpXSS1HRlh3OEtEZFhXMFREZTBQZ193Ykgway1R?oc=5",
       "category": "News"
+    },
+    {
+      "date": "2026-11-28",
+      "headline": "Drug ads can sway AI’s medical advice, study finds — with potentially serious consequences - New York Post",
+      "source": "New York Post",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUHRXU3dEZHpjb2k5ZXZfNWdQWDNUYy15U2ZWWG9mMmJJLU9SM3pKcUVzUGlLMHJtZC1VWjR1a3JyTGNEOXYyS1JnZG9EYnA0ZThQMjhBOS1yUDNaWXAzc1dzY0s2WVJtdFhfWFRDX2dxUW5MYVhlaFdiZVJxSE5wNmtoNm1QdTVqNXhfQ0FBdw?oc=5",
+      "category": "Research"
     },
     {
       "date": "2026-11-27",
@@ -1791,314 +2099,6 @@
       "headline": "Merck Partners With Isomorphic Labs to Advance AI-Powered Cancer Drug Discovery - Yahoo Finance",
       "source": "Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPY3NCN0NYbk04MGxEdlhCOXhUV0VVOVR0aVhwaTZoQnBEVU1yZ2hKSzVWODl5em1Lak9ycUYxS2t4ZzI2RjJsNng4YTFESWdlRnlDOEI2MmFQd1JmeC1Sak13SUFhYXJQNGpTc2hLSjNiVVBZVHdPRGwxMk5mbWhmV2g3NWZsVEE4ZHhTTUZKODhYclRQZlZsMXZBdFBXeFdv?oc=5",
-      "category": "Funding/Deal"
-    },
-    {
-      "date": "2026-11-19",
-      "headline": "Nanotechnology and AI enable rapid on-site illicit drug screening - News-Medical",
-      "source": "News-Medical",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObEM0NF9pSnFNYzM2TUl3TUtIWVZrdzZQb0VKemZsY1lRUC1nMklnOU9PM3ZzZWdmZzRxa1l5bEoyUmhLemtSRWs5cDRCOXhEU2tpUzQwOXJHRGN4MHI5VFJkeG1qck83UkJwM0tTMm9BQVF4clZMRW94M0hGUFJmaXYxaTgtWGE5U2RVRUZ5VFFIVEtCbFhtS0RKeWxXdGZpZ0k1bkE0enFhREdVakxJcldTMA?oc=5",
-      "category": "News"
-    },
-    {
-      "date": "2026-11-19",
-      "headline": "Merck inks cancer research deal with AI drug discovery firm Isomorphic Labs - TradingView",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWU9OSUVOSmRDQzlvN2N2Z2p0ekhJQzF3VFJiUk9Hb2poWnhSd2pWVF9aZUE2cGx3d2RMYVdGQ29OLWU2Snh3RWVZbUNfZlEtLUNzNHZnODhMeHVUODJTMnpGenpHV05aR2dyU1J2ZUJ1N3cxd19XVnU2V3NicC13M0VaVGg0RkVvd1FDNEx5SndsYzhuTWRNZFFmbDNvQzJRb1B0YjZjcFdUYXd4Vy1sOGNOTDBCQXJibmNBSnBGTEZoNmtOM3VndWhMd2hvWmp1a1dhSg?oc=5",
-      "category": "Research"
-    },
-    {
-      "date": "2026-11-19",
-      "headline": "Isomorphic Labs and MSD Partner on AI Oncology Drug Discovery - Unite.AI",
-      "source": "Unite.AI",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdFd6YnpwOEtSUVM1R0xxWWRxbUtDMTVvU1BkTUJtYzVlQkdTeDVhQ3FTWUMyOHlzMnJoTFg1eUNDNlRlclBYUnJYYS1xTWdDMFNaYWIxX0hrRmc4b0dYeWNvdEdyVmxnNkl4UC1PUHNJMWROSXRvY01iNWdwSUxONHJVZGtXQ2xUaVhZ?oc=5",
-      "category": "Research"
-    },
-    {
-      "date": "2026-11-19",
-      "headline": "Merck is using Isomorphic Labs' AI to design cancer drugs—but no candidate has been tested in animals or people yet - Medical Daily",
-      "source": "Medical Daily",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZUNIa2lOSExoRU16dkNqMEoyRnJ2aXJQSTBMUlNYYk9yRHFDeFBlR0FjNE5JZW1vbzA5OTJYck5ZbldyUnJhNlZMMlhPZVp1b0FQTF9TMHgyTVpLSGdSeGdKbEhlbENsTldieHJvb3JldTVSM1I2SHFBcnB4V3BWTTFyTkdDVnRJd29uX0xZeUk?oc=5",
-      "category": "News"
-    },
-    {
-      "date": "2026-11-19",
-      "headline": "Greenoaks, Sequoia lead $5bn Series C for AI drug developer Isomorphic Labs - Alternatives Watch",
-      "source": "Alternatives Watch",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONnIyOXhyMmpnWWExQmhHamtaS1RkV3NheHg5WnYwamdsMGJneUJVMFdMbGJFU3ZIM1lvVVdzYkhaVlNqWDl0SWV1NzJyeHFpZDBycnBXSHNVWEF5bllFMl9kMDUySko4ekRFdTByaklxSTF1bFlUd3Z5dTlWdmsyQ0JvOXVBR1U5UUVCaVJoX0pMdw?oc=5",
-      "category": "Funding/Deal"
-    },
-    {
-      "date": "2026-11-19",
-      "headline": "AI Is Changing How Medicines Are Discovered. These 4 Stocks Are Positioned to Benefit (ANT, MEDS, RXRX, SDGR) - Investing.com",
-      "source": "Investing.com",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOLVlZNHMtUDlYLUhBT0ZneW9VZzd1ZjEwWmNCSlZnQmlkRGpZeGk4TFZDQ0EwTjd1Q3pfenlwV3EzMTdLX3dBZlhDZ01PZzVNVWhaMmNXOTUxN3pPcHhFN1pVeWVWQXBJbGI4M1Q4bmZwUzc1Mjh4ZmI5cEg0N0huQmtfZXNTR2ZhUjg2MHFVdjAxNTJkbXpUY1lpZHRzNFF3YlhXdnpMUEk1UjlWUnhjdllzUXZXTkdkR2FBeVJZNkFrVXJfalo4djhQNzhnSHF3QkFUanRnWXI5NXVLa1RFbFVyeU5zb2F3N2Zn?oc=5",
-      "category": "Funding/Deal"
-    },
-    {
-      "date": "2026-11-19",
-      "headline": "Merck, Isomorphic Labs Collaborate on AI-Driven Oncology Drug Discovery - marketscreener.com",
-      "source": "marketscreener.com",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWWx1bGFQb3JXWkI0bDMtYTNrZENqYXc1R01RdXQwdTljSXlCQUdBbS11aG52SjJYa1JxN3NTTGlBdUdGcDFkNmRxZzhYRUhpYUJJSFhSeUQ4MXNBN1Y3cTFMUnoxU3hXWlZKazRsZWNSdFlVQ2ZiaUI0V3lYVHBMaW0tdHJQNk0yVUlCUVpUcnRnOHlHbzVxa1JQX3JETkhfTzV3aFoyMldmOFE3WjJ6ZE1DUkdkbTBsM09hSmJncTg?oc=5",
-      "category": "Funding/Deal"
-    },
-    {
-      "date": "2026-11-19",
-      "headline": "8 Leaders Moving AI Into Drug Development in 2026 - AIM Media House",
-      "source": "AIM Media House",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdzkyczcxTjVPNU02VTlObnBESEZNM29RZU4zaUs1OGo3QTJQTXdWMzdHM3lVVG13aU12ZUw0d0FWd3dKeC1JeTZuQ2hOUi1UcUN6WUpsc2Q4TmwwNTBUYko5cWgxcHdDdVdjMV9rQVc3bGFmQk9QNnljNWMyaXc3YmNLdmppMHJ0Qmc?oc=5",
-      "category": "News"
-    },
-    {
-      "date": "2026-11-19",
-      "headline": "China AI Biotech Firm Raises $200 Million in Oman-Backed Round - Bloomberg.com",
-      "source": "Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdWYtQi0tVG9HM2xzbE5qdTBNY1VFR0FaYVl3NVJuTFpvSHhzeFpjc1JIMEFBdkxZZFUybUlGUW9GSTJnX1pWaU5DY3o1emNwenAyeU1mS2VPb1pMZFUyOW5fXzQ2RTZESlNLaGlxcVV3dFlqRkxRclBEZlZDR1ZzaFdGX0FVRTNqVGxySVVkZTBVelBnV21TYS11NzNrUnoxS0pGRmhrekpUdkpia01iQW13?oc=5",
-      "category": "Funding/Deal"
-    },
-    {
-      "date": "2026-11-19",
-      "headline": "Isomorphic Labs and MSD Launch AI Oncology Research Collaboration - Securities.io",
-      "source": "Securities.io",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNa3FzSXFYc2N6U3VBczljWGFzT09vQWw4cGp1T2dGV29uZE9IdjV0eXBUdzBmVkVnQ2pHSmtRSVBvWXJubDJIaEItLWtDVUxOaElJbHhDTFo0QUhFRU5qNUQwTGJPRVhDbWxoQnhFSkJGNlFILTIzaDJNaEN1Y1JPX3VYMmkzWERHdnRHalpTV01xSFludmF3?oc=5",
-      "category": "Funding/Deal"
-    },
-    {
-      "date": "2026-11-19",
-      "headline": "Isomorphic Labs Raises $5 Billion to Move AI-Designed Drugs Toward Clinical Trials - Kingy AI",
-      "source": "Kingy AI",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4zako5ZElxbFlIRl8xdHVmT2xkcHVVbXE0SmhvMmtySEJOMU4zNGtRVDg0OVVaVzV6azdoaU9qU2pzZHVkM0pWZDBMQ28ySUs1Mk5XaEI2Vm1zMzFkZzFjX1ZhaUJleVA0TkppZ1M0NkktaGk3?oc=5",
-      "category": "Funding/Deal"
-    },
-    {
-      "date": "2026-11-19",
-      "headline": "MegaRobo Technologies raises nearly $200 million for AI-driven drug research expansion - Traders Union",
-      "source": "Traders Union",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMk16WW9FbUtoVVQ0LWFaQ3Z2LTRESGNvaTNpUmFNWU5ySndJM3dsNVNPXzA5dEJnLWNfWlVMNTZ3dWc4RVJDcGJ5ZnNBQWdSNkwyZWJhbVhLTkdZbGp2TjVKbFRzRVpIWklETXBmTkdXNTFOQ3R5MDJOQnhZSHpmQUNSSnRXZTZfUUlCbFpQbU9uYzZrTGU4Qw?oc=5",
-      "category": "Funding/Deal"
-    },
-    {
-      "date": "2026-11-19",
-      "headline": "Isomorphic Labs Raises $5bn to Advance AI-Designed Drugs Towards Clinical Trials - Tekedia",
-      "source": "Tekedia",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRUJxYjZ6MXl2bC1zcmp3OHoyb21mMlVKckMxX05SOS1ZQUhxeVFvd2M4dkQ4WmhOTTBHZXBTV2dENmczbDdVOGw5bkR6aGNlN0hQMHlpWGJCWXpsN1ZUY0w2dEJ1VHc4S05KVUlmYVZWNG51alRBZk55VWl5SlFiS0hlejB0QmV3c1pZSEZ0TzVpOG5xUng5MDV4VEdPR2dCM01pYi1tRQ?oc=5",
-      "category": "Funding/Deal"
-    },
-    {
-      "date": "2026-11-19",
-      "headline": "Evogene Q3 2026 slides highlight AI drug progress amid 75% revenue drop - Investing.com UK",
-      "source": "Investing.com UK",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObjVKMGFmLXlqZTlyTzluNTFnejhZdi1RczBFcWU4bldvZTBYR05fMVBmcklDcF85bjROZDNfV0pJaUZJNzIxSjFkWDBxeDdNWTlmWEtVQkZFb2Z3VjItbldoQjhSdjlzUUF5TkRpc09RVVNGdG9zMHJqSW5MLUFmajZjZXg4amU1YjlzaGtBNXdaT2hjaldkTHdIS1BpWER3OVhzc2RDU2lUZGxKX2JxNzdTaW5aRXV4Y0lNRHhXYjhkcHlteDZfWEc4RQ?oc=5",
-      "category": "Funding/Deal"
-    },
-    {
-      "date": "2026-11-19",
-      "headline": "From decoding DNA to designing drugs: How AI is rewriting life sciences careers - Education Times",
-      "source": "Education Times",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNd2NmUFZOa0g5VHI3Q041anl3Rl81N0VKUElRYTU3S1FLNjQtN213UFN5bmI2Y0drTEMzWVZiOTJ2OXlXZmpyU1lvSWVvX0VWa2hLWmJ4Umg1bVZfQS1JdVRZMC1YWF9xVHNmalY2OG5UZnk0cmNpbDYzZGlfSGlvekM0WW9SWGM1NzQtaE9jYlRZTHB4R1ZyRWxVc1FmbTh1Z0xkczVvUEdPblBqWnNKSkUwSzY2UG5pRlpfQ19ucXVrRzJWaEo5Vl80VHJDbUhhWk55ZW1Faw?oc=5",
-      "category": "Opinion"
-    },
-    {
-      "date": "2026-11-19",
-      "headline": "Novo signs AI partnership with US-based Nference on obesity, diabetes, and heart disease - MedWatch",
-      "source": "MedWatch",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5NXzQ5WHlWc01xd2QtODJJbVZUOG11OHRkUnoyMHpwM2VTeUF3RkhTUUxCWFN5ejk4OHBpd3dlVjJ5aVNDX3ljTFYxTHl1cjJVZUVibGRrYW9OMmFWRHZNZW1yYzhmQktzWnlLVXlVVQ?oc=5",
-      "category": "Funding/Deal"
-    },
-    {
-      "date": "2026-11-19",
-      "headline": "IXICO CTO on IXI platform upgrade, AI and expanding technology partnerships - Proactive financial news",
-      "source": "Proactive financial news",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOR3RmVzhBdmFVbmZEd1BkdkFUTVNKbkJ4QVlHbFRGal9iT0ZKaWNBNUIyMXpBNUUyUFlLX0Q3S3Fkb28wT3dOdUJjWmpXcE9WNzBhUVJVVUtzN2wxT240UTZqVEJ3MGZHcjhWdHpXRUZ6aWFwcFM3NV9yYVZ2aEtXUm1OVGlnT2prYWVMTW90b3l0TElvcXA5X0VWZ0pZMEFqXy1sOUVDMngwNGVKOTFndjNfcktpcWlnSmltR204NWV2UU1OenNHWFoyZXUwUUJsOXpz?oc=5",
-      "category": "Product"
-    },
-    {
-      "date": "2026-11-19",
-      "headline": "Poolbeg Pharma Heads These 3 British AI Healthcare Stocks To Watch - Simply Wall St",
-      "source": "Simply Wall St",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQV0JaXzlZM1hsQzV6d0l6VXR2aTVETDhGcjJIenpFVTRIVUJyb2l1cnB2TG4zQWtkZDJ1YnZxUGs2YTJNWlU5eFY4VWlWTVF1V1BVaVhiVnVlYlFZRWhBZzF1NEVpdlZsTDZhdDhHVXdVNFlFd1RyWUhKV3pybm5LbFp4LWZKNWlrNGNOLVpIa1JndkdnTXd5cUdiT0RLWVFUMlVIbkdtOE5URUpXNEwydVlpRjgzME4weWJ0TXNaMm5UcVlpcWhpZXRPSjI3RGJ2VjlqWkJmbG9kbDdfXzN6cUpsZGhxUVHSAewBQVVfeXFMTzIwWWc4QnZfNTZaMGVmZFZSZGlpc0hheEhNVmNSOEZSUjczWU1KVVNHLWRDX2RQa29ON0tXU0o5S3dzMTA1enBfNlljQWRPcVhsdDZETlQ5aHQ0WmcyRkZZVlBFN0dFbXhKelo3TEZRYy13dDJQTDVQNHpzYjRhNDA3Q2wtNnlpLTRDOC1ycWdkRDRFeHIyOHdUWE1vdGhLMHdsWXJYUnlVVFdUYlpXRmpVLXRIckN1UUZqWnVadk5kMWJoQncyOXQta2NGU0NtTG1rbVFZMl9TUDIyd1FhUTJ6bWloYkhVYk5lY3o?oc=5",
-      "category": "News"
-    },
-    {
-      "date": "2026-11-19",
-      "headline": "Artificial Intelligence in Drug Discovery Market Forecast - openPR.com",
-      "source": "openPR.com",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQT3ZqcWhlWmhkWkJud2p3YlFjSG56Y0R0Mk9SNTBwUzRUZ0E2S2MzdXhpMXJMdlRmTjR1bDd4am0yN1Y1R2RWdTNQdWYtaEc1NWhjMFk1ZVdnRWNKQm9IU1VZMGxlMmhMeGlTN0NQQkR2bnhGZ2RraUNPTlV2ODN5ZWVyN1lSY2QwT1FvczZNSWJ1eVd4VUJOcg?oc=5",
-      "category": "Research"
-    },
-    {
-      "date": "2026-11-19",
-      "headline": "Keeping Patients in the Loop as AI Enters Clinical Research: Q&A with Stacy Hurt - Pharmaceutical Executive",
-      "source": "Pharmaceutical Executive",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcnBDWDFTakdja3dsMm9XekhPYlBQaEtsQ2hiNG5GMUdDajRZWGMxM3hTVjJIaEE0R2ZZZU1iUXp4dHJwa3Q4YTNuOV9Yd1g1NmtDa2IxaTJlYjZNSldwVDJkdW10U05QNW9aWnQxajRuRTA3eldkNnpwT3JnNFNMZFQta1E3OTBXY3J6Yk5md0tEMTV5Rnc?oc=5",
-      "category": "Research"
-    },
-    {
-      "date": "2026-11-19",
-      "headline": "Can AI and Genetics Help Choose Antidepressants? - Medscape",
-      "source": "Medscape",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQmU4ZEZDNHd0RjR0S21ycmROYVJieWMxQmcyZXFCWm1XUUhPenJFZ0NMcVpjX0VMTUR6WHNJa0xRN3RjRzhPM0lwMnNscTNhcWFyNEtESlQ0c200VHVaN0FaS2hVUS1iMnlOOFMtTFRpNll2bEo3bmVONHpHLUlwMGdNUXM0MFlLalJxVXFCbHhROTc3YnVXbVR3ZDZaQQ?oc=5",
-      "category": "News"
-    },
-    {
-      "date": "2026-11-19",
-      "headline": "How AI Is Rescuing Failed Clinical Trials: Q&A With Dr. Joe Geraci - Pharmaceutical Executive",
-      "source": "Pharmaceutical Executive",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcDZJODVUTHVHTE1yVlFqVTZvQmVSMC0xZG5nQWRVV0o1QmVfQTNBc0E0Ti02V2NuLVA5OFl1NnAyZUtUbmt6aW02V3RrLWhvdU95bGxucm0yYnJsaFRqU2xHMWFwZ2NsTkZsa1NvYnBIZUF2QUlYVjRzSFpfOEpHRlo5MlpXQQ?oc=5",
-      "category": "Opinion"
-    },
-    {
-      "date": "2026-11-19",
-      "headline": "AI Sports Medicine Research Grows Rapidly, Lags Clinical Validation - Bioengineer.org",
-      "source": "Bioengineer.org",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOek9aMDNveXNoR3FfdEhSbnZIbTNtd05zTHZxdkd6TFctLVVLR3FyZEFWTFQ0YlBESjcyalp6NHpqQmU2NVFDeUthdGY3bjBUQV9MTTUxQ0V3R3NOVHVtWGt0NDVYVGxDNWhVVnlSWmxoQXljaFFneFZPdFdRZnZ6eWZ2WXNWMkpLQ3h2bi1KVVRtaFdDVXc?oc=5",
-      "category": "Research"
-    },
-    {
-      "date": "2026-11-19",
-      "headline": "How Will Oracle (NYSE:ORCL) Use AI Agents to Coordinate Clinical Trials? - Kalkine",
-      "source": "Kalkine",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWjRoZkpVVUpyN3ZNVkZnS0ZCYzV6eU5MZk5ld1h4aGlxN1BEbHZEMnZFb0pXQS1TRWFudjZ2X1dJZVZYZE9jSUliZkxaLWhMZ2JodEZlUm5SQmdJN0JzaV9aNmJWdkdsbUJlMHVueEV0SU9fTF80SVFUUnpSMmp4ZS1LRnBsYlpTS3A3djhmaHRJcWJqNTY2eW9YeWVyVnoxOTdBWmpISERkRkk?oc=5",
-      "category": "Opinion"
-    },
-    {
-      "date": "2026-11-19",
-      "headline": "Xellar secures fresh funding to advance AI-driven drug research - China Daily Global Edition",
-      "source": "China Daily Global Edition",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSDdseUhZOFdjakNEbXVTc2xwQmgxanhhaHN1cGJiSjZOZG9hODI5NTVXdE5lUl9OMlFGUWtzeFRVX1RJZnBlMkhWVFZqUlFFNnN0OVhMc3JybUVmcjUyclU4UE5MV05NMXlMLXc1ekhDRmtoZGg1ZEZmdnltYkhYVlJR?oc=5",
-      "category": "Funding/Deal"
-    },
-    {
-      "date": "2026-11-19",
-      "headline": "NIH Grant Funds AI-Generated Pediatric Head Imaging Database - CASRAI",
-      "source": "CASRAI",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVFRaWHRxZGNFUl9lWkU5TU05TkMxcFk4dG9xUHJJLVp1SEI1NE1kSUNfYlpjZ2xuX3hXZ0kxeVhjcVd5TWdwMFhURFc2X2EwQUxtR2l3ZGJ3Y0ZkTmVJNDltZEJlSUxjNkxZdERWODl4d1Vtd0lHVzYyR3hPcTIxNUlGZDVsNUpuelpGUEhoQ2xzX3R2ZlhwUVBIelQ?oc=5",
-      "category": "News"
-    },
-    {
-      "date": "2026-11-19",
-      "headline": "IXICO Launches Enhanced AI-Powered IXI Platform and Announces New Neurological Imaging Partnerships - Yahoo Finance UK",
-      "source": "Yahoo Finance UK",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSUJLbnZsM0JPWnFPRi10dmxqbFBxMFRJTVozTThNWmYzTm92WlpIUk81VXNrc1J4WWxteUdLang2VHltRmZ6YjJlOVVqVFA2Sm8wNWd6Qlg2SHMxOVBZNnJFMmFOdk9aaEZZTjQxdDdadXdxczdFeHA1SXZEQ0t0dXVHTWpmdE1UZ2dn?oc=5",
-      "category": "Product"
-    },
-    {
-      "date": "2026-11-19",
-      "headline": "Utah lets AI renew—and in one pilot write—prescriptions, but federal FDA oversight remains unanswered - Medical Daily",
-      "source": "Medical Daily",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRmVqbVBvLWlqdElzY1BPNG9LUHhxSU9Ub01BeDRibzRadmZDN2huYTh0eGd1RURZVjhxYktIOEUtek02UGRaSEdoRFhpY1hkV3dUOVZxbFdGcVRhSUxkbkRPbU1QT0FlTk9MWHFGU0VSdC1MYVQyVW5jSnlnd2RjXzlyUUNZQzlU?oc=5",
-      "category": "Regulatory"
-    },
-    {
-      "date": "2026-11-19",
-      "headline": "AI and the Future of Formulation Development - The Medicine Maker",
-      "source": "The Medicine Maker",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPX3FMbXg1RmtLczdyYloyQ2cyRVJQbHpPS2ZWcngyaWcyaUVyaGRNT215bHlHdEdodll1cDJ2R05jejNXMENhT3VHUk1FLUd2SGRVRG1Md3FQZ3JqQTlLRXdQQ2hXRGwxQXc5T3UzSnlTeGhQWUMtY19uem4tVEVFQ3MtVzBJQi1GaWlMNVlSMGJwYThtR0JHSlFvUnA1NXFyZ3ZZWURGSQ?oc=5",
-      "category": "Opinion"
-    },
-    {
-      "date": "2026-11-19",
-      "headline": "Xellar secures fresh funding to advance AI-driven drug research - China Daily",
-      "source": "China Daily",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBNeGFTeWJjcTNZZUdFSFVlOUx3Y280RERDaThPRVpzZ0JWQnZkdWpKM3pfTVY3TFRqY2szMFpvUUZTN1VfeHpLNkV2ZGhwb1FZOHotbXVsRWtLRmxLVThqNDJrNThnSXAyQmN0aWt1T3prSllWbFBqSFY1S3F4UQ?oc=5",
-      "category": "Funding/Deal"
-    },
-    {
-      "date": "2026-11-19",
-      "headline": "Fangzhou and Baiyunshan Pharmaceutical Launch AI-Powered Chronic Disease Management Initiative - GlobeNewswire",
-      "source": "GlobeNewswire",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQRUtCY2pMaHM5UGhCS2xpbFpjQ2JzYkxTRTRiY0hYcERabnNuVUZyLWZZbDlUT1JiZXdENlVZSzFmdk1iQUVSSmtDcEZKRW1vSU5tMXZuYkNTVlc3ZTR4UVRyMTVweW9WSEFPdE5vdHhfZHF5UFZSSWdvcHV2Zi1aeEZacm94N3V1elNULWs3ZWNhZ2REb0J2WGM3RG9leHBnODBVNWJNS0ZVQU5MVDBnYXRjNHRzTUdvN3pkeEY3ZkZ2aVpaaHVkTy05TVJ1amFBYjY5alU4ei00X2ptTG5fV2hteDRLMTE5TDBuc2llaUloVUxCU2xEMHNB?oc=5",
-      "category": "Product"
-    },
-    {
-      "date": "2026-11-19",
-      "headline": "Thyroscope and TORC strategically collaborate to advance AI-driven precision medicine in thyroid eye disease - BioSpectrum Asia",
-      "source": "BioSpectrum Asia",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQLV9rTlZxcnZIS1U4WnphNXBjVWNOc2NuZmxwc25CYzFSTXI4bjBSZ2k0cTlpMUI1VzRidE9xekpCazVBNjY2YjZNcFJaMHc1cXUtMFhGY1BSMmtLYWwwVWZYZmVHc0xCX0xBc2VLNjFCNUVVY2c5U3hMMW1pVGVFdHVPVno0Y01Nd2lzT0c5emRVbUVSX3FJZ3B0WThtTmJ0MDFxQXRuQVMwVFUwUUhGdVhHTjVRN0VrQmlBdFJ6a2hMLWxIRHB2c056YlozTk5Yd0pvMGVpZGVXdmlvTkJEQnB0S2NOUWp4Z2FJRHFqd2Y?oc=5",
-      "category": "Funding/Deal"
-    },
-    {
-      "date": "2026-11-19",
-      "headline": "Artificial Intelligence Enhances Mendelian Randomization Frameworks for Oncology Causal Inference - Bioengineer.org",
-      "source": "Bioengineer.org",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaGYzd3pTVV8xWUZxQ1FCOHpxMDlrYXlUV0E0OXlSakpMeUNnY25RSFVfeUMtM1N0cVBndl85el9GTmtHVG9OeG0xTUtDZTFrdjFYMDRSb01qWC0zaGZEUF9oc0xzTTFUTG4zZ3FGWnlBZGVubEw1T2RIR0tLeXVrMlB4Vl9iV0NMaVpXdE1jYTdjTnF2S0IzVTctSlBHUGxicXhyS2o5QXlMRE1VMlBtV1FNby1uUVB5MjBpb2Z6Zw?oc=5",
-      "category": "News"
-    },
-    {
-      "date": "2026-11-19",
-      "headline": "Merck, Isomorphic Labs Team Up on AI-Driven Cancer Drug Discovery - Contract Pharma",
-      "source": "Contract Pharma",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYWI0YzRrMU42TDluTkxhU1ZmeUtWVURsVWxmSnZKbmN2aTZlZWZPVHIxTHJ4ZVZRV0xJTHFFZXhrY2JXdmh4Y3laRWFiUlF1TVFYSEhNLVhYcDBFZ281eVhCaFo1ZE1RS25QcFM1WS16eDNnMmh2LWtkN1ZHQXV5MFl4RGxxdlQyME9oSWExbGJLVDdXMDZfQ1RTbktyLU1JNFRPb2xXM3pXWDRTbHlJ?oc=5",
-      "category": "Research"
-    },
-    {
-      "date": "2026-11-19",
-      "headline": "Novartis Says AI Is Speeding Drug Discovery and Trials, but Clinical Payoff Remains Unproven - TradingView",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOdEtSZkpxSm1zcU1OYmJCa1ZVblZOTS1sTlp3VmNleEo3TW9JbVhITDJ3S1VqWmhSVzNSNTVweWxhRGFVWVdpN2dmbmhCWWlmWkhNdU1wcDJfZDJZc3c5ZEYyQVNmVkk4X2p6b2xjcUF5X1RTWUdOaFRybDI3Vk12d3doMURkZnVMMXNtTHE0MW1OemFEYVdSdXFIZFBmTXRGQ0VzMGM1ckVhQVc1dUd6VUF6Y0VXR0NmMGJqdjJseHZVN250OF9OWEZTTnozbWdvMjZISW82My1yVHlvRGNhaW84UEpkMG8?oc=5",
-      "category": "Research"
-    },
-    {
-      "date": "2026-11-19",
-      "headline": "Boltz raises $110 million to sell AI drug-design tools to pharmaceutical researchers - Superpower Daily",
-      "source": "Superpower Daily",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSXNGWGVpZWNTLU9Ka2RHamdIRXByZmpHNGRYS0pHSEhld2ZNbHpZTDFRMzlfaEJ6VEtmNnJHNWhrd2k1a2oyZWxvZ3JrN1Q1T2pmY016QWp0bXpuQzdEMjdZd1o4VE5va1QtTy1HOTFFb3FnMzQzQ1pWbFFFQnQxN1hlZW5xempDQ0J0ZjJVY2I3Ymc1TkFGZDg5blN4c01hdjN3dmNMS3ltOVd2Z0N5WElxQ1hEdmpN?oc=5",
-      "category": "Funding/Deal"
-    },
-    {
-      "date": "2026-11-19",
-      "headline": "Sino Biological introduces AI-trusted and qualified target protein collections for AI-driven discovery - News-Medical",
-      "source": "News-Medical",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOM01XSjV1QjAyYm1zYkQwbHVidG1IY3FjNWhoOUdGZC1NQmJ3b0RpeTZPWWZVdVNoNWdvdC1qa2JnVFhOZVA1MXE3WF9Ya1Q3SXJjSHJ5ajVsbkwyQ0hQdTI4S0RFNnVVZ3JPOXNfOUtFYlQ3Yld6R2pPUnVkTm9DZlAtRG5MaGVvazNlamZiTTdKVDF3TUlpV2haWkRNWXpiaHZIeUYtQS13QXE5enZRUkJ4VzIyVnRJbnhPM0RZZjhtY2RzTkdnYjV3WXVxZy0tRURKandVLVliRFoyOUlfdHB6QnY?oc=5",
-      "category": "Research"
-    },
-    {
-      "date": "2026-11-19",
-      "headline": "Merck (MRK) Pairs AI Drug Discovery Deal With Nemtabrutinib Phase 3 Exit - Simply Wall St",
-      "source": "Simply Wall St",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPTzhYaTB6OGdnVW5QR3QzOFdsRnlQbjdNSVJFTmxGeWFiU3BtakVSOU54TDlRY0RXOTJCeXlfOG50Sk9qczVVYTBLellZLWgzZXVZR3lsRjk3TWplYnB0aEQ0RW5ldmI0Qy1sQk92MnByT3pycW5felJteU14T0xhc2hKcWFiYVMtV3NlNEZlZW00V3A3WHlRUmNKRnlvMXA5RXRtalF1dVpOUGtSVnZrdFFLZHNGVGlabE8tb0pmYXk4clFTSWJpNzdLLTJwU2VWM3fSAdcBQVVfeXFMTlBxWDVYMVlzQzFBaGhNeWVwNnpzbGxWNFNEMFhsdlVERVltN05YR2wwVVlxWXdHekd1MnBVZmhBUjU0NWN2Z25BaS1pZVZ2clAtVDZycFhHNjRJMVNpOTVIRE0wcUJ0VFRJU0p1OUNSNVNoV3ZPdlMybU9FTExRdk1mT2w5ZGwzZ2dYMW8zYmRMSTJTTms2QVlRekZ5N2FLWUM2TFpoOGdmVXQzdU9EYV9BUFNxeGpUN0FGdW5Id3NrRU54dXJuaU1DZjdMVTdKNUdzOXRoUnM?oc=5",
-      "category": "Research"
-    },
-    {
-      "date": "2026-11-19",
-      "headline": "Boltz Raises $110 Million Series A to Scale Biomolecular AI - Securities.io",
-      "source": "Securities.io",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTktVUnR1bHp1VzJ0LTZmWmtiMVpzWVYxZkVSZHZaMlBCb3VjaXl3ZTMxSDAzSEFQU29nQ1VLWWxLV0dHdnNYR1ZHcE9yTVVjRVhOenF4UmJwSlhkMlJYaVBXMkJQMjQ1a1BlNktkMml6VjduaW9EOEJ3WmlrcW9GVlYxU1otRFp5ZEFoRFl3?oc=5",
-      "category": "Funding/Deal"
-    },
-    {
-      "date": "2026-11-19",
-      "headline": "Boltz raises $110 million Series A for AI drug discovery - news.lavx.hu",
-      "source": "news.lavx.hu",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQY0NpeGdJaW9MNEpDVThQaHNqbG9WeHo0UDRDbmg4TG54WHZ1bU12TUxtcjRPOEJ2R2t5SWFubk9QTXItU043NW5SMmhmTU1wbXF2c1hOaDdQaXdfU0J3dmdVSkxlXy1IWTJ2RFFFY19wTzJ6bGpxQTB2X2xibkxtOW5iM3gxcUFvOXZJdA?oc=5",
-      "category": "Funding/Deal"
-    },
-    {
-      "date": "2026-11-19",
-      "headline": "Anthropic board director Vas Narasimhan bets AI can help Novartis solve ‘biological latency’ - Fierce Biotech",
-      "source": "Fierce Biotech",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUVFXTDVpQUc5NHp1UVdHZFBIaFNLbkhKLWdpU3FSV2hFcTN0aFFqRV9DbmwweVBJOWhFNFBWR1ZmLV9wb1JETE5vNEJDUXl0TG9ybzBNaTgwdlVuRnoyOW1Ra2thRnZwbWhOVnFfeVF2T280bGw1a3k5MTZleld5YVhQaVgtOFlfaVdVX3VmTXhuRFZuZ1owbjFsT3pOdldLZWxzYzkwT3RkSGFmc0tOTndqTXRaZGlKSEE0YXFqekh6eUo5R2pz?oc=5",
-      "category": "News"
-    },
-    {
-      "date": "2026-11-19",
-      "headline": "AI Pulse Check: Annex 22 Favors Static Models - PharmTech.com",
-      "source": "PharmTech.com",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcVZZakJlX29EdngzOEFHcWJaajV4NmdaZGRmVEFET01ka0J1bHpMaENPV0VOUFJMeDY3ZXNMSXYzb1NhZllOY3RfMXVGVlo0MFp0T1lfeWV6MWJ4dUZ6MUt6UUM4Q1NPMHV5LXNVNTRoLVhEVDZxa3hGTzhFQXVpVw?oc=5",
-      "category": "News"
-    },
-    {
-      "date": "2026-11-19",
-      "headline": "Can AI Fix Clinical Trial Access in Oncology? - Targeted Onc",
-      "source": "Targeted Onc",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdzhYdkl0ZWRWUkIyemJxbERkZng5VlN2OURma2IzbXNLQ241VjlzQWNXRzFweVRkQW5YbVl0NEVDVjRIbHpWVkhrb2VuSW5DTW9sd1N6b0t5MlZLWDVTdmhHOVdJVjY0ZW01MkJHYXU0MHFjTUx3bVJYZ1l5NTY3WEllQQ?oc=5",
-      "category": "News"
-    },
-    {
-      "date": "2026-11-19",
-      "headline": "AI helps researchers investigate how thousands of medical studies share code - MIT News",
-      "source": "MIT News",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTnRpOE91YzNaWWJMd1BTWWcyc2ktV3B6MWh2aVdoclpyTExXQW9RYy1DMl9Ea2RtajRYQ21jRTg4ei1YaEJPazlHazBjeVNyYzdFZGtmaGExbnN4TVpzekZ1bUVuZHdocExMU2ZyQ3RrS1RIMDNuVEpHRHBSN3NobndOdTBhX2pRaTVmRXlKR0gzU3FsTkExRHBR?oc=5",
       "category": "Funding/Deal"
     }
   ]
