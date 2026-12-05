@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T14:44:48+00:00",
+  "generated": "2026-12-05T15:32:19+00:00",
   "deals": [
     {
       "date": "2026-12-04",
@@ -129,6 +129,17 @@
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZWhTVldRbUNVZ29sWVZfNUNhX05RZmhNam9zVmVrVUVnSkp6MmlCeHlfMVZaUFdBdDhKdVFUZmNJWkV6cTRFOGQxdmwtZ19yUHVYSVVNbkVKd2ZBVzd5czNpNDJrTV9zcl9rTjEtREFRYmp0QWVrMF9ER3M1VmRfQVhGM2RXV19UaVRUS0JPNkREakdGU2ZTdA?oc=5",
       "type": "M&A",
       "value": "$11.3B",
+      "area": "",
+      "modality": "",
+      "stage": ""
+    },
+    {
+      "date": "2026-12-02",
+      "headline": "Lone Star completes CHF2.3B Capsugel acquisition from Lonza - Nutrition Insight",
+      "source": "Nutrition Insight",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOW5CWjRmeXNCaDFJTlk2UzBiLV9KenBzczN6RGd5X2JxNUJDbm5Mc1N2UFlEeXRDYkY3RXVuU0xVWHBtb0Zpb1FhTWdIbFdnZV9DWTVzOEMzUW5GT29uRWdQeC1STGk4d25OQ1Flb01SYmtmeG9wSkxMdUdrTWNxSGR2WDBIQQ?oc=5",
+      "type": "M&A",
+      "value": "",
       "area": "",
       "modality": "",
       "stage": ""
@@ -376,6 +387,17 @@
       "stage": ""
     },
     {
+      "date": "2026-11-27",
+      "headline": "Merck expands haematology pipeline with $6.7bn acquisition of Terns Pharmaceuticals - European Pharmaceutical Review",
+      "source": "European Pharmaceutical Review",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNLUhsaU56WDRHQV91ZFZfTGp6OUNueEFOd1dFUjFHSVBjczlRaHVoXzA5SVduVXljNl9sak11VF9hZGlMMWZwazQyXzdvQUlzbmZGcHUxUUtlblBCTGx3OEVEUWhkT0QzTzBPVFp3QVZmX0FZQ2VMWG5iNVRkYzN4T1RuN25NMFlSZkFXYVAwano1dlpFMktnbUl6VVVSVGI4OHBReTdWTEN6Z3ZqVjZ6UjgxXzhjMmZGdDZoTi1WcFBKaE1EbGFQYzhMNWVpQVBMWl9fUndjdlk0RE5PdFdfVVBR?oc=5",
+      "type": "M&A",
+      "value": "$6.7bn",
+      "area": "Neurology",
+      "modality": "",
+      "stage": ""
+    },
+    {
       "date": "2026-11-26",
       "headline": "Bayer Signs $3.25 Billion Cancer Drug Deal with Hansoh - Voice of Healthcare",
       "source": "Voice of Healthcare",
@@ -450,6 +472,17 @@
       "value": "",
       "area": "",
       "modality": "",
+      "stage": ""
+    },
+    {
+      "date": "2026-11-25",
+      "headline": "Hansoh Pharma Signs Another $3.2 Billion Deal with Bayer, Accelerating Overseas Push for Bispecific ADC - finance.biggo.com",
+      "source": "finance.biggo.com",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE52QkJqWlBrN0ljelBmWEY4dXVIYXBUOEQzbkFIQ0lYSnNvOUZtNlk5V25hWC14N25FVnhJZU9UZExSRW52TmF3M0wwMF9fLUdId05RVldmWWNDUXJMTHBYb3dNNDk5YjZocUxLbU5KWS1QOHQtM1E?oc=5",
+      "type": "Deal",
+      "value": "$3.2 Billion",
+      "area": "",
+      "modality": "ADC",
       "stage": ""
     },
     {
@@ -754,6 +787,17 @@
       "headline": "What Could the Takeover Proposal Change for (ASX:MYX) Mayne Pharma? - Kalkine Media",
       "source": "Kalkine Media",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcl9VWVBFME9hdEhud0RvRHUzVzZEcE8tbnBKVll3OEItOENicmprb2Jpem1uazVyRWR0eF9FMzBvdW8tVm1xeWVBQkQxTnZHbmZzODV3SUZ2ckpNb3VGbTdqbWRnb0hCRG5zcThUODZWVTdvRzM5U3dXSVVCZ0lwcXdTQm5BMGpIMWFHSVBmV2xseEcyYnZfbzNRUG9oUTNhOFRHYXZ3NERDeVFUckE?oc=5",
+      "type": "M&A",
+      "value": "",
+      "area": "",
+      "modality": "",
+      "stage": ""
+    },
+    {
+      "date": "2026-11-23",
+      "headline": "Pharma Co. Exec Tipped Family On Acquisition, SEC Says - Law360",
+      "source": "Law360",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSkpfR2pDRU1rMXVqS0I2SXlaVmZLUmhYU09vbUR6OWxoN21kV3ZRY3FpSmx6c3pmVlR1VkVNMjU2TFNCcFZpdzFUMHdVeXR5M3YwdFM5MmZ2UUdCZ2tWZ0Vrc0J4MGJWNHpfREZOZG53NHYzbzRqTXd3Tlk5TjlZbFcxc1h4TTRHcEpIOTlJVHliekJQdDZyWkQ5SWxJQUpsa2dEcWZDazdwR2J0a2VRbXg3NNIBckFVX3lxTE5rX2hleUlxXzRNSklEZXlWTXZ6ZmNucXRRRW1WWnhWRlBuVXFyWm1wOUdsaXpDQ0loOXowajVJOEFzbEpna2o4WjN0ZWJoUVVPZEFMa1dKTml1Rzg5WkpWR29OTFFoUnVYOElzN2g0Z2lodw?oc=5",
       "type": "M&A",
       "value": "",
       "area": "",
@@ -2705,50 +2749,6 @@
       "value": "$15 billion",
       "area": "Oncology",
       "modality": "",
-      "stage": ""
-    },
-    {
-      "date": "2026-10-19",
-      "headline": "HK-listed Metis TechBio, Eli Lilly strike drug-delivery deal worth up to $1.1 billion - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcWhESUZ4NjZobjdQODA3TjdmRnVaTjVHTm1ScVpNWWtQeHhqb0xQTWh0Vk5WYlNTV0h6em5IYV9EeTFJWWI4NllaMnFXLVV1QnhfYU9NTkhRRzlGclJoaF9GQWNGS3M2S0ZWQ0h6UURRem00ZkxkZVVsLXg3WEJ0T3Y2ZndhWUJENkdwVXYwUFlJdw?oc=5",
-      "type": "Deal",
-      "value": "$1.1 billion",
-      "area": "Hepatology",
-      "modality": "",
-      "stage": ""
-    },
-    {
-      "date": "2026-10-19",
-      "headline": "Roche does $400M upfront, $15B deal with China's Hansoh",
-      "source": "",
-      "link": "https://endpoints.news/roche-does-400m-upfront-15b-deal-with-chinas-hansoh/",
-      "type": "Deal",
-      "value": "$400M",
-      "area": "",
-      "modality": "",
-      "stage": ""
-    },
-    {
-      "date": "2026-10-19",
-      "headline": "Silence Therapeutics: Downgrade To Hold On Merck KGaA Acquisition And PV siRNA (SLN) - Seeking Alpha",
-      "source": "Seeking Alpha",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPN3BrOHl0eVFyX0I3MmpKVmpoUWE2TDZubnpFcmtDblBxN2xYeTVtVVV0MHBUZHdPSDl2NWwwcEpoMWR5ZUlvUnhhVC1mbGRtLW9oQ2JwN1NUNGd1WkI5ZHNwckdORlMzLTV3Y0xEUm9EZlZSc2EyOGtaU0VJaFZncThwRVZrNVVGbWJ3ZzdwcjRQbmh2VkhCY0xLR01nYnp3X3pxQlViWGg1dmFBWG5IT2lyd2gwMk11VkE?oc=5",
-      "type": "M&A",
-      "value": "",
-      "area": "",
-      "modality": "RNAi / siRNA",
-      "stage": ""
-    },
-    {
-      "date": "2026-10-19",
-      "headline": "Merck KGaA bets on RNAi with $1.3B Silence buyout",
-      "source": "",
-      "link": "https://www.biopharmadive.com/news/merck-kgaa-rnai-13b-silence-buyout-blood-disorder-polycythemia-vera/833336/",
-      "type": "M&A",
-      "value": "$1.3B",
-      "area": "",
-      "modality": "RNAi / siRNA",
       "stage": ""
     }
   ]
