@@ -1,6 +1,17 @@
 {
-  "generated": "2026-12-05T15:32:19+00:00",
+  "generated": "2026-12-06T15:35:34+00:00",
   "deals": [
+    {
+      "date": "2026-12-06",
+      "headline": "Legend Biotech: A Prime Acquisition Target (NASDAQ:LEGN) - Seeking Alpha",
+      "source": "Seeking Alpha",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPM1AyVkstV3Ywb1YyUEF1TGNXc1dqMk9PNV82LVp0allnZE54cVl3Y2MycEhNLWlxVDdWNWJDZUtPWnZqTGJpeUlMWHlPdEZTcWRJQ0FhUnJYdWdfWlM0V3ZCRi0wLTFTM09oNUFyLUFHZEtGWEZZalU0bHZTUldPbFl5TnpHTzA?oc=5",
+      "type": "M&A",
+      "value": "",
+      "area": "",
+      "modality": "",
+      "stage": ""
+    },
     {
       "date": "2026-12-04",
       "headline": "Merck KGaA & Bio-Techne: Inside the US$11.3bn Acquisition - Healthcare Digital",
@@ -140,6 +151,17 @@
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOW5CWjRmeXNCaDFJTlk2UzBiLV9KenBzczN6RGd5X2JxNUJDbm5Mc1N2UFlEeXRDYkY3RXVuU0xVWHBtb0Zpb1FhTWdIbFdnZV9DWTVzOEMzUW5GT29uRWdQeC1STGk4d25OQ1Flb01SYmtmeG9wSkxMdUdrTWNxSGR2WDBIQQ?oc=5",
       "type": "M&A",
       "value": "",
+      "area": "",
+      "modality": "",
+      "stage": ""
+    },
+    {
+      "date": "2026-12-02",
+      "headline": "Gilead adds targets to Genesis AI alliance in expanded $1.3B deal - Fierce Biotech",
+      "source": "Fierce Biotech",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbFRDTVQ1eU9QdGNPdWhTTDhtU18zWXRVZFhSbVZLeUJKTVhnU2JTNnhmM0V6dE5TLWYtRzNUeklRWGVMcUYxQ3lxWGVvaDIxd0FTWW9vYTdNT0RyVG52QWk3bm9WYlJZUUV6aXFlcU4tX1Nlc0ctOTkxMGJMVnNyVkluRnktOFBCNUdFejNfamUyMFVHdTF2NFZHbw?oc=5",
+      "type": "Partnership",
+      "value": "$1.3B",
       "area": "",
       "modality": "",
       "stage": ""
@@ -443,8 +465,8 @@
     },
     {
       "date": "2026-11-25",
-      "headline": "Bayer Signs Cancer Drug Deal of Up to $3.25 Billion With Hansoh - Bloomberg.com",
-      "source": "Bloomberg.com",
+      "headline": "Bayer Signs Cancer Drug Deal of Up to $3.25 Billion With Hansoh - Bloomberg",
+      "source": "Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTU9IVENxaUxJaVBoaGFMN3c4clBJOFlpUm5JOEVlRVp3dnNFWnRPTmNPUTRmYUp3UzRMYWt6SXRqeUhnM2hSVUhxR3ltQk14ZV9tV2lJT2MtMGRZRnRtNTA0WWhHQ3FvakFwQS1yWWc0S05Cenl0QjF2S2kzU0l5VlJ2NDJzZHdyUGVRRVU4NWdVR21wNk10enNBRHE0cTJfZGVsYjJJakpvWVRxUFBOMmZxOA?oc=5",
       "type": "Deal",
       "value": "$3.25 Billion",
@@ -1572,6 +1594,17 @@
       "value": "$411m",
       "area": "",
       "modality": "Protein degrader",
+      "stage": ""
+    },
+    {
+      "date": "2026-11-16",
+      "headline": "J&J looks to buy Ollin Biosciences for up to $3.4 billion, FT says - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVDdoMUVmUElPQWl5cUQ5T05hRnlDZW5iR2xqRVlfOUowRnpJemQ3bmM5N2FHMEhabENZR0FQSWJWbzhteHlrVi0xdWY3dS1yZWNJMjA2WEZ3QlVabHRERXV3RVdSa0lwWlhrZkk2X1JMNkpTdHlXTXhNTk1ZbmdYUTdhYkdjUnc?oc=5",
+      "type": "M&A",
+      "value": "$3.4 billion",
+      "area": "",
+      "modality": "",
       "stage": ""
     },
     {
@@ -2715,39 +2748,6 @@
       "type": "M&A",
       "value": "",
       "area": "",
-      "modality": "",
-      "stage": ""
-    },
-    {
-      "date": "2026-10-19",
-      "headline": "Telangana: Anti-Pharma City committee alleges forcible land acquisition - The New Indian Express",
-      "source": "The New Indian Express",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVlllc3N6VnZOa2xLdk1jQVYwckFvdDRyUmhhdS1HWGxjZVNrN3BZeGNueDVUeXJiX0ctdWh5bmV4YWJxYmpYOFhUc1VMQUQ5dEJ0M2tKV0lrVlAzSzFkbmduMDJYTUdqSTREZEZPbTg3S0FzZGVsZWpyZzZCU0pGX195WnBVU3NHMkd2QjJfWlFiS29nYlFVYXVpd1FZZVNpcDBPLVJWQjFieVF2TVFQUVo2SERVLUtBbXVocl9QUnVOTldTNWQwaFJ1bm7SAdoBQVVfeXFMTnZ2M2xOTjNiVjZRY1FDMVh6N3JjbVd3R0dUMDJoTzU1bnE4MzIzcDByNkRrcGJxekNvRXRxY2hNa1lRTU9VdjFpdzN0V1NoRzRQdHZRWXdILXhBRTF6U1ZaTllnQXNPX0NraExTSmxCN3FCMUEzX0JUbXRuTVcwRVplMlNvUHozYWJLeTRfRkhyUm13T0FseUZOc3lrT3pDV3FJVy1ubmpVWm5ydEd3SnVHVHh3LUdxQ1pSSXNMaXp5QmN0eWxnSzdHYUNaWjFNOE54YUd6LUV1Wnc?oc=5",
-      "type": "M&A",
-      "value": "",
-      "area": "",
-      "modality": "",
-      "stage": ""
-    },
-    {
-      "date": "2026-10-19",
-      "headline": "Citi Pharma gets CCP Nod for Pakheim acquisition - Mettis Global",
-      "source": "Mettis Global",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQa09fbGVYV1BwMk1SY3NIVVpfX1hjbWc4c3dNMEFIZ0pjZkJpbnNyRDNSemZuZ19BV3F5TmhLd1ZlR2o0NHV6c0VMSno3bGo1SmF0MVBMNHhNbzIzek9hbXk5Q012M0dmX3Y2N2dLd1dJdmRVWUZubzNTYVZCLWVQc3hRQTZUTXM1NldRSHloZGpHQ3ByVTQ1eDJIbEhwNTlPWEk4OW9IV0RpTi00?oc=5",
-      "type": "M&A",
-      "value": "",
-      "area": "",
-      "modality": "",
-      "stage": ""
-    },
-    {
-      "date": "2026-10-19",
-      "headline": "Roche and Hansoh sign cancer drug deal worth over $15 billion - Quartz",
-      "source": "Quartz",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1CZmhGcmROQlQ1a3FkVUNhVVNQSDYwMXZ2V09Qb0RLS1pXQUJJbmRYcjl4UjBsRGFKMVhqZlk5SjlXS3dSQmYwNGR3TjNLV0Z2SmM2TUh1OFFkN0NwQ2lOTUFxLWtYOHc5b2wtTUM2WDJTLVVTQ2dzdHdSQjg?oc=5",
-      "type": "Deal",
-      "value": "$15 billion",
-      "area": "Oncology",
       "modality": "",
       "stage": ""
     }
