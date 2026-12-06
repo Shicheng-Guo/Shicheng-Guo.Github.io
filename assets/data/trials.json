@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T15:57:03+00:00",
+  "generated": "2026-12-06T15:58:42+00:00",
   "trials": [
     {
       "date": "2026-12-05",
@@ -19,6 +19,17 @@
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONkw0dENOM2JKXzJfT0drOFhfMGtEVXVzT3BLRnp3VjhBemYwZFVjZE95dmJ1RnFYVHEzTmlBZm9rUERra2l6bS1fQUpBTUVDU0NXM0xnWE9VY3RRVjd1MGhFTDg4QVBhZzZPcXFYSG96NjVjRTExTmlRNEh0SERCem0wZ2J3a1RjQllBb3F4SXdmWWdHWHdCWXBubWpWS1RHOVZwdWlRQUR1bjBN?oc=5",
       "outcome": "Readout",
       "phase": "Phase 2",
+      "significance": "",
+      "target": "",
+      "moa": ""
+    },
+    {
+      "date": "2026-12-05",
+      "headline": "Allergy Drug Pipeline 2026: Top 5 FDA, Clinical Trial Updates in Anaphylaxis, HAE - HCPLive",
+      "source": "HCPLive",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMkJYRDJuVjhLaGQ0aFpUMkNKVHBfUHFvYmF0UkN3QUkwTkFvSm1BSXlwWC1YZndpZm9EWU9mT0h6UjFPa1g4eUJhaGRobHJ4bFR4MDdvLS1HT2hBNEhXRTNfWHR3ZVNTSEcxVktSYjZBWV8yRkliOVJuU2NfMTF2WmlrVHU5VVoyaXVuSDJWcw?oc=5",
+      "outcome": "Readout",
+      "phase": "",
       "significance": "",
       "target": "",
       "moa": ""
@@ -116,6 +127,39 @@
       "headline": "AbbVie (ABBV) Advances Depression Drug To Phase 3 After Positive Trial Results - Yahoo Finance",
       "source": "Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcFVzb1V5SW5jdWloWTU0eWtpLThKREZQY09LZHdJdFlwMHl6UzZMdTQ3d1RLWXhJaV9faWJmTDc5TEY0MWU1QjllaUFYRzNDTUhWaDFaQlUzMHhLWjl0Q1h5NVMyMk1pYW9haDRNWlVCNUQ3MWx4YVFIckdIVnJsVEV1bHVYcHJnWFRiNzM5U3hYSFd5RFNidlJ5eHFIQQ?oc=5",
+      "outcome": "Readout",
+      "phase": "Phase 3",
+      "significance": "",
+      "target": "",
+      "moa": ""
+    },
+    {
+      "date": "2026-12-04",
+      "headline": "AstraZeneca’s Tagrisso Combination Reduces Risk of Death by 28% in Updated Five-Year Lung Cancer Trial Analysis - Yahoo Finance UK",
+      "source": "Yahoo Finance UK",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOU0JvNjh3dThFc0J4RUI1dmFPUklBdEJBZVpoX2c2Zl8ybGZhcG02a1RIdGtadWl4ZzBDS2xLOVV2U0RqS0NZU1FUbGJxajdpdzNMN2txamZqdEtPY0dZdDY5YzBBZnp6SFhhTV9TMU9Zd3VTUHlwa3RnWUR0NW1URHdfbERjcUVqQ1lCeG15dXlIU2xLaGFGbXdB?oc=5",
+      "outcome": "Readout",
+      "phase": "",
+      "significance": "",
+      "target": "",
+      "moa": ""
+    },
+    {
+      "date": "2026-12-04",
+      "headline": "Elebsiran Plus Tobevibart Meets Phase 3 End Point in Hepatitis Delta - AJMC",
+      "source": "AJMC",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcFozX1BzcEphTUJ3aTU2c1VRNGxxMnlaX3VsVUlIbk1BWEtkSGt0OUJlR2EwMFMzVi1GazUzeFBFcDFXNWxVdmE4bmdKV04yX083aVA4NmdEVzdTQ04xaUZXRDNCd3B0eXkyalVkb21DQVZNRXBBM1lDbmhCMWlYUlhub2dhNnNDNmRWcElmVldfX1ppdnRSVE1R?oc=5",
+      "outcome": "Readout",
+      "phase": "Phase 3",
+      "significance": "",
+      "target": "",
+      "moa": ""
+    },
+    {
+      "date": "2026-12-04",
+      "headline": "Empasiprubart was noninferior to intravenous immunoglobulin for grip strength in a phase 3 multifocal motor neuropathy trial - 2 Minute Medicine",
+      "source": "2 Minute Medicine",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNdXRVQ0lhNW1xZG8zVVl1TDFYTUp6TWZLUjNsU1c2WFlPVFlsT04tV1VoRm5rYU04SW4wODBadGRyWjdtMWRDQlBVaWdCT0lqVFQyOXVxSzZ3Y1Vnc29YeXpvNVFodG1OX3dCVmZLU2pGWXdpTHFub1ZFX1g4Y2pkTFZoWjNiUVdMNWxMRTI5VDREOEUxb2ZPSmlxY0dLcEN2YkJFa0dyNU5ZR2xhdk8yMkZKUkZ2VktrZVdXTVhyU2tfUC0zakg1dW9sVnoxdGlWUlN1QWhSMnZDZ3I3ZG1VSTRoR1ZZbkhyMmNEOWd3?oc=5",
       "outcome": "Readout",
       "phase": "Phase 3",
       "significance": "",
@@ -486,6 +530,39 @@
       "moa": ""
     },
     {
+      "date": "2026-12-03",
+      "headline": "Biogen Announces Topline Phase 3 Results from the - GlobeNewswire",
+      "source": "GlobeNewswire",
+      "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQWmdlVjlqVVVieWNZdUJ1ZGVFdUFNa1pDdHVSdjJYYUpJNUwzSm5JQWxsRkRHZ0Y1a2tSREE1blZZRWZjX1U1bzdjMW1oMjR0WUlqTi1GT1luYktSLU5kZWUwSU9Na2JVa2dESDVNV1dadnBHeHd1aEtGa3UtRGJ3RDI5RDVmM05LWE0zdGsyOVltQ2ZuSEFBMy1qT0VvY0hhYnpfQUh1SDJrS2YyelFkREhOVDdYNk5wbTRFWlFJT3BLUFRtUHE4NUxhQzM2VzlwV2dZcHktdGV2eXlHWXpfY1c2WXNUSExhSW1lTDh2Q2RvdGxRQ0RrZHk3TXJSSzNZU3NHcjhhdVRWV3RieG12RzhQRTNlUE1KSkJCa1dxbGtMRGVqSDBxQjdmeXl5ekZwaXN6QnB4TQ?oc=5",
+      "outcome": "Readout",
+      "phase": "Phase 3",
+      "significance": "",
+      "target": "",
+      "moa": ""
+    },
+    {
+      "date": "2026-12-03",
+      "headline": "Biogen gains 11% as mixed litifilimab trial results lift shares above 52-week high (BIIB:NASDAQ) - Seeking Alpha",
+      "source": "Seeking Alpha",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSWhydm9IMXJNdVdBdnNmWlAtZ0xwOWZQbVdoMVVIRXFlTjZ5YkZUdW0yUGJTMkNqT2dZcUN6ak1zQ2Z4UkpoUlUzTVdBTEVIYnJVNjFYY0lhMEd0M3UyT091LVEyYzIxVW9SZ2RlS3JfRDBIY05yTTR5LThiTkdfN19WUm83azN1MzU0RVlUN1pBOVBHV2dldU54LWtUcHBtVjRzbUxmQW9IWjVMdE9YX0VIakRuS1RzclF2dkRnWEpRSU1JN1E?oc=5",
+      "outcome": "Readout",
+      "phase": "",
+      "significance": "",
+      "target": "",
+      "moa": ""
+    },
+    {
+      "date": "2026-12-03",
+      "headline": "GSK tests Shingrix in heart attack, stroke trial - STAT",
+      "source": "STAT",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNLXB5N0JkNjRBMTRJdlFkaHhqbW9jYzM4cTFaYWtyTC1RaWkxWXVheERRTUlzR0VtdjNrM1dnNEYwbVN6alVhcVN3MjcwbmR0R1Vuc2JmeVJXLV9lQ29CY2dyd293VTBCdXlYZEp3NEJDV283T001QmRGMFl2MGhvZGNhM052OWIwZUF1VGhjY2lYRmZRZFQ2cnJxRUlxdw?oc=5",
+      "outcome": "Readout",
+      "phase": "",
+      "significance": "",
+      "target": "",
+      "moa": ""
+    },
+    {
       "date": "2026-12-02",
       "headline": "Biotech billionaire Robert Duggan gains $5.6B in single day after lung cancer drug trial success - VnExpress International",
       "source": "VnExpress International",
@@ -608,8 +685,8 @@
     },
     {
       "date": "2026-12-02",
-      "headline": "Argenx Flags Positive Result in Late-Stage Autoimmune Drug Trial - Bloomberg.com",
-      "source": "Bloomberg.com",
+      "headline": "Argenx Flags Positive Result in Late-Stage Autoimmune Drug Trial - Bloomberg",
+      "source": "Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMWJId3o2b0tqNElhTU81UUM3VDdNZXQzTlZpazM1OFNHeTlKWHJQQlJUZHp4VnpsWC1YRHhoakNJUUFMbWFLRm5VelA5cDF1aVpvdm42ODU2NkN2bmotTzhYN3FLXzRGVmNwUnR6WHRKSmhVdXFSTU90eEZ4SmtVOTFzWk9nZXc3YWlBc3dLSkxRbWdYY2o2QW93UktSMzUwVGpEcjFFbmVvZzBDMEw0VmtiLUZnQQ?oc=5",
       "outcome": "Readout",
       "phase": "",
@@ -1516,6 +1593,17 @@
       "outcome": "Failed",
       "phase": "Phase 2",
       "significance": "Missed primary",
+      "target": "",
+      "moa": ""
+    },
+    {
+      "date": "2026-11-30",
+      "headline": "Zenas BioPharma Announces Topline Results from Phase 2 SunStone Trial of Obexelimab in Systemic Lupus Erythematosus - Yahoo Finance UK",
+      "source": "Yahoo Finance UK",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUXNhc3Z1U3pxUElFYUktWXdadmdaSWYxRUpJT1Y5cUZsdXp1Wk9ndENKSHE4QlBvbjhUaVNMT2tPTWdVZmEyQjYtM3FKRWtxUHNIUlluN3Z5c0EtRk5FMm5vNzJiYWdMNnRrNmYzYjdUWlpSNzgyYmRhTm92MDczSXVEbVdiVVlyRXNCd3pHQ1FreFcw?oc=5",
+      "outcome": "Readout",
+      "phase": "Phase 2",
+      "significance": "",
       "target": "",
       "moa": ""
     },
@@ -2660,94 +2748,6 @@
       "outcome": "Readout",
       "phase": "Phase 3",
       "significance": "",
-      "target": "",
-      "moa": ""
-    },
-    {
-      "date": "2026-11-23",
-      "headline": "Phase 3 trial of 64Cu-SAR-bisPSMA reaches final follow-up - Urology Times",
-      "source": "Urology Times",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdVRjeDh4cFZGVlFuNnVhVmFfUXpLako4MjVyYWdiLUJsajJKTHJIck1TMXFpTTlrSGgyUEFGZDZ2RlFfdC1XYlNLRExNUXBNUjZlcWhvZVNDckdqd1BSSnQxSEZ5MmVqOTdyMVljNFB6Q1VSVGlQcS1XNHBfZWh0STJwN2dDRFJlTkg2Qk5MM2lZbXNfZlE?oc=5",
-      "outcome": "Readout",
-      "phase": "Phase 3",
-      "significance": "",
-      "target": "",
-      "moa": ""
-    },
-    {
-      "date": "2026-11-23",
-      "headline": "Novartis announces Phase III ORION-4 trial of Leqvio met primary endpoint - TipRanks",
-      "source": "TipRanks",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPU3JPT1Q2ZkhpM1VfdXU1RnR4bXdYQW5GRFV5aVBuUW15YWdvcVIyaUpwZF9acGZILUFiSGZDbHZqb1ZLZjNXWlpTcXBPMFRsRmZ0OFZUeEpLU3VrakpvdkoxcDE3NWEya0hWWDEwOHNTVFlfR3pqOWZpUjdvNmN0ckhTMlM3T0RseWdhSG1uQS1BQnVMbzhxbEdocHZFVmd0bkN4VmRSQ3p5d0NaMmhtN2Jqc1ZiUDBZNzFxMEZlQmQ?oc=5",
-      "outcome": "Success",
-      "phase": "Phase 3",
-      "significance": "Met primary",
-      "target": "",
-      "moa": ""
-    },
-    {
-      "date": "2026-11-23",
-      "headline": "Ahead of Phase 2 CALMA Topline Readout, Ascendiant Capital Markets Raises IGC Pharma Price Target to $6.25 - Newswire",
-      "source": "Newswire",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbkxHNEljcVluWHYzaXJzbDdvQXpRLURWN3pNME1udktEcVhvQmVsN1lra1VkRG02OW9DODNjbHRhN0RSdTdQWmw0d3NBdHc3U3BHdmVyMERyOHlpWEJJZkdFRHJweUtPejBCcDlac1FESzA0bDVlTDFlU3BXaFFYdkp2OFdGZjhWRFB3NjRRS1Jva0NiZXdYeU9LNXpnM2UyRUl0OGItTQ?oc=5",
-      "outcome": "Readout",
-      "phase": "Phase 2",
-      "significance": "",
-      "target": "",
-      "moa": ""
-    },
-    {
-      "date": "2026-11-23",
-      "headline": "AI Drug Developers Post Higher Trial Success as Deals Hit $46 Billion - PYMNTS.com",
-      "source": "PYMNTS.com",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUkwyRzdOT3N2OEs4VDcwclNkNEc0cUNIekhnX0RQTElxZEg0OUVMb3FCeG5mNjNXWnF3bENfQnEtWXpHQzEwc21sbDVnRERXNGNZX2F6Yk52QUU2Q21BOW9uMVBEWDJVZkN5YmZwZDhUQUNibEFQakFJaXFuRHc1OGp1UlhXb3JsekZsZmh1WXpUM2pSaF85bjR0Qnp2SEFZWUhJSW9UejVpWjdMZkNGNVJvWWM0ZDcyM1NmRkpER29vVHVG?oc=5",
-      "outcome": "Success",
-      "phase": "",
-      "significance": "Met primary",
-      "target": "",
-      "moa": ""
-    },
-    {
-      "date": "2026-11-23",
-      "headline": "Dogwood Therapeutics Announces Halneuron® Meets Primary Endpoint with Statistically Significant Pain Reduction vs. Placebo in Phase 2b Study of Chemotherapy-Induced Neuropathic Pain - Morningstar",
-      "source": "Morningstar",
-      "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQQkZrTFJhVmtoWVdYNmJpM2tROTdSU0hZUmN6UHFNZTZMdHhrdEwxRlhrbHdFTXROczd2a2U2bUJIM3Z0MUNSd3FIVlQ5SWFPVnpBQV9XNmFxR0hfdWVXd1J3TGdkZnFYTXcyZXdJYkx4Q3BYU0ZIRU9abkc5dWRHdW9CMlJkclFRNlBock9GYmdla2JRWEIwdXVxLVFHSm1RSFYxVXZCb3NsNUlVN0w4QlppYjNtc3U1bGdlM1VYNUdFTW43NEE0U1NqZXc0d1dleGp5RWVSTGVHdmZ2T0hJOWs1TkhIU3liVW1yLWdiWHBHTFhqZDlBamVXRVVOWk1fd0RPVmFuMXRkTkQzdTVpMG03OGMtTWc3ZXFMZEduWjBMVUZrcGo4ZGNpUVl2MVNFcExtR3NPbGxhSGJxQTdNbUcxSmR0NHdGZmJBYXJhVjltRm9FdFE?oc=5",
-      "outcome": "Success",
-      "phase": "Phase 2",
-      "significance": "Statistically significant",
-      "target": "",
-      "moa": ""
-    },
-    {
-      "date": "2026-11-23",
-      "headline": "KT-621 Meets Primary End Point in Phase 2b BROADEN2 Atopic Dermatitis Trial - HCPLive",
-      "source": "HCPLive",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWGJERkkwaXM1c2VEeXQ4ajZESjl3My1ZN2VJS0xRTmw0NWJmNnpXMDJ4RHRiTFVlRHljdzFHeWtFeV9hdTRzRmg4MUQzM2pXQ3JvUHVsdnFtNnRTVGxreWhxNHIzMlNNcTZMdG9DZzN6bWJsN252SnpROGp0NXVLMHZZWGwyMnozSnNheUw4aExWOHRtb0duaTJybmp2SEZBajV0MEtQcw?oc=5",
-      "outcome": "Success",
-      "phase": "Phase 2",
-      "significance": "Met primary",
-      "target": "",
-      "moa": ""
-    },
-    {
-      "date": "2026-11-23",
-      "headline": "Kymera Therapeutics Announces Positive Results from BROADEN2 Phase 2b Clinical Trial of KT-621, a First-in-Class, Oral STAT6 Degrader, in Patients with Moderate to Severe Atopic Dermatitis - Investing News Network",
-      "source": "Investing News Network",
-      "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQak1MVGI4TEVxM0NWVkstZC1PN0NZdy11NGtjWXZBWnllRDFQZVV4Y0t2LVYxaFJDd3VIdnA1bkhrQ3RkZENOMk1paFNta1pLc19vZklmRy1wQnJIRkF6RXdqQ1JaTXc4MHFZTVJxTjAyRF9JRGxUeWdvOXFCbHRXcURQMWRWLTZJVmpQZllPamFTVzJQYUtPWEV5Uk53YmVCdnR6V0hJMzB1ZVFOZmhTNlB1dVFBS280SXlPcThyeWdKMHFPSWNIUTJHU1JKYXN5bVdYZWFVWkdIUWFRSVFGZDl4UWZ4RmJkUTdGNG1tNVN2MWFaMnhjNzFURm5LWVhDS0I2OGFsSnM0VFpQMG91VnRGSmtobzdqY1F2OW9FRDhUcV9xTW9KZnZxQjVZSFVpWUttN0h1aw?oc=5",
-      "outcome": "Success",
-      "phase": "Phase 2",
-      "significance": "Met primary",
-      "target": "",
-      "moa": "Protein degrader"
-    },
-    {
-      "date": "2026-11-23",
-      "headline": "Arcus halts late-stage pancreatic cancer trial after failed interim analysis - Reuters",
-      "source": "Reuters",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOSFVlcGdNazE1cU1SVm5CdWVtbzQyUFh3cHZSUDExX1JlTXdqS2laVGs3cUcteEtldjFxX3FzMHhpVGxIM1dkNUgzTWhJdmtqMDRWam5EVUoyOVQ3aGNWZ1RoNTdRcUhkWkF5LV95S2RNS20zenVvMEI0Y2FURWxlVGd6T0ZvZWdsYlFiX0JRV3dELUx0RE14RkItSW84WS1DbnRDVnZVcHpEMnZXejZ0Zl9iOEttcTQwWnRUeWVfcGtKVXBTeGR6Wm5vWjlEYno3RE9jOU1tY2ozMXFxMGt3d05R?oc=5",
-      "outcome": "Failed",
-      "phase": "",
-      "significance": "Missed primary",
       "target": "",
       "moa": ""
     }
