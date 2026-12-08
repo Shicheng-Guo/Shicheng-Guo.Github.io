@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T21:01:16+00:00",
+  "generated": "2026-12-08T19:48:05+00:00",
   "items": [
     {
       "date": "2026-12-07",
@@ -28,6 +28,13 @@
       "source": "아시아경제",
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE10TUhkOUZxWjdmV1NJQVNiRVVVZzVQVzRZYkp2eUZQV2tneXg3SGE4VWZjTld2aGtkMFlublpLSi1XZHJ2blczYUs5bnhwLTBXTTVBVF9MZDNzM0tHdEQ4OURsRkY?oc=5",
       "category": "Data/Cohort"
+    },
+    {
+      "date": "2026-12-07",
+      "headline": "Study: 7,500–10,000 Daily Steps and Faster Walking Pace Linked to Lower Mortality Risk, UK Biobank Analysis Finds - Mumbai Mirror",
+      "source": "Mumbai Mirror",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9rSFFNcUxkazJlVDl0Z2NTTW1QS0hzVlkzRE9aQndoNnhTa1lKcmROX3NyRmpLRUI4OHNsSXlEdDRFSjRGbmJ1ME4tRnBQZVlvYnhiOFU1NDZ6Y0pzbktlbFQwMGJVZw?oc=5",
+      "category": "Research"
     },
     {
       "date": "2026-12-05",
@@ -304,7 +311,7 @@
     },
     {
       "date": "2026-11-10",
-      "headline": "All of Us Researcher Workbench: OMOP & Genomics - CASRAI",
+      "headline": "All of Us Researcher Workbench: OMOP Schema and Cloud Enclave - CASRAI",
       "source": "CASRAI",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WaEpucFlyQm9pVjgwRkRmTHhkTG1GSExlTzJ3X2FiZmlOMV9HTzNqdVBpWlF6X1c0Q3N3dmFQVVFjbWhLdXlTczNSMExoejctQ3hEdjdTRUQ0a053cUUzTzZCSGd2Z3M?oc=5",
       "category": "News"
@@ -2093,13 +2100,6 @@
       "source": "Healthcare IT News",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUUVTdDYxeHZCSzVuUXpRTmMtbHR0WU5hclN4bldXdmpkUmdzQTkwT0I1QTVSZW1oeFpyUGV1VGFBMi16VG45bjFHZ3RDWS1rSFBzekg3WlFmSENjaUxzdHZoU1JXYmVPOXlzWWZMR0JCMHc4VTJWQVRrTEJqZDRQSDQwaEd1QTRoVUcxSUo3emJVOFktMjBDZjY5ZWJXd05pY2d3?oc=5",
       "category": "News"
-    },
-    {
-      "date": "2026-07-02",
-      "headline": "NIH’s “All of Us” Milestone: Closing the Data Gap in AI Drug Repurposing - Foley & Lardner LLP",
-      "source": "Foley & Lardner LLP",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVnlucEd1ODNDSnUwTFAtZmN0YmlzYzBrRk5GN2NoeWM1dFNYV0VJNkpvNWg3QU92Z3p3TllMVjUzM3N3ZWNzTzJsNjAyZkN2MEhpVHB3U1Z4dW5xYmNfY3FtM21SX2ZSNm9wbS1lUFUwYlJad2ZWYlhpX1V6bWY2VW1ObERjRzNHOC0zRlFlY2ZvLW9kemlBZC03d0Nkd0N1R0lIUTVxY1F5X0ttV0RWLUtTSDlrWExXdzhmQzJB?oc=5",
-      "category": "Technology"
     }
   ]
 }
