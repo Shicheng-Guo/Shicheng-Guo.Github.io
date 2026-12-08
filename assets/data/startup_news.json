@@ -1,6 +1,20 @@
 {
-  "generated": "2026-12-07T21:43:02+00:00",
+  "generated": "2026-12-08T20:14:41+00:00",
   "items": [
+    {
+      "date": "2026-12-08",
+      "headline": "Brain health biotech raises $1.3 million pre-seed - Startup Daily",
+      "source": "Startup Daily",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTWhhMDgxNUl1TFY5S0R1TGR0R05wZUMtSUM3NkxqMkw0WGozUGFiQlpSSmk5LUR3ZUtxQlN4Q3pWVmxjZ2dGZWFYbE9qZDdsV3pPemdwVlF4R1pEZFN2UmdRS1NlRjl1TFMzTlkwY05ob0FYczU5YkZaQ2ptZ1FhQnpmdjl1bmgyNlBTMGFSZ2xLU3A5cW9B?oc=5",
+      "category": "Funding"
+    },
+    {
+      "date": "2026-12-08",
+      "headline": "Immune-AI Startup Epana Emerges From Stealth With $118 Million to Pursue Remission in Autoimmune Disease - Wowtale",
+      "source": "Wowtale",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1CdkpBd3hvelZjdEl2dDViTmt4UzJ0N1RCS0Uza3dVSTVxbDhBY0QzNks5enY1VmZTZV9hYzl1bDJtS3M4WmtnWHJ5ajFSRXNlT1hj?oc=5",
+      "category": "Funding"
+    },
     {
       "date": "2026-12-05",
       "headline": "AI-biotech startups raise a record $15 billion, Crunchbase finds - Superpower Daily",
@@ -112,13 +126,6 @@
       "source": "GeekWire",
       "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4xZGpsQTNweDJpREFObWdta0tnRW9zSUxKYW9LX1N4WWZmRF9UYXVUUl84RHlOcXVRdXNFWEo2SkJoX0RCNzBSWWdn?oc=5",
       "category": "News"
-    },
-    {
-      "date": "2026-12-02",
-      "headline": "Fierce Biotech Fundraising Tracker '26: CatalYm raises $153M to race Pfizer; Alterome bags $140M series C - Fierce Biotech",
-      "source": "Fierce Biotech",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWnNIYUVmZkJnUzFkM3dqNFpZaFZRRUdTUWNxb2lMeDY4NklMMGJobEM0NDU3LUQ2ZmRhYjNNaTlRM3N4MzZHOExoV3BGQXk1a1dKNDFHaHlrT0RZX3pYd0g0OVhlNnZobEtEdzBtLTh3ZnRsSWFpbGNjRVVpU1VIMA?oc=5",
-      "category": "Funding"
     },
     {
       "date": "2026-12-01",
@@ -1304,6 +1311,13 @@
       "category": "News"
     },
     {
+      "date": "2026-10-08",
+      "headline": "GenScript Launches Life Sciences Startup PitchFest with NVIDIA to Accelerate Biotech Innovation - Thailand Business News",
+      "source": "Thailand Business News",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSGdPT3hKN1BEVW1xcnVFZjVRazB4MmJyNXhlaXNjei12RWd2UndPRDhzWkZwUTJxZnJaVmF1MWZRdFcyQTd6X1hlYjJOOW40YTNHMlpRQVFIRl9uS3lvVjJRZktqQXIyUXRCSFBfckhTbDlWUm9mRll2V3N0SzBqUDI2UElxU2hybE1jZHgyQXdBN3pqNkdXUno0QlRDUmM4aVBDeEhMZnpKVzRGMmJTaVZqenZZVjMyZ3BxZ3hIcml1R1JhcnZxck8tYlZsVXhMQnptZEpjeVcwQQ?oc=5",
+      "category": "Launch"
+    },
+    {
       "date": "2026-10-07",
       "headline": "France's Rivercell emerges from stealth with €22 million for AI-powered drug discovery infrastructure - EU-Startups",
       "source": "EU-Startups",
@@ -1669,8 +1683,8 @@
     },
     {
       "date": "2026-09-11",
-      "headline": "Novo Holdings and leading international funds are investing nearly DKK 60m in a new Danish biotech company - medwatch.com",
-      "source": "medwatch.com",
+      "headline": "Novo Holdings and leading international funds are investing nearly DKK 60m in a new Danish biotech company - MedWatch",
+      "source": "MedWatch",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ZSnNqcGh5OFRpODE2dTJnTE1JdGtZOXFKU0tzUWwwYnI5UG5MSWd6ZmtqR211SVJlVFg3UnZEZEF2X25TU2d5R2JPdlFhSl9hSE5JOHF3SmpjWFNvUEVoNFJXYmxfVDBwdDA3Sm12dw?oc=5",
       "category": "Funding"
     },
@@ -1735,20 +1749,6 @@
       "headline": "As investors dry up, national biotech hub aims to transfuse early-stage drug funding - The Times of Israel",
       "source": "The Times of Israel",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPV3RMVllCa3ZCWnhjYUdZVjdFQ3lVeDJVWjdTbGRXRk44V1g2MWlXM2JNRDlRVFNMeUxkS0pEM2dIRE9tdEM2ZW93ZG0tV1h5ckE4d1RfZldsS1dYOWMwdk9kWDdyYTdSd1hFOTlzNjZBc05sX1pIQTFhSXlJTTVwZzJHbFJIY0tDY2I1ejdiZDlyemFNLXBxMHlRMi01aVI0anBkRFJkdHI5R3luWjhZV2dzZWjSAboBQVVfeXFMT1psVnBROHZSc0hub0RBaWRrUzlEVURzNVNZcmpLUlR6N2VaTE5GR0JaU3NnQ2x5VlRyUUhjazBiejhEZjZ4WG10QVN1UXlwX3Y3TV9zQmMwdG12by1YOTdLNEozWjEtakowSGJ4bnZBbHo1SVpETEdDa1ZWUDVyVGdtT3ltLTFVaDl1SE5OUWJMcmlnSVQxdE9wOTgxX0RfZnZGNlRQQzdvX2lobkx4enluVDhUZ0hvZHBn?oc=5",
-      "category": "Funding"
-    },
-    {
-      "date": "2026-09-08",
-      "headline": "A Mass. biotech company had 'very encouraging' cancer trial results — then the funding disappeared - MassLive",
-      "source": "MassLive",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOWm5UVHRZaVFfaTcwRVJnRElrQVNRQzFyZjN4TVUwMVNHUzV5SmhBX1pNTm9kd3RKemdTeTdDd04yNlBmZHpJOWVjZVd4NkhGelk2di02MFdUZlp5NmxGOVN3Y21mS3lwWWtTMTA3SHVSX1pkNGlOV2c1MmhHal9GNEVCVHpubVdyWlhxOWhhWVRiZDhXME82UW1yVzlhUFVqSk1aUk5mdHBXRE4tVzhPa0QxVmZaSmRIZnczNkl5alF2VF9BNHNKTTNGR3lKT09Ld182blkwOA?oc=5",
-      "category": "Funding"
-    },
-    {
-      "date": "2026-09-08",
-      "headline": "Former Google AI leader lands $100M Series A raise for ‘biological software’ startup - Endpoints News",
-      "source": "Endpoints News",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSXgxVlFvM2hud0pDeVJiMGwzLXlpZnA0R3h3VzdtQ3FNQkxGdEEzX3ZMOUQtelNUR0d0QThQeV9MUHg1WXBvMWhPbDFyVE1QWXI1LVhnNFhsN3NNQmtpTmxQeXZBa1BNcE1lY3RoV21rdDE0V2Rzb2FZdnc0SDVZeEhGcndmNnlNZzZMRWpBVjJBYmJ3elp0aU44U056b1VJeXU1UWNZbFk?oc=5",
       "category": "Funding"
     }
   ]
