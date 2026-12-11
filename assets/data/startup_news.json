@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T23:20:18+00:00",
+  "generated": "2026-12-11T01:25:07+00:00",
   "items": [
     {
       "date": "2026-12-09",
@@ -37,6 +37,13 @@
       "category": "News"
     },
     {
+      "date": "2026-12-09",
+      "headline": "Sequoia-backed AI life-sciences startup Valkai raises $250 million - WTAQ",
+      "source": "WTAQ",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNWZsd1M4WHZuNzNoRXJvWC1UaFZMNHpqd2VpYk5xWFJMRWxLRUoxQjJQdDAyNjFKVW5DclNUQTdRMmtET1NTdHA2dkp4TTNvSWNzNzlFeVpsU21SejFtNEcyRTR5c09qaUhYb21PTHNuRkdERllvYWFfeXFnQ1h5TkdUeHFRZm5WbHkyY1FiX0xjUGJIQVVGVnZB?oc=5",
+      "category": "Funding"
+    },
+    {
       "date": "2026-12-08",
       "headline": "Brain health biotech raises $1.3 million pre-seed - Startup Daily",
       "source": "Startup Daily",
@@ -48,6 +55,13 @@
       "headline": "Immune-AI Startup Epana Emerges From Stealth With $118 Million to Pursue Remission in Autoimmune Disease - Wowtale",
       "source": "Wowtale",
       "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1CdkpBd3hvelZjdEl2dDViTmt4UzJ0N1RCS0Uza3dVSTVxbDhBY0QzNks5enY1VmZTZV9hYzl1bDJtS3M4WmtnWHJ5ajFSRXNlT1hj?oc=5",
+      "category": "Funding"
+    },
+    {
+      "date": "2026-12-08",
+      "headline": "Fierce Biotech Fundraising Tracker '26: Vivace closes $140M series E; Georgiamune grabs $95M series B - Fierce Biotech",
+      "source": "Fierce Biotech",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWnNIYUVmZkJnUzFkM3dqNFpZaFZRRUdTUWNxb2lMeDY4NklMMGJobEM0NDU3LUQ2ZmRhYjNNaTlRM3N4MzZHOExoV3BGQXk1a1dKNDFHaHlrT0RZX3pYd0g0OVhlNnZobEtEdzBtLTh3ZnRsSWFpbGNjRVVpU1VIMA?oc=5",
       "category": "Funding"
     },
     {
@@ -1486,7 +1500,7 @@
       "category": "News"
     },
     {
-      "date": "2026-09-28",
+      "date": "2026-09-27",
       "headline": "Exclusive | This Startup Is Using AI to Fight Off a Future AI Pandemic - WSJ",
       "source": "WSJ",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRjNTaGI1bG05OVA4XzBrSnJBZkVTQ1l1ZVpPdjRTdEZjdDZTekdQeGE3dEpKcnlzSnktZHk2bW1XcDZKMlplY1BSbi13QS1hMGNYQnpybnZhMTlydkt1ZUhmTktTYk1UQnhRQmRlTWxBWklyYUFxZEZlWFM0MmJjczBhNHBGeFZtS0FsczBxZVNkVl85VE9OVHJ3?oc=5",
@@ -1736,20 +1750,6 @@
       "source": "Express Pharma",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQN1AzRjBQam9KUWhacnVhckJfWHlqVEJYSTc3WHJQSjNrUWg1X0NRaTVsQ3dVazdZd3JIblFMR1lNT19JNGhxbkNhbU9NYlRLRElYWFFUSmRLVXZuZXZPVC1GWmphcHFOUnJRemFnSUVwUFpfejl0NEdwMXRUTnFRNVhwSTlEM255MmFKbGlSemVhNTRQMXdXZWhDYWZ1eDRJcGp3bHROYmxRLUdCVWo3QlJ5NkJKMzZ0b0tlV0t6MW4?oc=5",
       "category": "Funding"
-    },
-    {
-      "date": "2026-09-09",
-      "headline": "Alpha Genesis backs biotech startups with $50M AGI Ventures fund - Dealroom",
-      "source": "Dealroom",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOWhGNThiUU1UOVA3dURXT2pLWUxoSG1fbVhGUkFJRFlJZG1sZEFGblRwZlY4WENnRF9zZnQyMW92a2d0NFlKQWJMTmZIVXotal9IWnZTREFWVlIyUERrQzROaDJzSEpQQzFjeTZqcTR2eEJ5SFVPRFIxdmFwWVpGUVdtcTdRem1DdHZBN3hpRkJJOS1QUDdfOGFLQzRLQQ?oc=5",
-      "category": "News"
-    },
-    {
-      "date": "2026-09-09",
-      "headline": "Kura spins diabetes work into a Lilly-backed biotech startup - BioPharma Dive",
-      "source": "BioPharma Dive",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNemwtT3ExaXpzMHhPUGhfM2RnMFFLd3JicHJHeWNCU3gxYVZoSU9xXzZnNW9FTG1Nd1lCU0o4LTVkbmFzQU44SGRNZlIxWFI4N3NDb3YzUHZLZ2FESDl1OWFIRloxcGJzRnljbTVaUEdDai1jS0xONW9LS3JZUnF6RUk3bVE0enQ1SWN1UnFEX3ZXUWZ1TVRwOUtMUFA?oc=5",
-      "category": "News"
     }
   ]
 }
