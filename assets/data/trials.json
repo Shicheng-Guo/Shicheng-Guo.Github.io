@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T23:34:52+00:00",
+  "generated": "2026-12-11T23:57:04+00:00",
   "trials": [
     {
       "date": "2026-12-10",
@@ -119,6 +119,17 @@
       "outcome": "Success",
       "phase": "",
       "significance": "Met primary",
+      "target": "",
+      "moa": ""
+    },
+    {
+      "date": "2026-12-10",
+      "headline": "MBX Stock Soars 64% on Positive Phase I Obesity Drug Study Results - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNLV9IZjZZSWt1VzhRaS16T0pNaGpESThxam0tV2Zkb05yT2xtamhhTnV4Y3EzcXl6SmhKeWhjc2JxT1VfS2pVazUwd3ZKclVJaGVJd1I1eVZ6amFBcVhRUFVpMGhZS0Q3Z3BWM1BfSFROQ0hyaC1pT3JqQ09hb0t3Z1FoOGlEOC1nTjRyTFlPb2c5UQ?oc=5",
+      "outcome": "Readout",
+      "phase": "Phase 1",
+      "significance": "",
       "target": "",
       "moa": ""
     },
@@ -684,6 +695,17 @@
       "moa": ""
     },
     {
+      "date": "2026-12-08",
+      "headline": "Inventiva delays topline results of its phase 3 Nativ3 trial of lanifibranor in MASH, with an update now expected in the first quarter of 2027 - marketscreener.com",
+      "source": "marketscreener.com",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUlkyT1B5SjA4TlpvSTg3cFpxb2g4UjlsemlKTml5US1nMlVGV2NhYjAyeXdSWUc5Ykp1V0JYUkFROE1kYVZUbTZybGJrRDBJZkFaRXhyTzZ6Y2hJM2pYVGxncnk4d0phNXRSRUxGTXNmdThlNWxlTmJDRVozSkltSUVBMVhmbGZlRkgzY0lVYlcwbkx3NGhYcy1oN3dqSHM3LTgzWkhCR0pnQlRWaDN0Q1ROY2k4WDQtOXVGeXFsTHp6OTZrRkFMNXgxZkhickRqUFBPS0Jzdnd6bkZVeDZqUXg5LTVuREE?oc=5",
+      "outcome": "Readout",
+      "phase": "Phase 3",
+      "significance": "",
+      "target": "",
+      "moa": ""
+    },
+    {
       "date": "2026-12-07",
       "headline": "9MW2821 met primary endpoints in interim phase 3 analyses for urothelial carcinoma and cervical cancer - 2 Minute Medicine",
       "source": "2 Minute Medicine",
@@ -970,6 +992,28 @@
       "moa": ""
     },
     {
+      "date": "2026-12-07",
+      "headline": "Eupraxia Pharmaceuticals Achieves Statistical Significance in the Primary Endpoint and in Multiple Secondary Endpoints on Interim Analysis of its RESOLVE 2b Trial - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQlUyTE11LV8yMWZMR29peDFEbDN4c25nam5sSTFaZEhaM0EzNDVSRXJ3dVRzSkZ3dGw2ZzdqWDNIMUdqbURpeGt2dldpb2Zyb1drV3hzWVkySmR1cnhkd3VGcXZTcVV3dGxsOHM2MkpmTUo3Um5EU3p5UVZVSGJzVnpoY01sdEhBcDRYNGhHYi1FNlZaYjNhaG80RVNXem9seWE4VUhMaHBvLUFVTDg3OXZmM3dlXzh4UVFv?oc=5",
+      "outcome": "Readout",
+      "phase": "",
+      "significance": "",
+      "target": "",
+      "moa": ""
+    },
+    {
+      "date": "2026-12-07",
+      "headline": "Lilly's retatrutide is the first therapy to deliver superior weight loss vs. Zepbound (tirzepatide) in head-to-head Phase 3 trial - PR Newswire",
+      "source": "PR Newswire",
+      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOV0dqenpIXzF2dnZLRDFZTC1BcjVCSWJoTTZERXpFMG9SS3A4aVY3am1rbmZCV3EtVFVQTVlwcW1ySWQ2LTNRS29xZ1NzYnNHM0p5ZlNHNnpYc0VwS1VMeTZZejlZMjIwQUlPNkhNRHNYMEFoWDBZbjdBMmlzbGpHQmNESXNuWUhfMUNiV2xxLUJXUGE1NE1pYnJFcVlGdU0tRXE2X24xWEdicUtkWk1xX2lPZmh2dUVvV25xcjB1QW1MN2NlUTJkbWFfNHdPZ19YYzdCcmZ3WmtYUzNjUElGVnU1bWRvLW9DaFRYeTZzM3ZNVHlLZTZ4b3Fubi1YZTFURUhFeHEzZXVOek9TNUE?oc=5",
+      "outcome": "Readout",
+      "phase": "Phase 3",
+      "significance": "",
+      "target": "",
+      "moa": ""
+    },
+    {
       "date": "2026-12-06",
       "headline": "Pulmonology Drug Pipeline 2026: Top 5 Phase 2 and 3 Trial Updates in COPD and IPF - HCPLive",
       "source": "HCPLive",
@@ -1150,6 +1194,17 @@
       "headline": "Stoke Therapeutics(STOK) Targets 2027 NDA Submission Following Zorevunersen Phase 3 Readout - Nasdaq",
       "source": "Nasdaq",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSVI5aGk1OGJURXhSTWloYlZEazNVUnU5TWJBcDFZLXpCeWZwNm1Hd0lVYXI3bFo2OFNhMVZjQWNwMWFXV2QweEJiVi1qTjdtM1NNYjUxMWMybFRaZVU3aExES0d2UVQyemMwZ1lJd1ktQ1Foa01nanNZQzhBQXV1WWZybnVVSjdwaTZaTUlVazhTeW4wdHBRUlZXR05jWXp0Zmg5NFlzYlRxRTktM2tGVE95UkZvbEhybmxWMUVB?oc=5",
+      "outcome": "Readout",
+      "phase": "Phase 3",
+      "significance": "",
+      "target": "",
+      "moa": ""
+    },
+    {
+      "date": "2026-12-04",
+      "headline": "Nephrology Drug Pipeline 2026: Top 5 FDA Approvals and Phase 3 Results in CKD and Glomerular Disease - HCPLive",
+      "source": "HCPLive",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWHpVdjB3MFp6VHAtZG9mTHJzRC1xblhUQXBNZUVpRzY2NDl4RGVDQnFvbDJzUVFuc3VEU3RUMWVMb1ZpYVlrbU1fdUNyc0lnRHhUVUtoV1drYXV0LS1YNTJwb1BQZWxVSU9RVkZBcFpFMDI1VjVFWTY2VzZKVGFDREpMTGk5aFd6aGVwQVhxRGhXeVYtSHBR?oc=5",
       "outcome": "Readout",
       "phase": "Phase 3",
       "significance": "",
@@ -2690,61 +2745,6 @@
       "headline": "First patient receives isupartob in Matisse’s Phase II sepsis trial - Yahoo",
       "source": "Yahoo",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbjcwZlMtMFVDNTlJQzc1b2NGQW9FVzFGUDdKNjNBenRUQmNrNXZTNzd5ajZqWkZfQkxlV2ZyQmhlUWJqX1M3RDRZWGtEV1hiSHZlbHJGRVZQcUhvWlB3eVVwQkhIMGF5S1JKVjZNeHlxT1ZpZ3l3UXlPT3RENzFwUmVJeHFhOHNrT0Fja2pQSWdZMWxPM1NqbnQtYjF5REZ1?oc=5",
-      "outcome": "Readout",
-      "phase": "Phase 2",
-      "significance": "",
-      "target": "",
-      "moa": ""
-    },
-    {
-      "date": "2026-11-27",
-      "headline": "What Did Phase 2 Data Show for IL-2 Therapy SIM0278 in Atopic Dermatitis? - Dermatology Times",
-      "source": "Dermatology Times",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUFhXRzlWUkdkaWx6RG1MSElhS2N0c1VSWTk1Y3FQYXNQVzBDRzBsUVZZN052YUNLOXpPbmE1c2sxMFY2TEtmSHpWUF9QeUstc0QzcU10SGFiSGdSUkFMM2h5bEdEaWd3WWhEQnRVbVJzSVk5bnA4UXAzVVl1QTdYQ1ZOTTNacVFmLVBqQUFYZDVBVWlobUZoV3g3TTNhTjZCclNtcUtCMA?oc=5",
-      "outcome": "Readout",
-      "phase": "Phase 2",
-      "significance": "",
-      "target": "",
-      "moa": ""
-    },
-    {
-      "date": "2026-11-27",
-      "headline": "Simcere Eczema Drug SIM0278 Meets Phase 2 Goal; 75% Skin Improvement Rate Shows Only Numerical Gain - Tech Times",
-      "source": "Tech Times",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZkd0UVhDaE9LWDJHUDZCS2ozS3FCYXpyZ1VrQm1jaEJSMTQzSEdmeHlKWFVjZHBBWkRWOUliRnB5Qlh0d2pIci1ZNkRqQS14bEJXNG5LeVMxdUNocUtNNGNMazhSME9VQ0M0dlpDZFk0UWJGMUJpdkY5emNocHo5ak1UYzNzcjJqWFhoVm5ZQk93NlpyWVZDMTFFRUswZ2JmRlF2R1RCa3RabEdlQnctbWRsaUZsbC1iMmdmRUFzaU9ZNjZGcEpxYnhWajVYU3QwdF80aUdiQVJJQmt5SDNpM0RhbFdTTjA?oc=5",
-      "outcome": "Readout",
-      "phase": "Phase 2",
-      "significance": "",
-      "target": "",
-      "moa": ""
-    },
-    {
-      "date": "2026-11-27",
-      "headline": "Semaglutide and Alcohol Use Disorder: What the Trials Show - The Clinical Trial Vanguard",
-      "source": "The Clinical Trial Vanguard",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVndpdENiVGxKMWFsYjVMRFlIdlRucmhic2NoVkR3VGFmSXlkckJHQ28ySk1mbnZLdzRTZ0F5SWZZMkRrS0tBdVJ4SWFXcFRBdVFkWEotT2hzN3NGUHdWZmJzU0ZJT2x5OGdCWnpQNXlGb0oxcUp1Vmw0VGRVWWNDY3NCVFhPSXlCZlZ5VHVULXZDdHlGWURwSGZNWWhpWk53ZWZEUEprcHowYk9ZaTFMOUl4NlU5X1E?oc=5",
-      "outcome": "Readout",
-      "phase": "",
-      "significance": "",
-      "target": "",
-      "moa": ""
-    },
-    {
-      "date": "2026-11-27",
-      "headline": "Lundbeck faces pivotal epilepsy readout that could be a ”game changer” - MedWatch",
-      "source": "MedWatch",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE00T3dPcVNUc1UyXzMwOTNCeVhQYnFQY0FQOW9MVXNGSTZrc2J4M3lEa2E1emdOUUQ0RzNPRXNOYzNiYW9zWFgtM1d0ZlcxbXR6aXZwSWdxWDZXTmYzOHl0bFJxOWlSZnJiTWZjVkNTTQ?oc=5",
-      "outcome": "Readout",
-      "phase": "",
-      "significance": "",
-      "target": "",
-      "moa": ""
-    },
-    {
-      "date": "2026-11-27",
-      "headline": "First patient receives isupartob in Matisse’s Phase II sepsis trial - Clinical Trials Arena",
-      "source": "Clinical Trials Arena",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRk9PNllmNTlPX0taTWhpS3JOMDRFVE5XTXRSMUpXMjF2X0MxM3pZQTdxQ1J4eFFOZVhpeXNZaVVpNlIyWVhnYWVXTF9UMHRid25sYUdoNUxhdEhSNHpiTXlFTW83WkZsSmRSeUxvNlZsa19zS3dHdnhZX2Y4Wk1weVc4b1lzSmxmcDRObnp5ZW1MT2dONGRFUFpMeFJha01Q?oc=5",
       "outcome": "Readout",
       "phase": "Phase 2",
       "significance": "",
