@@ -1,6 +1,17 @@
 {
-  "generated": "2026-12-10T22:31:53+00:00",
+  "generated": "2026-12-11T23:21:05+00:00",
   "deals": [
+    {
+      "date": "2026-12-11",
+      "headline": "BioNTech says it won't partner with founders' new company",
+      "source": "",
+      "link": "https://endpoints.news/biontech-says-it-wont-partner-with-founders-new-company/",
+      "type": "Partnership",
+      "value": "",
+      "area": "",
+      "modality": "",
+      "stage": ""
+    },
     {
       "date": "2026-12-10",
       "headline": "Vanda Rebuffs Bausch Health’s $454 Million Buyout Bid, Adopts Rights Plan - WSJ",
@@ -131,6 +142,61 @@
       "value": "$1.8B",
       "area": "Hematology",
       "modality": "",
+      "stage": ""
+    },
+    {
+      "date": "2026-12-10",
+      "headline": "Bristol Myers agrees to buy bone marrow disorder biotech for $1.8 billion in cash at closing - Quartz",
+      "source": "Quartz",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNR2tfOXkySzlYOWw3OXFIUlJGN1V1QWJ0a2ZINXlFdmk5WmEtRFhINGFQSXhIUy0wWHlXeUNMejJuVTFrcXVtZXh0REV5dDVRVzNrWnNMbVpiV2gwWkM1b0tVdmFMVFBZUW5zaUJXV3l4Qm5oM0JXV05RN1B3cVoxM2k4Slg?oc=5",
+      "type": "M&A",
+      "value": "$1.8 billion",
+      "area": "",
+      "modality": "",
+      "stage": ""
+    },
+    {
+      "date": "2026-12-10",
+      "headline": "BMS inks $1.8B Halia buyout to bag NLRP3 inflammasome inhibitor - Fierce Biotech",
+      "source": "Fierce Biotech",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOc2JFcXVfR0lVb2ZDSU81WmdSMTFpQ0RsTUJZeWFqYUZpblhhdWNnckEyTmVHY3AzSTZEOUh1bFhXRE9IVFZ5U1dKcHZKZXZEOG1MSmE4MTVDM0JfbnVpanMyVFlkOXlnUlRlV0h2ZGV2cFhETVNjVUZKQUpYMzgtXzAwa256ZWhlUEp5WmE4c0lZTzh5am9STlIyZlc?oc=5",
+      "type": "M&A",
+      "value": "$1.8B",
+      "area": "",
+      "modality": "",
+      "stage": ""
+    },
+    {
+      "date": "2026-12-10",
+      "headline": "Bristol Myers Squibb agrees to buy Halia Therapeutics for $1.8 billion - MLQ.ai",
+      "source": "MLQ.ai",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaHdPZWN1NU52ejdaUEhlYW00RGZyNFFmNklkYjFZOXJGWjI0clZXdVg2Mm9UVzdTV2RZNTZqblllbXN4NFZYdlpLR1JvaGs4Z3hBQ0NCbGs3dnplQlhpemg3eEFnQnd4NFR2RTFxT2dlVlhvRzdQNWhSbGFZTXNfbWJ1T2VQd0J0Z2s0TUwwYlItS2VRRjNMSEgzQUx5dUk5cXdYODBQTlVZc2pQZ21SdFpDdw?oc=5",
+      "type": "M&A",
+      "value": "$1.8 billion",
+      "area": "",
+      "modality": "",
+      "stage": ""
+    },
+    {
+      "date": "2026-12-10",
+      "headline": "China's Suzhou Ribo signs $4.4 billion licensing deal with Swedish Orphan Biovitrum - ETPharma",
+      "source": "ETPharma",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOekJSdEhYd0lFU2NUMU9jNzlMWGwyZE9mMnhnVk40WUlXaTZGZ2pDaGFjVUljNDBfNDU4aEVWRU9GQ2FLQ3VUZHI3dkpvbDgyQVdYLU1xakNJSVJyZlRvYnpUMDdURmtGQTc1MDNrdTdGeDk5WThtdXYxMVRxcHY1ZlIxaFp1QlBnamNMN1FxcjhYaHV0R2o0S21sblFSN0cyajI5RGpySm9GRk1WZlBXTzBvbTdGeHJva0xRWnh2QmhONE9rR1A4RWFwcDR3Qy13cV9WSWUwQ1hKajZUVG11TEFBcm1oZGFBWlhGaE8teGxxZ9IB8gFBVV95cUxOekJSdEhYd0lFU2NUMU9jNzlMWGwyZE9mMnhnVk40WUlXaTZGZ2pDaGFjVUljNDBfNDU4aEVWRU9GQ2FLQ3VUZHI3dkpvbDgyQVdYLU1xakNJSVJyZlRvYnpUMDdURmtGQTc1MDNrdTdGeDk5WThtdXYxMVRxcHY1ZlIxaFp1QlBnamNMN1FxcjhYaHV0R2o0S21sblFSN0cyajI5RGpySm9GRk1WZlBXTzBvbTdGeHJva0xRWnh2QmhONE9rR1A4RWFwcDR3Qy13cV9WSWUwQ1hKajZUVG11TEFBcm1oZGFBWlhGaE8teGxxZw?oc=5",
+      "type": "Licensing",
+      "value": "$4.4 billion",
+      "area": "Rare disease",
+      "modality": "",
+      "stage": ""
+    },
+    {
+      "date": "2026-12-10",
+      "headline": "RNAQ: Rainier Acquisition to merge with Epicrispr, a biotech, via SPAC deal - Quantisnow",
+      "source": "Quantisnow",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWHJ6bXVoUmxrUEQ0Z1RJREZXTFhDTm1JN0lJaUlUN0pXaFVtaWlxNWhReTBLYWVxTXRaSnhMaEdsWlg3NW9vOGU3TFNUOVVlX18xMmdIQ1NRSTJfbTV5R2lJZ3R4XzV5QlRVSGN5Z0lGaWc2QUg5MHdXTEtvQnZJdFg3Q2FsRU1MYzFHWDVISjFvcEQzY3BSYUJNLXU?oc=5",
+      "type": "M&A",
+      "value": "",
+      "area": "",
+      "modality": "Gene therapy",
       "stage": ""
     },
     {
@@ -281,6 +347,17 @@
       "headline": "GreenMatter Biotech Completes 80% BioLogiQ Acquisition; December 2 Shareholder Update Outlines the Company’s Materials Platform and Business Priorities - Cache Valley Daily",
       "source": "Cache Valley Daily",
       "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxPdXU5S285NE55Z3I0aEVkMHZUaHJTN2NES2cxZlpSTnk4b1dPTUxqVGc5ZU9VTHU3SnJUSmR2amhNOWJQbVpQRVVkcGlILU5JOXV6UFAtWFA5ZjZvaGQ0OEJqU0JWaGpadlNYQ2RjdlJlQkdxbWlhM3Y4OVI1bUtXX0Z3Vk1fRExjQXFFR1RuMGN4dWEyYlI1ZjhNV053MWNvQU4xRHRfYlZaV2hCb0MyVlRzSEVGV2tTdy01NFF6TlVqV2I1SWRJV2xOQ0ZiX0ZoRUplZ21ZV3U4Vld2WDZjbWtkYkx2dU9hZkhyd2pqTURzYXlwMVRscS1peFNsN1JKX3JybVBlbGZJZ0I4VHhNWGRQZWllUzg1bmMzZEhGbHdTUDJwX0ZZbHlaZ3RfcDV5T2QxaDduZFJRWHhtcktDUHM5OG5BX2k3Y1dzUlZQYw?oc=5",
+      "type": "M&A",
+      "value": "",
+      "area": "Neurology",
+      "modality": "",
+      "stage": ""
+    },
+    {
+      "date": "2026-12-07",
+      "headline": "GreenMatter Biotech Completes 80% BioLogiQ Acquisition; December 2 Shareholder Update Outlines the Company’s Materials Platform and Business Priorities - apg-wi.com",
+      "source": "apg-wi.com",
+      "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOTTg1WDJYMTd4R0VibGtSUTItS216Ty0waGl1VEhXZFpXblY4TEI1Uzd1S1pRWHhpWjdGd2lKWDN1bHYwM241WkxacTFFdDVNR2ZBeU5GandxcEdYRW0tR0k0eklmS0RNeW5Sbl9FbndtLTZaSHg5dWM5V2NRVU9WYkl2bzlXR3E3X01FTm5SOWNmYmNyay1wbHRjbW9Ja19idE1JcFJ0M3pyb2haeVFrTXVBb1lsNHd5bGFNdnVfYWxIUGxRNlVLSUplWF9ndmgtTjNzUW9zTGJ1SHl6MmtzTUNrWDhBSTdsUWpDUk1PT1pYQ0NwckFxaVgyR2pEVUpRZ2V2MTVkQUhyUUF2Z3hFcjA4R09jbXFTYmNuSVJxQTJYRERhNnZTdkpGRWhldEkxUmJMai1sVlZYZWYtYno1N2pR?oc=5",
       "type": "M&A",
       "value": "",
       "area": "Neurology",
@@ -542,8 +619,8 @@
     },
     {
       "date": "2026-12-01",
-      "headline": "Israeli biotech Biolojic Design signs Eli Lilly deal that could be worth more than $1 billion - CTech",
-      "source": "CTech",
+      "headline": "Israeli biotech Biolojic Design signs Eli Lilly deal that could be worth more than $1 billion - calcalistech.com",
+      "source": "calcalistech.com",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ZVVhJZ0NZYTgzWmxzMGxWYmMtWGxpTmk5bVRrNWFQcEZ1anNRRGNGUU5zT0NlQ1VHekw1c2c4UER0Y3l1bkVxUTJPWUVPZWc4dC1fc2RkRkdhOXdWeUtEbENLb1YtUlk?oc=5",
       "type": "Deal",
       "value": "$1 billion",
@@ -751,8 +828,8 @@
     },
     {
       "date": "2026-11-25",
-      "headline": "Bayer Signs Cancer Drug Deal of Up to $3.25 Billion With Hansoh - Bloomberg",
-      "source": "Bloomberg",
+      "headline": "Bayer Signs Cancer Drug Deal of Up to $3.25 Billion With Hansoh - Bloomberg.com",
+      "source": "Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTU9IVENxaUxJaVBoaGFMN3c4clBJOFlpUm5JOEVlRVp3dnNFWnRPTmNPUTRmYUp3UzRMYWt6SXRqeUhnM2hSVUhxR3ltQk14ZV9tV2lJT2MtMGRZRnRtNTA0WWhHQ3FvakFwQS1yWWc0S05Cenl0QjF2S2kzU0l5VlJ2NDJzZHdyUGVRRVU4NWdVR21wNk10enNBRHE0cTJfZGVsYjJJakpvWVRxUFBOMmZxOA?oc=5",
       "type": "Deal",
       "value": "$3.25 Billion",
@@ -2668,83 +2745,6 @@
       "headline": "CCP Approves Citi Pharma’s Acquisition of Pakheim International Pharma - TechJuice",
       "source": "TechJuice",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYXpNQjd6aGg0VFg5Rk5JbG9rVEhJYWdnRW1xYzZxM0JBTmtYTmtYcGpVRWpSRE5DY2x3TkE4Y2hYLW5mN1IwUXFUNV9xMjR0S1hEcmNfUDF4TWthT1hFU0NaNnpvRVFYR0lRNHpwb25VWjRZc2djc3lpQzM5RGpsanY4dDdrT2lUWnBMbWlEU3R6UkRUWFpaQnFYcw?oc=5",
-      "type": "M&A",
-      "value": "",
-      "area": "",
-      "modality": "",
-      "stage": ""
-    },
-    {
-      "date": "2026-10-29",
-      "headline": "CCP Okays Citi Pharma’s Acquisition of Pakheim International Pharma - Bloom Pakistan",
-      "source": "Bloom Pakistan",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdHFoWkpDUlpvWXpFaHZTRlZJUjVRN0oyQVdvZUxQVkxDT3loX29VSXZNeDc2LVEwVExTa0VnNmNDajJwZFRmdlcyYXpPczJZSTRSU0Yzb2V5WXpxczNMR3lERFVDUU9faVJhVUpYVHhTTTREaWtJZlhuVmNqQ29WTmtxVWhTdHdGcjAwemlGTUUwOExGMHRERw?oc=5",
-      "type": "M&A",
-      "value": "",
-      "area": "",
-      "modality": "",
-      "stage": ""
-    },
-    {
-      "date": "2026-10-29",
-      "headline": "Roundup: BioMarin Licenses Long-Acting Fabry Enzyme Therapy for $70 Million Upfront, Ferring to Acquire Fertility Biotech Gameto in Deal Worth Up to $1.38 Billion - PharmExec.com",
-      "source": "PharmExec.com",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNY29yYzlrSWpMQmwtRVJJTWZici03NVRjQWM4eER5b1pqS1doY2pXSzBLSjU5NlRtQm1IdDMzZjlHcVFOVXFJWUg0WmFSNFZTbldvR2ZyUHViTGQ3MmcySFJKZ3hMWElzYkVHdnZ4czlwUF80UThrN2RwS1B1LUxLTUNpd21MMG5JUTh0cERlMks5SDFGeHF5UnhaOA?oc=5",
-      "type": "Licensing",
-      "value": "$70 Million",
-      "area": "",
-      "modality": "",
-      "stage": ""
-    },
-    {
-      "date": "2026-10-29",
-      "headline": "BioMarin inks up to $475M deal to challenge Fabry ERT incumbents - Fierce Biotech",
-      "source": "Fierce Biotech",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNOUFtR2hnV0UxaFctRkl5ZjZrRlFGZUE1R2p1WS1nZ2F3NXA0THRnZUkyWWI1bElfN1EzM1hUTkh5MFRfX1ZVZm93UGdDNzFnVGRqN2lMM3N3V1dHNThhMHRNWUEzOUJMU0JaZTlIbG5vMzJnRnJucGFxRk9IVEhkX0tDQkxGcXljcFNLbkp4dkZHUVRTSm0wRHRzOA?oc=5",
-      "type": "Deal",
-      "value": "$475M",
-      "area": "",
-      "modality": "",
-      "stage": ""
-    },
-    {
-      "date": "2026-10-29",
-      "headline": "BioMarin inks license agreement for Fabry disease therapy - The Pharma Letter",
-      "source": "The Pharma Letter",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZGhvTTRyYV9BM3BVWnRLVEIyakpGV1FEcFROQmx1dkFoMkZxdW5RdzdrLWpuamdVSEhNVXlEd1o0SkxQMVlZYlFZZm9YLXR3ZG04VnJQcy1pZkVRbW53bUlsN1hwczBoMWI1ODBoMkxIZTRjRlRybUV1eE91TkJ6aE5abllzbmpWOTYwN2dNaldFSjVIQnZmREUtaElvdkZpanZmcw?oc=5",
-      "type": "Licensing",
-      "value": "",
-      "area": "",
-      "modality": "",
-      "stage": ""
-    },
-    {
-      "date": "2026-10-28",
-      "headline": "Eversana combines forces with UK-based AI health economics research firm Estima in acquisition - Fierce Pharma",
-      "source": "Fierce Pharma",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaFRZTExySW5rbzBTY0J3cElGQUoxTU1rQ240ZGRtLVBPWU5tUW0tMGVmWE9zZEk3UzROemFodUQwbGN6U3UtZEl2ZmVRUlJsSEYzYnRhUXJLV3RETUw3V3c3MGRQdmZWc3hxZ0QwUVZuMG5KR3lGOHkwbG9obkpkc2tFMVpmb3RjbHIxUlVPN21pckJrRXNrQnAzWjB5U0pHVFozNFNtSHRESDZ4VU8xd3NwRkRuSjRpLWlvR3RZQ0x0QQ?oc=5",
-      "type": "M&A",
-      "value": "",
-      "area": "",
-      "modality": "",
-      "stage": ""
-    },
-    {
-      "date": "2026-10-28",
-      "headline": "Citi Pharma clears regulatory hurdle for Pakheim takeover, eyes 10x revenue jump - Dealroom",
-      "source": "Dealroom",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbDF2NFhWT2ZQSXJFbjk5ZzZzQm9ZaHM3WUFMNVhrR18wanBtUXJDb3V2RFdPblMtMU1NbE0wZ0V2Zk0teUQ0eEpCRFJ5alVfaHd2ZlpuSGI3SWxCc3g0Uzk4SW9WLW9WRnRVMUpaSkYxbGdBQUVHUGtFN09qdnJpQjJka2g1cHROOUJXQ3FvcHlWRGpJcEZTQlBMRGlPeGg1Ymg1Ynhsd3A3eDhPTDd1TEVrZw?oc=5",
-      "type": "M&A",
-      "value": "",
-      "area": "",
-      "modality": "",
-      "stage": ""
-    },
-    {
-      "date": "2026-10-28",
-      "headline": "Theon Group Expands Its Pharmaceutical Manufacturing Footprint through the Slump Sale Acquisition of Maneesh.. - ET HealthWorld",
-      "source": "ET HealthWorld",
-      "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQNDh5UzJjM2U4V0FXTURWbGFFTElTeDRGZURPQ1J1aktXalc5bEtYaEFoVVA5c0xPZno4eXYySW9xMTljcUdncGN3b2ZUcmJhdEVNbkxoNGJjaklxb0NOME1aY2k5Z1NaUWYteVg5amdRLWpmbVluQzFYNEM0ZHVsb0hHbTgycjIyUnFHY3hkaTA3dWtSekltYUV2d3dUemJGU05jNFpfaWRJc1JQMDZ4bGMwazVzZk5RT2U2UXFWb2dXN0ZqTWhEbUFXR2R6VnRvVUJhdi1XTEtJa1hvZGRYZjJyaVNsQmZtclViQVZIaVhnLVpQRW5NME5BYXBXLUxNZEpRY2lCYmZiQkExTmFCUjVtUUlKOEFWZmVreEdaZmxjQkpQYVdr0gGsAkFVX3lxTE1XQTJPLVllbjB4RTZmaVlOa252cXItNUNmQ0xsdGNDVEVkdFdXR0s0c3NwYldRbm9FMHkzQk5oQzVQUWlKMGNFQlBZMTBlWDdxMDM1bWtOOXVoTXdhTGY2R2JrTVZLZ0V4NENxTEpQUVhYNDl6WXFQSXFHYnJZWmIyRm9KNnZDOFJ0NE9VbE5wUDJaMnFMc1ZqLWJKZzAwMWE1Q2NBN0ctaTNoTjdNZEdaaTV2TEFZUlFpdDA5VTlsOUpFdGZkNGRXbnRGZkJOam9IQlFXbDJPc3FMVFZBZXdSYUhuUkpNVE4yOTFOLUw1YUphVlZoa1k1ZkFXUzFQRmlHSXZhUF9jTHR3THpzTkRQeHU5d25sQWRNblAtVU90QXRTTmluejFoNGJXMA?oc=5",
       "type": "M&A",
       "value": "",
       "area": "",
