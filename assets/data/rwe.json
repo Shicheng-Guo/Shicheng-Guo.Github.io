@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T00:38:56+00:00",
+  "generated": "2026-12-12T23:13:39+00:00",
   "items": [
     {
       "date": "2026-12-11",
@@ -14,6 +14,13 @@
       "source": "News Anyway",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQk8teHgtdmxkSGJrNUp5Ql9BcnlUVGxDVW1LOURKZ1lOdWFCbmVqbDNQTHJLRklTWUpablZlb21iUEdIMTV1a1hzTDV5c0dMX2R6MkkwWTJyTkU2WkFnd3dlVlNHN2tCcHp3UWx0QlA1ZWR1emRSa2hHRlI4RWlvbzY4WVBxSGZYUHJ2TGtsMlZ5c1FTZ0U0YzBjaE1udw?oc=5",
       "category": "Regulatory"
+    },
+    {
+      "date": "2026-12-11",
+      "headline": "How Real-World Data is Advancing Genitourinary Cancer Research - Onco'Zine",
+      "source": "Onco'Zine",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYllqQXVsdi1hZUNOQzVKXzJZMDIwaGNsNVRnTHJENV9XbnlWTzNaN2xhYl9DWnRCU003YkxSSDNGQ1BEMUJ4aGw1LVdBMk9iaHR5QWc5M1dUMkFQVk9DRVdvVkRaYW5vLUo1MHRIbllYc3VaLUFRNmtkTUx5LW1yQ2xwVk94N3IzRlEyT3lJRHg4QQ?oc=5",
+      "category": "Opinion"
     },
     {
       "date": "2026-12-10",
@@ -367,17 +374,17 @@
     },
     {
       "date": "2026-11-17",
-      "headline": "FDA seeks input on privacy challenges for real-world evidence in submissions - Hogan Lovells Cadwalader",
-      "source": "Hogan Lovells Cadwalader",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUnFYRExkVmNsUmhTQW9XVng2U2JEaTcycEpfQXB2S3RJMGhzMWF6c0NDSHNWZ05UbXhkZ0VjX3ZndHZkV0tGTjhnWlFQYVRadWVXY3pHdldSUjBSVTdKd3pnYlRFRmNpT1AwMjNyeExLbXVXRzByc2JoeS1WTEtRcHBVM2lwOXBtVDZ6ZXZydEN4TkZLNkJOMDY3cS13NG12V3Fib2ZCNWZXdi1lellfUg?oc=5",
-      "category": "Regulatory"
-    },
-    {
-      "date": "2026-11-17",
       "headline": "Novo's Wegovy pill helps patients lose about 6% of weight in three months, real-world data show - ETPharma",
       "source": "ETPharma",
       "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNSm5UenF5Zm1aWlQ1Zm54Z3dLNHZUSkphWm5qdW1KUmtpLXg4S2JDZmNTcEEycGlwT0JoeGNEM2ZSY0VuRHRfR3BoQVBTQ3cxbzhCNmMtcnJRbVV4a2I0VmxxdHR4N19uMEdoME5aVHM5TEJLTkh6YkpVUXpSbmNsb3Z1UnZWR1prbThIdlZVR0Ruc2FmZ1o4ck5NcVcyUkJzNDNLaGZ5c1ByV0ZtbnJ1OEUwR1NMRVdJdzBDbGEtTVAzZjcxZ3FWUk1WRmlHSm5xYzRodnFSVmdqbFRsLUtvcGpZY25odTJfanFYbnNJUTJrajV1b01kUER3Vm9qWi1NZWI3dkduSdIBjAJBVV95cUxPS1ZvQjRfNl81VXJQYnhUQk4xdXFFSE9yZ2FiUmYzeVpnTlh0dW5DQXg1NFp2aTg3MUJFWmRUbU9CMjdKZjRnOV82NUJuaTM2NzhvTW8yVXhWdG5DYWIyODV4TjlPX1NXZldkRmJVRGdmZXpYTUh2aU9YZzNyTkhGaFRHNG9VSENndVU4c2RvRWJHSmswRTVReHc4YlNaUTFhVllkSlpEVGpfVm9SSllEbTUtdU5GZnVCblc4c2V5SFQtX1pKeEFYTGMzaXNuOXBDdkxqWGpGbUhpeW9WYmQ5WWI5aEZ2cFhid2VUTDZ1SndPTEVkQXkwZG10eHkyaUVwOWpPSUloZWQxU0lW?oc=5",
       "category": "News"
+    },
+    {
+      "date": "2026-11-16",
+      "headline": "FDA seeks input on privacy challenges for real-world evidence in submissions - Hogan Lovells Cadwalader",
+      "source": "Hogan Lovells Cadwalader",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUnFYRExkVmNsUmhTQW9XVng2U2JEaTcycEpfQXB2S3RJMGhzMWF6c0NDSHNWZ05UbXhkZ0VjX3ZndHZkV0tGTjhnWlFQYVRadWVXY3pHdldSUjBSVTdKd3pnYlRFRmNpT1AwMjNyeExLbXVXRzByc2JoeS1WTEtRcHBVM2lwOXBtVDZ6ZXZydEN4TkZLNkJOMDY3cS13NG12V3Fib2ZCNWZXdi1lellfUg?oc=5",
+      "category": "Regulatory"
     },
     {
       "date": "2026-11-16",
@@ -864,8 +871,8 @@
     },
     {
       "date": "2026-10-26",
-      "headline": "Real-World Evidence For Medical Devices: CDRH Advice On Q-Submissions, Data And Bias - Medtech Insight",
-      "source": "Medtech Insight",
+      "headline": "Real-World Evidence For Medical Devices: CDRH Advice On Q-Submissions, Data And Bias - insights.citeline.com",
+      "source": "insights.citeline.com",
       "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQeC1zVEF0UFdNZHJMTmc2WXpOZHd2NllFRE5XdUhOQmE1OUhsV2Nhbzh5WHlvM1Btc19udFVrakF1SGNLcnBrOHRta1AzVjAxdE1KZHJqWDlzU1R4NnlWS05Jckk4Z3Y0YU9Jc1lCdU1Uc0oxeWh2OGVVUUtfTVpPeWZMS1ozZGNKZkdvWGowXzRmWXMzMnh2TFg0ckFLNzN2bzJQdW85ZHJsZEc3WEQ2QUdLYlZfNEpBMVBYZjJuZkFmVlAzeXVkeW1GaXpObEN6ZGgzOXJlZjE5ZnlzTzhhZjhyN2JxYVRDTmNKOVRyZWFDbVJSRGdaNzVEVTk3RHJHeEV5N2ZjQ1dQaEFKdmpQU0x2V2NFd1NNX1pkOWpINA?oc=5",
       "category": "News"
     },
@@ -1900,8 +1907,8 @@
     },
     {
       "date": "2026-09-01",
-      "headline": "The Industry’s Shift on RWD - Pharmaceutical Executive",
-      "source": "Pharmaceutical Executive",
+      "headline": "The Industry’s Shift on RWD - PharmExec.com",
+      "source": "PharmExec.com",
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5MMnpXVzJqejdLRUJnNm5nZkIyb1NXWF9lVTFjWTh2NFV2YmVxTmRYRktxTW9lTXpPWk1tX2pEc1BLcS1EV28zTXdldWxYVTFJdTcyZXVKbjNnRlF6WFE?oc=5",
       "category": "News"
     },
@@ -2092,13 +2099,6 @@
       "headline": "Genesis Research Group Appoints Sarah Alwardt, PhD, as Executive Vice President, RWE/HEOR - PMLiVE",
       "source": "PMLiVE",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNVRQaWQwSlQ1aUFZdExCX1UtMG1UUnVLQmpXMGlqSjU0TTY0QVlwT2o0emdPdGl5SGtCM1c0T1dyN1ZqckFlSkc2OWJoaUJNTVBUdUdmWE9HT2IyTFk5ZmlkV3E2MUR6dFhxTzFicTU2dGc5UnZoZWd4Si1wYXRtdGxBVU1OZEkzVHdINFh5WnBkb0syWERzcEdzaGU2S0h5dHVCUzNfV09LOFYwTVJXN1dqVzJYcVlPMWdabnBxbldMX0tOcFdMcw?oc=5",
-      "category": "Research"
-    },
-    {
-      "date": "2026-08-11",
-      "headline": "Genesis Research Group Appoints Sarah Alwardt, PhD, as Executive Vice President, RWE/HEOR - EIN Presswire",
-      "source": "EIN Presswire",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSHRHV0pTQ2ljXzlzbG9LLUVXUHJSaHc3aUJqeFFGVGpSeWMzSHlqVWJ1Mm9TY2tTNjdKNE1LOWw1bjZIRXZJLXowaTNwRGxxZjRMZi1JZ1Z3eVpfTl9ld0x2QU45RzNscGdYNHBKRW1rM3JNUTZXOFJXd3h3T05LZGVWZGo4U0g0bk9IdmNGUl91ZGhjYzVWaTVpQWpHYjRYelhDc0k2UEdkNy02VUJIaUNsM3kxN0J3amIyMjhCUVBIczB2NmtsVjlLLXFmUQ?oc=5",
       "category": "Research"
     }
   ]
