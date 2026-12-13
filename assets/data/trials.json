@@ -1,6 +1,17 @@
 {
-  "generated": "2026-12-12T22:45:24+00:00",
+  "generated": "2026-12-13T22:19:21+00:00",
   "trials": [
+    {
+      "date": "2026-12-13",
+      "headline": "Epcoritamab plus lenalidomide reduced progression or death versus R-GemOx in topline phase 3 results - 2 Minute Medicine",
+      "source": "2 Minute Medicine",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPeUt2eTBncC12NjdlTWpwMW1WcllSQlVWSTNBWUZDZFhPNjRjTExxOVJ3OXZaMjFxV2hoQUtndFJXaWgtZGRLczFBZXBqTjh5V2t5TVQ1UmVfb2s2bTF1R1NpUVBzaFNCdE0teFJHZlFWR3Z6ejNZUkUzVXpVTlAwbjhkei1Yb3J3djlsSkRUSGpQTWhlWXVDQngzd2xabFFyOU1TbXpWLW5SNmNJWmVnWmx2Ni1hWllBZTFpYnI5eDEtaDZJMVB0aVBJTW1ZQQ?oc=5",
+      "outcome": "Readout",
+      "phase": "Phase 3",
+      "significance": "",
+      "target": "",
+      "moa": ""
+    },
     {
       "date": "2026-12-12",
       "headline": "Fixed-Length CLL Combos Go Head-to-Head in Frontline Trial - MedPage Today",
@@ -19,6 +30,17 @@
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYWNtaXRhVUxhZzA1NnpHS3FhNkRQeDhZbzhJdEVPRFFKTTJhdXM2TjMtWDNoRmJ5UmR0SGNQWEhsM080WWwwS2ZkRTVyWlQwdkNhekFReG9ROXF0Wk1lTXQzRjBnOHdyQTQ5Z1lBTjNydENDcmpvMHZDMUJZMzNkSmJid1k2cF9XWndfVWhEV0xqYk0?oc=5",
       "outcome": "Readout",
       "phase": "",
+      "significance": "",
+      "target": "",
+      "moa": ""
+    },
+    {
+      "date": "2026-12-12",
+      "headline": "BeOne Medicines Ltd. Cut Progression Risk 43% in Phase 3 MCL Trial - TradingView",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUnpYcm16czNrdHRROWNqNlBfNnE5SHVTWlloV2t2eWtKcENxS3dUamFCdXhCemZfOUhwZ0VrdEhrWE1OOXNnc0hybWNnMTdmWmpQOVpIZ3VMR3JGNW1jY3Rlb2d6TlJUTmJ5cEZNV05wYlVxNTFXV0s1bGJZa1FUWmxuYmhPcl9EbHdEVjNablZiTExoUVR6ZHBZajhuN3pZUmllcnluakxwcXJzTUJpNDM5OS1OOWlXdnhNbi12UVFxa2Zi?oc=5",
+      "outcome": "Readout",
+      "phase": "Phase 3",
       "significance": "",
       "target": "",
       "moa": ""
@@ -278,11 +300,11 @@
     },
     {
       "date": "2026-12-09",
-      "headline": "Inventiva Delays NATiV3 Lanifibranor Phase 3 Results After Biopsy Reads Deemed Unreliable - CASRAI",
+      "headline": "Inventiva NATiV3 Topline Delayed Over Biopsy Reads - CASRAI",
       "source": "CASRAI",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSnpyenF4N0FUbnZDbkw0M0hrNlhMb3NlZHlybHpETkdOUThyZ21qaF9FVm5XT1JzMzBGRm9WMmtveEdpM2hrVm5rRHZ1TGJuQ1p6aFlTYS14a1hINWtxYklhVnhmUWRQeGVnMGNudk1UclpEazA3elBlLURFTno5OG9STXZPVDB2TW9keV9R?oc=5",
       "outcome": "Readout",
-      "phase": "Phase 3",
+      "phase": "",
       "significance": "",
       "target": "",
       "moa": ""
@@ -2725,28 +2747,6 @@
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdThBa3RRSXVNNlBqcERvMFhxSjB1ZndNa3FvNGZPbzhKY2ctUjdFOGhqNjQ4TzBLYlZCQVRkdmNHeDM0NkQ5Ny1tbEVKaDEzZHZnZktZM3dSTlh2Y0dFQTl6dFJRRGZGVkp0bl9FUzJEcjBXTEduN2ZGQWpJb0pxUGNoUmY2djRwWUNkX0ktYmdndVF0QzRFT2N0MEc3NnlRTzZQbw?oc=5",
       "outcome": "Readout",
       "phase": "Phase 2",
-      "significance": "",
-      "target": "",
-      "moa": ""
-    },
-    {
-      "date": "2026-11-29",
-      "headline": "Novartis reports topline results from Phase III clinical trials of Rhapsido® (remibrutinib) in hidradenitis suppurativa (HS) - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPb0k2dnFGdTJnb0w3TGhIWV9WNXYzckZScmY4aGx2a05fWGhYQV9jaENrVXlONHMya3pMbjhJQTVYNE1reV9OQTE5TzBLR21DNm42ZjN4NU0yb3JZSjhnTnVTcWVTLWNuNk5FSThtTW40ZHlGNlc0bE9mNjR3NkJlR0UwTk1TOEh6ME5CVEZEd2E3Y3dTTzQwMHlfdkFpNDZ6?oc=5",
-      "outcome": "Readout",
-      "phase": "Phase 3",
-      "significance": "",
-      "target": "",
-      "moa": ""
-    },
-    {
-      "date": "2026-11-29",
-      "headline": "Annovis Bio Trial Advances After Safety Review - Wisevoter",
-      "source": "Wisevoter",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUDhEY25pcDNycC0zZEE2MGZFcTctTnRmNFk2SHlQN1NiZzlOUnh0aEtobGJ3TGhCQlY4Zkl3UkQyczNQOU1zeDRJMUR6ZnNYY2dZYlNtU3JqOHNiOXpna0p5NE5PMUc5OVV0dkk2OTNVMXc4b3RsRVRWcDVodlJ1MTI5MjZiQ2RoV2FFZw?oc=5",
-      "outcome": "Readout",
-      "phase": "",
       "significance": "",
       "target": "",
       "moa": ""
