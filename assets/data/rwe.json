@@ -1,6 +1,13 @@
 {
-  "generated": "2026-12-12T23:13:39+00:00",
+  "generated": "2026-12-13T22:57:47+00:00",
   "items": [
+    {
+      "date": "2026-12-13",
+      "headline": "Why Real-World Data on Luspatercept Matters in Community MDS Care - Targeted Oncology",
+      "source": "Targeted Oncology",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPenlPODNLSzN6Z3ZHZkZ5dUF6WEVxOUVJRjNlNUhlNEJ3dllmVnhfY2xjNUxSV0lOS1BMelEybGxVb2MtR0Nkbm1OOEZQYUxQMEU0Rml4M2RIVHU0Y0JQaWhUS0d2RE5jRTM4aDZ3SmJ0b01EdElJQUZqSDlWSEdLQm5NNmVRbENjNUtBRWpWalNIZw?oc=5",
+      "category": "Opinion"
+    },
     {
       "date": "2026-12-11",
       "headline": "Azurity Pharmaceuticals and Flatiron Health Announce Real-World Evidence Study Leveraging AI to Uncover Treatment Adherence Drivers in Chronic Myeloid Leukemia - Yahoo Finance",
@@ -31,8 +38,8 @@
     },
     {
       "date": "2026-12-10",
-      "headline": "How Algorithm Design Affects the Reliability of Real-World Evidence - Pharmaceutical Executive",
-      "source": "Pharmaceutical Executive",
+      "headline": "How Algorithm Design Affects the Reliability of Real-World Evidence - PharmExec.com",
+      "source": "PharmExec.com",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNel8wNzRlQnZHeUxIeVB6eXNFdHdfX0VhdERhX2dwQjVNMlE1RmVJRHJQbExkX2pDcXF6aEN4dmJuWVI4QTFBZFZqX1dERGRIVFp3NU1oaWhkVWxCdGF2RnJtLW9XR09JVnJ4X1FXbUpiU2U5dklNdVo0VzhCT1lhdEFuZ0VBaFNRSW5jNlZtaFp1SUlCUFV1Y2kyYVlMU28?oc=5",
       "category": "Opinion"
     },
@@ -331,13 +338,6 @@
       "category": "Research"
     },
     {
-      "date": "2026-11-19",
-      "headline": "FDA's Guidance On The Use Of Real-World Evidence For Medical Devices - Legal 500",
-      "source": "Legal 500",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPRzNpRWVMUjhBMHlzWTFFYmhscmRwb2FTU2drVlgyX3ZNaHdqdWlnNWE4NVItc1JiZnN5b19KTUYycXdCMk4waXNzVk94MHhxeFY3c1QzQ2xva1lScHZjWFU2TmJ1MHUxN3FBdEtFZDRORmRMNmpDR3lTZnlxTGE1cHVES0lxZ3daWlhkVnBjNzJFRnVoWGVFdkoybzQ2NnY2TGRUaHM3MktidEpFbUxYRXNWM3hEZGNIZjFqcGM5a1N0ei1laVlZc2lKc2lvRHlEWkJKTlNNV3J2YnpLMS1pbHgxN0F1d2xHbzdreA?oc=5",
-      "category": "Regulatory"
-    },
-    {
       "date": "2026-11-18",
       "headline": "New three-year real-world data on Leqembi® presented at CTAD 2026 - TradingView",
       "source": "TradingView",
@@ -626,7 +626,7 @@
     },
     {
       "date": "2026-11-06",
-      "headline": "Improving care after Whipple surgery: St. Peter’s Health Partners turns to real-world evidence - Truveta",
+      "headline": "Whipple surgery care and real-world evidence - Truveta",
       "source": "Truveta",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObTIzSDM4RWR4QmpydmJ1RG5RVEJUeThzOE1sbEk3bTd5N090ZExaYWlMdFNpVUVsYXM3LUpNaTFOdDF0SmlWZFUydlcyTkJiWXhLTUJiU2pBdWlxZHQ4VlU3WlZZRWZFWHNtWjg0WVBhSFNDOVJSLTNVcE5kMHhET1pCbnoyYUk?oc=5",
       "category": "News"
@@ -679,6 +679,13 @@
       "source": "The American Journal of Managed Care",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdXB4NTVoR1YyS1hDX25yZFVHMFE3V3drc1lJOTJzdXFybC1od0hFWXkwZjFwcUs0aUFTYkZoWDY4M3h3SmIxTGdzTDFlUUxHbHdvZGR5UFB2TDUzR2ZMQ2ZxTmZuTlZrV3VtVVdwcG9QNWlwN0V1a2tvanU2dHBfbkt3S0lZdDl6cGdSTTA4OXM2TEFkd2txQ0N0ZGFxN2RUSjdN?oc=5",
       "category": "Research"
+    },
+    {
+      "date": "2026-11-03",
+      "headline": "FDA's Guidance On The Use Of Real-World Evidence For Medical Devices - Legal 500",
+      "source": "Legal 500",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPRzNpRWVMUjhBMHlzWTFFYmhscmRwb2FTU2drVlgyX3ZNaHdqdWlnNWE4NVItc1JiZnN5b19KTUYycXdCMk4waXNzVk94MHhxeFY3c1QzQ2xva1lScHZjWFU2TmJ1MHUxN3FBdEtFZDRORmRMNmpDR3lTZnlxTGE1cHVES0lxZ3daWlhkVnBjNzJFRnVoWGVFdkoybzQ2NnY2TGRUaHM3MktidEpFbUxYRXNWM3hEZGNIZjFqcGM5a1N0ei1laVlZc2lKc2lvRHlEWkJKTlNNV3J2YnpLMS1pbHgxN0F1d2xHbzdreA?oc=5",
+      "category": "Regulatory"
     },
     {
       "date": "2026-11-03",
@@ -871,8 +878,8 @@
     },
     {
       "date": "2026-10-26",
-      "headline": "Real-World Evidence For Medical Devices: CDRH Advice On Q-Submissions, Data And Bias - insights.citeline.com",
-      "source": "insights.citeline.com",
+      "headline": "Real-World Evidence For Medical Devices: CDRH Advice On Q-Submissions, Data And Bias - Medtech Insight",
+      "source": "Medtech Insight",
       "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQeC1zVEF0UFdNZHJMTmc2WXpOZHd2NllFRE5XdUhOQmE1OUhsV2Nhbzh5WHlvM1Btc19udFVrakF1SGNLcnBrOHRta1AzVjAxdE1KZHJqWDlzU1R4NnlWS05Jckk4Z3Y0YU9Jc1lCdU1Uc0oxeWh2OGVVUUtfTVpPeWZMS1ozZGNKZkdvWGowXzRmWXMzMnh2TFg0ckFLNzN2bzJQdW85ZHJsZEc3WEQ2QUdLYlZfNEpBMVBYZjJuZkFmVlAzeXVkeW1GaXpObEN6ZGgzOXJlZjE5ZnlzTzhhZjhyN2JxYVRDTmNKOVRyZWFDbVJSRGdaNzVEVTk3RHJHeEV5N2ZjQ1dQaEFKdmpQU0x2V2NFd1NNX1pkOWpINA?oc=5",
       "category": "News"
     },
@@ -2092,13 +2099,6 @@
       "headline": "Genesis Research Group Appoints Sarah Alwardt, PhD, as Executive Vice President, RWE/HEOR - WBOC TV",
       "source": "WBOC TV",
       "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOVTJrQ2lUUnoxZkJYUUJqWU1qSGF0WmtJNEZYRkUya1hweXo1TTM3SjBxVlQ4N2cwNllZR2pKNk00UmpBU2RxaGpscjFZVXdnYW1MYzFJN3A0czNOa19XT0FYelM3R05xZnFfVTV0SThlV0F3azZQY2FjalkxVHRIM0V0aVNNd0RGS2tXR2VaQTh2bl9Ea3dwMjlYREd4MVJxRF95M3VMYVNsVHVUaDMzZ3hDaERwbWdRV0xlcUIyV1pSODJDdlpocVJscmd1VG13cFczWmZsb3BPcS1CT0FZN2JWazBpWFFFZGRaeWZ1LUxZcHdRV3BBRHlVM29WQ0RtZl9rWlVaakI4RHpkbTR0NHFwV1FVOWs?oc=5",
-      "category": "Research"
-    },
-    {
-      "date": "2026-08-11",
-      "headline": "Genesis Research Group Appoints Sarah Alwardt, PhD, as Executive Vice President, RWE/HEOR - PMLiVE",
-      "source": "PMLiVE",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNVRQaWQwSlQ1aUFZdExCX1UtMG1UUnVLQmpXMGlqSjU0TTY0QVlwT2o0emdPdGl5SGtCM1c0T1dyN1ZqckFlSkc2OWJoaUJNTVBUdUdmWE9HT2IyTFk5ZmlkV3E2MUR6dFhxTzFicTU2dGc5UnZoZWd4Si1wYXRtdGxBVU1OZEkzVHdINFh5WnBkb0syWERzcEdzaGU2S0h5dHVCUzNfV09LOFYwTVJXN1dqVzJYcVlPMWdabnBxbldMX0tOcFdMcw?oc=5",
       "category": "Research"
     }
   ]
