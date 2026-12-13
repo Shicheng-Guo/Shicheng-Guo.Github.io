@@ -1,6 +1,28 @@
 {
-  "generated": "2026-12-12T22:01:24+00:00",
+  "generated": "2026-12-13T21:24:54+00:00",
   "deals": [
+    {
+      "date": "2026-12-13",
+      "headline": "AstraZeneca Nears $10B Acquisition of Rhythm Pharmaceuticals – FT - Global Banking & Finance Review",
+      "source": "Global Banking & Finance Review",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcVVoeE90OHEwRWhQRk85a0pQam00RVpwRVUtdFJoczlqaEEtVllxMmJ0TnFjeDFWemh5b1I3amdlWmJrZTZ3RFdSbnBMNlhtel9kRVRpYUhzTV9VckVQLWpUQk1aeXpjbEc2aXpWT2pNX2dTWktOaklPdTVNNldNZV9naW1tTi1PZFBuS2JTTEpTY05jNWpPWmY1WndkUEk?oc=5",
+      "type": "M&A",
+      "value": "$10B",
+      "area": "Neurology",
+      "modality": "",
+      "stage": ""
+    },
+    {
+      "date": "2026-12-13",
+      "headline": "AstraZeneca nears deal to buy obesity drugmaker Rhythm for $10 billion, FT reports - Reuters",
+      "source": "Reuters",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaGpTaDZNRXFhZmhoSmJxWkxZMngtSHM3a3UtR19XQkZmNGZ6dENRV0ZLVF9WdnhkODRVaWhUZlBwLUpIdWVUMExWcHJzVV9jMk0zTXNoYVBMdlJjUHp6SGo4VU81NGpaZmpNQXlKVW5NWnhndHJqZFFfWXFnc0lvc1VtbHhDVGpQYjFEVk1EOXNMQ2ZqaHdtUGZuQ0FrdjJmZ3ZfTVk3dXpPMUVCSDRXbjh5YVFjLVBCbENRb212TGdScnVNLWVON2ptSG8?oc=5",
+      "type": "M&A",
+      "value": "$10 billion",
+      "area": "Metabolic",
+      "modality": "",
+      "stage": ""
+    },
     {
       "date": "2026-12-12",
       "headline": "Sun Pharma completes Organon acquisition - Pharmacy Business",
@@ -239,6 +261,17 @@
       "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQRzlJVmVEcVlGUktieDc5UU40NXBKWDhpZkdCUFhtZDA3N3A0aDNveHBkZjNaS2hKRThKRVc4UHR1by1YQnl5MDYtbmR2R2czRVBnMUhuYjRoUENaem5KdFViZDc3YXhzZE5TX3I1U2FfZTktS0xxVU8yUzYxU0ZxTmtxdHBGblJMOGtHRndTcTJ0RzVFMC1CQW5hMFdPdmNWTUY4QXRrTlI5a3dlZ0k4aVY0LW5LTkt0T2VVRHB4aGhFWU94OVNhMFdIbjdWa2lHb0U3Zjd1bF93MWxyci1tYm5mSGM4WUNuZDlIRlpOY3l4VFpsWUN5eEpLTmNWUDZlUktEdXgta2lsa19aWHZJTQ?oc=5",
       "type": "M&A",
       "value": "$350 million",
+      "area": "",
+      "modality": "",
+      "stage": ""
+    },
+    {
+      "date": "2026-12-11",
+      "headline": "Sun Pharma Completes Acquisition of Organon & Co. - Nasdaq",
+      "source": "Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZFZGSDBBcTZpTVRnc0Y1ZkVGcm1ITnViWU52eVB6bGpZTmlkbWY2X3gwOUNyUEFSUjNUanRKc0hKTkM1ZTNRblBNczJINWN0R05UTEdtYmNXMHhfOENnOTBGSmpiNmxqZmwtMmVEWU9JMXVLRnNQQjFoWjkyeHVfUg?oc=5",
+      "type": "M&A",
+      "value": "",
       "area": "",
       "modality": "",
       "stage": ""
@@ -1010,6 +1043,28 @@
       "type": "M&A",
       "value": "$6.7bn",
       "area": "Neurology",
+      "modality": "",
+      "stage": ""
+    },
+    {
+      "date": "2026-11-27",
+      "headline": "Sun Pharmaceutical’s $11.75bn Acquisition of Organon & Co - MergerSight Group",
+      "source": "MergerSight Group",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZE1iT29iV3BtS2NmU3VvQUlQQVh4NGIzVmxPS1JDVVBwOFNzRlYzTEFtakRoQ0drTXNmLUhWS1RsaVZBelplWk14cXlGSS1IZnRiYkF6RnFrSHVPV3llbFdNbUk2V0g2VUR1a0kzNUdUSVYtQ2V6UXJyTDEtYV9mSm5aWjlCU2tod1FFTTQxQWQ?oc=5",
+      "type": "M&A",
+      "value": "$11.75bn",
+      "area": "",
+      "modality": "",
+      "stage": ""
+    },
+    {
+      "date": "2026-11-27",
+      "headline": "Alteogen Signs $365 Million License Deal With Global Pharma Company for SC Platform Technology - 뉴스1",
+      "source": "뉴스1",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9Mdk1IdFJpbmhVZkQ0NHdxN1ZiNFFLZE1QcTBncUFYN1FCTmx2UUhjM0lNc0dsVGd0VENSekdFdlhScjZxLVBJQ29zdURQS3BwazFIaw?oc=5",
+      "type": "Licensing",
+      "value": "$365 Million",
+      "area": "",
       "modality": "",
       "stage": ""
     },
@@ -2693,61 +2748,6 @@
       "type": "Deal",
       "value": "$110M",
       "area": "Ophthalmology",
-      "modality": "",
-      "stage": ""
-    },
-    {
-      "date": "2026-11-04",
-      "headline": "Agilent Completes $240M Proscia Acquisition - Contract Pharma",
-      "source": "Contract Pharma",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNEFQT0lEcThPUkpabDVVVDhyTWZmdGVlbHBWd18wSmRNRGVNOGJRNTlkWDZXYTlyZHEyN2ZuRlRCbl9KczVENWVqM1R2UU9kN1E2WlVwcG95blItWUw5WElmMUNUa2Q3LXdzR3NqeXpMaXNsMTFkZ0FYbEdpRnRXUy1NLWNwaVBaNk4zb3hBd2M1QQ?oc=5",
-      "type": "M&A",
-      "value": "$240M",
-      "area": "",
-      "modality": "",
-      "stage": ""
-    },
-    {
-      "date": "2026-11-04",
-      "headline": "Medicus Pharma unit SkinJect signs non-binding SPAC merger LOI - StreetInsider",
-      "source": "StreetInsider",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOd2xySUVqSkdZb3o2NC1FVTdUWnFNNE1GbG44TzVZcnBaWDlGMWlZRE81SjRJYmhRN3VDSVFXNEVGOG9pVlNVYTFzQm9qZm8ySGIxVFRCdVRfa0twb3BwTXNraU11bDl1LVdZbFdrU3dUVXU4SVFUVVhHeUNxREJIZGN4MkRiWHpFZDdaQzNEUFl1YWV2Y3pVbWsycjFPN2puUzVnbjBxb2taZ0ZkLUtnWnRva09ma2luUTNESjZR?oc=5",
-      "type": "Deal",
-      "value": "",
-      "area": "",
-      "modality": "",
-      "stage": ""
-    },
-    {
-      "date": "2026-11-04",
-      "headline": "Cinven Theramex Acquisition: £2.2 Billion Deal for Platform Worth Four Times Its 2018 Price - Tech Times",
-      "source": "Tech Times",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdEpsV21HaUgxcU9XUms5R0lXWlp3Q0NvN3pGZ3pHa0Fwa3ViYjFLUERSb2xPNGpZREVLY29ycDRiZkUtNlpZNnNCcXYxUGhZU2YtQnBIQUlCLVNWNnB5ZDhKd1lOcmtwT3pldUNkNlRPbmVOTE1TSGRBcDJLcDk3ZFYzMzNNY0paQmw1Y2R3ZU5MLTdvc2RqZURsVUh3TkxkUWZqOUpUazVWRlR4M2tYazBCcmd0OEJtYnY2V2c3ZGVKdDdhMEw3UkFIeXItelBIM0kwTVVXR2Q1UQ?oc=5",
-      "type": "M&A",
-      "value": "",
-      "area": "",
-      "modality": "",
-      "stage": ""
-    },
-    {
-      "date": "2026-11-03",
-      "headline": "EVERSANA builds its AI Agency with Estima acquisition - pharmaphorum",
-      "source": "pharmaphorum",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTzM4SlJ5eVBmdmpQcm4ybWhqNUI2aDZRT0drYnpmczJYSHR5T3B1ZmowZGZ2cHBQd3FHZ0VfdlBuUllESTBRaFRObDhaY2YtWkcxQW1ObVd2aW9JR25PWFdIUGZGY2pNUXF0SHZuVmRENUtuYkhlUWlhZzVWMlQzM0dvQXE?oc=5",
-      "type": "M&A",
-      "value": "",
-      "area": "",
-      "modality": "",
-      "stage": ""
-    },
-    {
-      "date": "2026-11-03",
-      "headline": "India's cancer drug price cuts meet pharma acquisition boom - The Pharma Letter",
-      "source": "The Pharma Letter",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNallHNkU4bFNWWEpGckQ1Sy1VUnFaSDZnSGMteGRPM2FMLVJkUWQ1YmhIajBmcTVwTEtDeksxaVh5Rmd5ZFJOWkdBdHRoT19YQVZRamdDNFF2R2prbGN2WHUtblMwV0RmWUtORTJlN3hDazRfMEtVX0lhZnZUU2N4RG93Z3Z4Y1l5VVBhbElnTUNOS3A5dW13WFlJMVQ3YXk4Q1BESDVB?oc=5",
-      "type": "M&A",
-      "value": "",
-      "area": "Oncology",
       "modality": "",
       "stage": ""
     }
