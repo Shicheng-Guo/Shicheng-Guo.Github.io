@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T04:55:43+00:00",
+  "generated": "2026-12-16T03:38:31+00:00",
   "items": [
     {
       "date": "2026-12-13",
@@ -14,6 +14,13 @@
       "source": "BigGo Finance",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5XSkE3dHJEcWNUbE9IdTJBaW5tb1Rud0dEbWFPak5BeURQelNuam9qRGZEU2hxWkhaRFEzZWxUeEpJODhCY1dDNk9CTjl6TTJCVXhKeEczbXh6S25peTlKM0Y0TzFGNUJRazg2Y3JJcVk2MElIZXc?oc=5",
       "category": "Funding"
+    },
+    {
+      "date": "2026-12-11",
+      "headline": "This week in charts: the year in biotech M&A and IPOs - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZlJHYUZ0dkVrbFlocVJfOERCNWd3ejFRekpVa0JkUUdvNkdnSWlhbkxGOGl2Q1AxdklmYXFQVGM3VUVKUzRZeEZPNEp0SWtvYkpkTXlMQzM5eGVlaXEtSHNkWU14VUxUdWdXMXJkcnFsUy1ZVGczazcwcjFtdkJUX2UxcVFwWERxdkM0RzFRNE0?oc=5",
+      "category": "News"
     },
     {
       "date": "2026-12-10",
@@ -83,13 +90,6 @@
       "headline": "Immune-AI Startup Epana Emerges From Stealth With $118 Million to Pursue Remission in Autoimmune Disease - Wowtale",
       "source": "Wowtale",
       "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1CdkpBd3hvelZjdEl2dDViTmt4UzJ0N1RCS0Uza3dVSTVxbDhBY0QzNks5enY1VmZTZV9hYzl1bDJtS3M4WmtnWHJ5ajFSRXNlT1hj?oc=5",
-      "category": "Funding"
-    },
-    {
-      "date": "2026-12-08",
-      "headline": "Fierce Biotech Fundraising Tracker '26: Priothera snags $90M series B to support AML phase 3 - Fierce Biotech",
-      "source": "Fierce Biotech",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWnNIYUVmZkJnUzFkM3dqNFpZaFZRRUdTUWNxb2lMeDY4NklMMGJobEM0NDU3LUQ2ZmRhYjNNaTlRM3N4MzZHOExoV3BGQXk1a1dKNDFHaHlrT0RZX3pYd0g0OVhlNnZobEtEdzBtLTh3ZnRsSWFpbGNjRVVpU1VIMA?oc=5",
       "category": "Funding"
     },
     {
@@ -289,6 +289,13 @@
       "category": "News"
     },
     {
+      "date": "2026-11-25",
+      "headline": "AI Peptide Drug Lab Capable Raises $38M Seed to Automate Drug Discovery - Wowtale",
+      "source": "Wowtale",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9VWEVXa1VyZU8xQzBYLXlYR1ptRkZTSkQ0SUJHSDNXZEFLa0p2OHNGeXB5NlhZUFdRYmhQQ3AwSUJMLW1yNjcwTDh4TjhQd0J3NVlZ?oc=5",
+      "category": "Funding"
+    },
+    {
       "date": "2026-11-24",
       "headline": "Top 8 Drug Discovery Activities Biotech Companies Commonly Outsource - TechBullion",
       "source": "TechBullion",
@@ -450,6 +457,13 @@
       "category": "Breakthrough"
     },
     {
+      "date": "2026-11-17",
+      "headline": "Isomorphic Labs raises $5 billion as AI drug developer targets clinical trials - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMFhGNU9XV3hEME5IbWNheXZGSThNTFEzSzRhVlBkNDd4dk1ZUkNjb2xYRkpoTE1vR1l0T2dJWDliOUNneGhjMl9MdUsyN3ZNcUVnR1pmcjh4NEMyOHJWYktZWVhCUVhpTkVpakdrTmRCRl90T25YVnhZY1JYcGZ0YjhQT2NCZnFveDQtMDRPclhQZzVSRWI0OA?oc=5",
+      "category": "Funding"
+    },
+    {
       "date": "2026-11-16",
       "headline": "AI, Healthcare & B2B Fintech Emerge As Key Startup Investment Opportunities In India - BW Disrupt",
       "source": "BW Disrupt",
@@ -573,6 +587,13 @@
       "headline": "UNC Charlotte creates entrepreneurship school with gift from biotech founder - The Business Journals",
       "source": "The Business Journals",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTGY5Sm1OdUN4QnVYSWxMM1JsdUhSMUNtZ3RTdUlUdGRzeENpZ3FPcVJwdVFVTXBvazFucm4zRjJ3YVdnQzUyTjNFdVB0T1hlZUV0ekNoeUlFNEZuSHZqVDJpU2ZIMmdQNE5pc3o3OUttdTd0OUJzdk03clhJZDZ6RDB0LS1kWjNXTUpUcDdiaHNjSGdnc1VXXzk0WkViNTlzUm1Zd2U4YlEyd2xoZVE?oc=5",
+      "category": "News"
+    },
+    {
+      "date": "2026-11-10",
+      "headline": "Why Anthropic bought a Cambridge biotech startup with one full-time employee - WBUR",
+      "source": "WBUR",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQm41RERIRVk4dDJBUUFWRUdCYnM3YS1DRHB6NVI5aHVTNTZmcVlSNExBRVpxMEJ5LU1YN0tMZm93ZWpPTTZTQlVWWE1BUDFwZUNiRHlmRzNzTmJZYlhLZnJkSkY2dVBNTFVYcUZnTUJ5QXdINTg5UG5Vc1RQLXVqeV9TR0sxZHpCTUMtRFNybk9waHp0?oc=5",
       "category": "News"
     },
     {
@@ -1361,8 +1382,8 @@
     },
     {
       "date": "2026-10-08",
-      "headline": "Tetra Pharm founders step down from management to launch new biotech company - MedWatch",
-      "source": "MedWatch",
+      "headline": "Tetra Pharm founders step down from management to launch new biotech company - medwatch.com",
+      "source": "medwatch.com",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5HQTZTdGV4VzdQS2FtajU3d1N1YmtyY0ZodDl6eUlBQTB2UWV0cEFvaGRNT3plbjV1WFpaUC1DSm5nSkFjVGNxMnc3TlRvZ3YwcVdVRWltREFlOWdSbmUyNC1TUUVrUzJmNkUwRUtIRQ?oc=5",
       "category": "Launch"
     },
@@ -1728,27 +1749,6 @@
       "headline": "London-based Big Picture Bio emerges from stealth with €2.55 million to develop AI-designed cancer drug combinations - EU-Startups",
       "source": "EU-Startups",
       "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNUjJpTnRmS1FEaGwzZzdFZVBvMTgtcDRxeHVqQ19uaEp0M19OZ1UxMktEMDNFN3IwbTNydGJERF9MWW5BY3NCclctX1RPS21BZ0ZyS2Vwd1piVC0zd2VmYXN4ZTFZS0FKMXB2bXBhak9YVUxwLWJId2w4TG0wUlR5WVBnZDBpQmllb0pDYWktYXJnMEJuSlZsVlZyTVRpcEZWbnprR3lPRUdhT1RGMkxxZTU0NC1kT2xkWVpCN1ktMXZaN0dlNy1KZFdfd3FKaG5HWi03aGs2ZTdTS0pMOTl0RWdwTUZESW11?oc=5",
-      "category": "Funding"
-    },
-    {
-      "date": "2026-09-17",
-      "headline": "North Immunology joins biotech reverse merger boom with Aethlon deal - BioPharma Dive",
-      "source": "BioPharma Dive",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObUlXYVpEd3hVLTN5Y2hqY29fZUxJWmx1cGhhZjVVTS1RNHJIbG9TV1p5b1R2Vm5jamFYRXFWTU1WYzRFb1lfMGdWNDIyZDY4R29xcU1yU3FJOUpHc3lNQUx1WGxTYl93QnBQd3hZU2Z2bUpNeGtpQ2JmYnhMN1dPVXJRUXo5ZU1ONjRFX3dVYl9CcVd0Y0pyRzBvbVhaQ3ItUWxIMw?oc=5",
-      "category": "Partnership"
-    },
-    {
-      "date": "2026-09-17",
-      "headline": "A biotech hedge fund births a new immunology company - STAT",
-      "source": "STAT",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNXM5VjlXbnpGd29UaGw3d2Y2cTFIbXhNc3p4MzR3VFNTLUJCVmNQSHl2dlBuVWhQTTJPMFJiMlRHaVFpSEFub3hNRTZGUTRGbW1vSWMzRU5LVzU3VFQyMVI4NHdVTnNKb3F2UlVCREFDVWhTOE93UEwtWTZNckRxR05PbHNsS2s?oc=5",
-      "category": "News"
-    },
-    {
-      "date": "2026-09-17",
-      "headline": "AI-for-science startup ChemLex raises USD 45M, launching self-driving lab for drug discovery in Singapore - Singapore Economic Development Board (EDB)",
-      "source": "Singapore Economic Development Board (EDB)",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVWNpREFqdDllVERUTXRsOTNBWW5jOENQVGFtUVFoM3BzLWFvaXVUNEdyUmlyZDFzdU5DdVBKemIxbExDc0dieWdIeFlMOVVMUWh0SjF3b0RSbmxPelR3eWh1aFN1YnYzWFZsQmtZTE1kSVltX19jSEdOYjhDcTduSVdQZlZLaDJkcEZYSU5xclNiSWlEa21vZGJGeHplZDNNNE4ybGgwSVJPakJFUTdjSHdYclJ1M0dzZHFqd3Q1dw?oc=5",
       "category": "Funding"
     }
   ]
