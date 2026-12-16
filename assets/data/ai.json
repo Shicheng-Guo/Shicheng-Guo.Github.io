@@ -1,12 +1,166 @@
 {
-  "generated": "2026-12-15T03:30:20+00:00",
+  "generated": "2026-12-16T02:54:22+00:00",
   "items": [
     {
+      "date": "2026-12-16",
+      "headline": "JW Holdings signs 5-year exclusive contract with XtalPi… Commercializes AI autonomous laboratory domestically - 머니투데이",
+      "source": "머니투데이",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBsb3JEdlVJdng5aVh2TE53UjZUaWQxazR0SFFXamtmV09ETjVHclB3Yno0RXphUS1iTGg0OVFHZXh2UnByLUpjR0d2Nm9iQ3FhbkhKMDFSREFLWXBUakI1Y1FpQXVoZms2c0RRQU9B?oc=5",
+      "category": "News"
+    },
+    {
       "date": "2026-12-15",
-      "headline": "200-Billion-Yuan AI Pharmaceutical Laboratory Dividend: Why It’s Destined for Only a Small Number of Elite Industry Players - eu.36kr.com",
-      "source": "eu.36kr.com",
+      "headline": "200-Billion-Yuan AI Pharmaceutical Laboratory Dividend: Why It’s Destined for Only a Small Number of Elite Industry Players - 36Kr",
+      "source": "36Kr",
       "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5SOElLOGFyMmZKTWRxZWpsMXRjZEVpeDh3bVpGYk1GOXBpTjRTVTZ2d09fWTNWcThpdklSdTZoUVRMRjNCSDJyTHhfdFRva3NJVDlZ?oc=5",
       "category": "Funding/Deal"
+    },
+    {
+      "date": "2026-12-15",
+      "headline": "BAAI Open-Sources OCDDE v0.1, Bridging Generative AI and Real-World Drug Discovery - USA Today",
+      "source": "USA Today",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNDdhcFRsaW9aUUVsSmlHb0pPZFM5OV9LRHBIS1Y2NDduMGI4aDQwb1J0LUppc2F4NURyZmFLRzdTWFhScjZxTTExT3pCRGZQU0otOUFQU3pMN08wS0U0eUtrMTctSS1seEdkQVJzSE9CWWlWbFhVb19UNi1CV0VGVThyeHZ5Z1V3TGRYQ1ktV2E5U0kyaFZtVUI1LWFJSlVxdVhsaHFkMzI3UEJoSjlTNzRkaVVjcDE4aURmWHo0Y2txdlVvWEdHYnhYeXZ5UQ?oc=5",
+      "category": "Research"
+    },
+    {
+      "date": "2026-12-15",
+      "headline": "How Quantum Computing Could Improve Generative AI: What a New Drug-Discovery Study Reveals - D‑Wave Quantum",
+      "source": "D‑Wave Quantum",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQREw4R2otVWtjbmxJLTBET1dpellJdkJhZGRWakdfcENHVlNYMVRJZkloTkVMcjN2ZWw1LWVocVprMk5hZXF6MUxtemlWTmhPSWhJMHk0WEZTamFWcW5qQlBLUFdLQmZhbUpBbzhXZDRIam9qZ3RYMUNzanp1QVR1c1NvNFcxWkRhOWFXQTREUXJHZmZjQXZkTENFenhJeGU4LWpRTlVhQWlRR0ViSzFFNU1qU2p4UmJnTV9Na193M0M?oc=5",
+      "category": "Opinion"
+    },
+    {
+      "date": "2026-12-15",
+      "headline": "Up to $1 Billion in Milestones: Chugai and Frontier Partner on AI-Powered Oncology Drug Discovery - Oncodaily",
+      "source": "Oncodaily",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBSWTZHM0IzTmRVel9EU01kb01FUXIyZVFwWHRsSEVFN29sRHp6aW4yejRFaG1ERGRURThaa21yc1FzVFpqb0JMSDNveEZvVEljOWpmZktJQnVxdG5uczFVMThDLW44QnNoNHpscFJNSzU?oc=5",
+      "category": "Funding/Deal"
+    },
+    {
+      "date": "2026-12-15",
+      "headline": "Japan's Takeda to switch on autonomous AI drug R&D hub in US - Nikkei Asia",
+      "source": "Nikkei Asia",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTlA0a0J6SU5hMjZfckp2eEFxaWZoV0JxV2NJRS01akpsQ1hhNGZ6RWNoNktLUEh5V21XQ21BQWJuMDBHZ19Ia0NlMUJHWjhQMmFxTG81bVBzV1c0akFUWG5fVHBXeDVocEltdmpEOVZINVBlS25QUEY1cnFqT2preks3aGVWM292UFFkWnVSRHdIanQwQ043N3hjU2NJeWZ1RDFYRlNBVm1EeUpoQnc?oc=5",
+      "category": "News"
+    },
+    {
+      "date": "2026-12-15",
+      "headline": "Twist Bioscience: Bright Prospects, But AI Expectations Remain Excessive (Upgrade) (TWST) - Seeking Alpha",
+      "source": "Seeking Alpha",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeDBMRlZtQWxMYmZ2RUM0M0Y2WkFZdEI0X0tSVlAwVW1aSC1yZ0FwM1FsU3BqYjFPbTc1Q21wWkZJZHh4YktiZEo1UjZqN0hkU0pjVGl5RnNWX0p0NV81c0xlZkpYNk1vQTJMUEFFdGZmcU5JUENXV3RzZzFVT01FaDQ3eW02VTZkTEw4RFFCVjdha2UyYnVXRS1tbklfMnlQSWJLNXZrcS10S2dCMUhaMw?oc=5",
+      "category": "News"
+    },
+    {
+      "date": "2026-12-15",
+      "headline": "PharmAla gets conditional Ontario grant approval to test its drug-discovery AI - Superpower Daily",
+      "source": "Superpower Daily",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcjNWcDhqVVdQeGI5ZjFCSWNtakMzYktzZlgtaWhHbDVXZVMyZkFPdGZMUUhtSjlrNVlrMm9SQkVsY202enVfQUxxeHAxempVRjBJRGVPRDcwR1BzeUthbGVvb2dZN1phNGw0N0tQTlZ0eUlzaDZvMTVxc2F6bm1QbW83NTJGOGgtNlpBQWVNc3hFNTVUSDRBN0c1MVFmY0E5cHk4eGpBNF9XRGlrNFRkY1JB?oc=5",
+      "category": "Regulatory"
+    },
+    {
+      "date": "2026-12-15",
+      "headline": "Iambic Therapeutics (NASDAQ:IAM) Shares Gain as AI Drug Discovery Platform and Clinical Pipeline Expand - Kalkine",
+      "source": "Kalkine",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPM29DN05PYTgyWEdUUEZCWG04VmZvVDZYdU84MFJtdGR5bUh3d1FmNlRYd2dNdEtRbVItUExidFF3T2pJVGR4V3gzVXotbmFyVnBtTVFVVlk4YWZRSlpTSnItUnRhZDR1amJjUXp6cjdVM1dxdlV2VGkzbXZ5ZDBpZVdidkMzMC0wSk9rUm1HelVZdEJJNTVQT2thaHo4dHptUnZjcE9md0VkSS1Fb1MtOEN2RVZZeUN3WXBaRkkwNzVtcFpFeHo3MFpPSGowY2phRk5TbTVFNUprWHdhZnRPSGktRXVienc?oc=5",
+      "category": "Research"
+    },
+    {
+      "date": "2026-12-15",
+      "headline": "Novo veterans join Danish AI biotech that wants to be pharma’s external discovery arm - MedWatch",
+      "source": "MedWatch",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE90SUY0MFVzaXhVeHVhUFlFbDUxT2pXcGc4aFJGc0lLN2tjbHY0TXJXOURTUldrU1E4Tzk0cTU1TzgtaUZlWGJJVmxUdkJldFVhVVBJOGFfRER5RTJxbnU3UHhfek1PUW9uMXdIeldhOA?oc=5",
+      "category": "Research"
+    },
+    {
+      "date": "2026-12-15",
+      "headline": "Pharma's AI Year Went From Pilots to Production - AIM Media House",
+      "source": "AIM Media House",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNN09qZmRGSUh5NmRkbHNoeFB5UnFvTEpPTmFyWU9JRWxiTWJxcVE2ZndlcXNfYzdaZUVOSUhUY2k4YndvcE9ldGtERjJ2V1FEM0NhdFVvWWxVLVhJSHBsMTV3cFpSQ3gwTTV5aGxQeGY3LXdOc2laNDVrNjdyYi1pbGdybnAyUQ?oc=5",
+      "category": "News"
+    },
+    {
+      "date": "2026-12-15",
+      "headline": "PharmAla Awarded $150,000 Ontario Centre of Innovation Grant to Validate AI Drug Discovery Platform with University of Waterloo - Toronto Star",
+      "source": "Toronto Star",
+      "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPaUk1UXczRlE0QmxrdTZyVEoxMEtudWdLYi1Ta1I4T3FlS2NSR1dnSHFWcVBOeW5GNDNzNWRaNlREOVZQOE1qc3FYaU9zQmgwUkZ2U3p1YnVicVZfdHlIamQwbG5iQXZsOWxHNmhOVEtzVFZINldwSDh2WFVKRzh1SEJjOUROWGhPM0pGZlI1QXJ4MW9FQjR6SHpVNXJxdTc1aDZSZkdUZWdBOUtSRTZ5MVZGbDV3a1daanRXaUFmNkU2M2lvUlFaWVhnQkJDamhGZEg4VHNpVk44d2FGdkJ5YzgtM1dfMXZEYi1qQXVyRGtxakd0UVBIbFJZckpwemtwTWdabVRSRUJadFd2TlZSR2xwdFo?oc=5",
+      "category": "Research"
+    },
+    {
+      "date": "2026-12-15",
+      "headline": "Researchers use AI to show Pharma when repeating experiments helps – and when it wastes time - University College Cork",
+      "source": "University College Cork",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZ0hucWJ0aE5ncXlrYWZScklUdnlZWFZrWWxrM21xa0o4bm84eFZCSUliSFJYUS1vb2xNRkxvYUJlTXNtQmViMnVfQ0x3M1FHTkl5bWZ6X1RmQmh5OC0tMXZ0ckNkVm9QV3J1UmZSYzNiQnFWRTVERkNkWkVKckc5eUg4bm8yZHhIazViVjRGOGtRYXV4NWFPUWxKblRYUGtnNlFteWdReEZRVG5VZG05a1V2bjg0UHViZGtvZ3hiQUoyQnZiLXBXeEJXcWJlUTFJN20w?oc=5",
+      "category": "News"
+    },
+    {
+      "date": "2026-12-15",
+      "headline": "Pharmaceutical Industry Market for Machine Learning (ML) Is Projected to Grow to $18.71 Bn by 2030 with a CAGR of 35.7% - EIN News",
+      "source": "EIN News",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNQ2R5LXZ0QTBiUGZZQ3FZM2hpS3V3U1JaSVZ2cklCYnpmaWxPRGxoOWhtc2lVYUhHUmZVVTB1SmszWkZjbHF1cEo4TmZxWm9ta1lXZGc4eXlLR0dvVEQ3b3VHaFBiaTI3TXkzbzVVaF81b3lRM2tVN3pQa1FIQjNvbEl0ejN6NVRNLU5PQWZiVWFBbmR3VzFWWGpiejFUNmZxQlRWMTI1Sjc2VXEwcWFEMDBPam9aSTItbkRJUHdZMDV1cjFLcWU3azRSVUtQNTVyeVRsV2tvNExnQnJnR2JFYW9KTXVoNGY5MEU2Vld3?oc=5",
+      "category": "News"
+    },
+    {
+      "date": "2026-12-15",
+      "headline": "How to Integrate AI into Your Quality System (For Part 1) - PharmTech.com",
+      "source": "PharmTech.com",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbmJvcmV2NzNIZWNSTHNJTzZIZ2dKM2pmN19BZlpQRS0xMjZtbG9hMG5KcVZqUk5OZjVLUWNXSEphUnRZRUEyX0Q0MU5UaWJRWWZmRmI4M1ZBeXBMb3I2QXg1UmxZUUlNLTgzTzVZT19XQzB4VzdVckxrNDJYSktSbjNrWQ?oc=5",
+      "category": "Opinion"
+    },
+    {
+      "date": "2026-12-15",
+      "headline": "AI, supply chain shifts and Big Pharma's innovation race create opportunities for K-bio at JPMorgan conference - 머니투데이",
+      "source": "머니투데이",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBIT3hnOGh3Uk9RaDkteFlHRXloU1hQbDVld2FOdWJBR2l3Snp3aDk2U3EyRkRTTk1yelhRNXVTUWFCNXVudlRLenR4aFVIbndBejJrVVhGUkFfeFFtZDcyYkRLT2ZfUmZwNUNJbUZB?oc=5",
+      "category": "Event"
+    },
+    {
+      "date": "2026-12-15",
+      "headline": "What agentic AI looks like in a regulated industry: Learning from clinical trials - TNGlobal",
+      "source": "TNGlobal",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcThwX3ZDb3Z6QjNndUl4MnJYWFA5M0NnV3pPRzVGVVQ3bzZlQVl6bzl0LTBHNnE2N09KZEVBbEMzZ1BWcDR5X3ZKU3o3Q19GZ3AyT3FWYlNQTlY1TWQzSFlMVU5LNXVSRlRhZzVZeGZiWXNQTXpfMFI2bVdhRXlGcGNBQ3lHblE?oc=5",
+      "category": "Regulatory"
+    },
+    {
+      "date": "2026-12-15",
+      "headline": "Absci’s AI-designed hair-loss drug shows early promise in small trial - The Straits Times",
+      "source": "The Straits Times",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMFlaczh4Y0JSRHd5SG5JYVJORmhDeXpyMWpCU01ydWhuRnlmTDZPSnh3UjB2OHZMdG9obi14UE8wMFFGRFc5R1k3WndNVENhaEk0Wk1HMGFVOFJPY0FqT3AtYXlLOGdoVmlYall1cTRUdll6VFZ5YTZLSDhaZThQdEtYUnVDalROdHJmMHpTSWJBenhOSkVrdTJEbk5Fb2F1Wm1MVmduWnZ1S0Mx?oc=5",
+      "category": "News"
+    },
+    {
+      "date": "2026-12-15",
+      "headline": "DeepCyte, Xellar Combine Single-Cell Omics, Organ-on-Chip, and AI in New Collab - Contract Pharma",
+      "source": "Contract Pharma",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdTRyd29YU2xEMUZubFdnUEUxUUxYYWhpcXNmZGN5YTBmYnBFVHd1X205MDBONXBUaXdlTjYydlNlNkc3NkVBNWphUWVFWE5FVGxKVnc1ekpaalppNVNtOVJmNE4zWm9kRUdhN2NVNDVweWh4Y25Pd2duX3hnWnZWdTFiOGY3N20xanczQWhianhfMzFkXzFMb001allFa2FRMVl4aWFuLUlHRW16V2YxMjg2YkNLSFdxZjBPcF8tOA?oc=5",
+      "category": "Research"
+    },
+    {
+      "date": "2026-12-15",
+      "headline": "PharmAla Awarded $150,000 Ontario Centre of Innovation Grant to Validate AI Drug Discovery Platform with University of Waterloo - Yahoo! Finance Canada",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOY1ZIWm5qQUVWZVl4U1k5dFJnQjRNVlNfWGFONXhrR0gyYTV5S3kteDJWUHBkYkgwVXVIQ0E1WU1pQThoUTFOQWZEeVJBc1JjOGh4LXVWM3RCaHhScmFZSGVzNkt5VkZmWmp0dk1zcVNQWmkycHpHWDRCOVMtRHVmNFZTWnA0U1FO?oc=5",
+      "category": "Research"
+    },
+    {
+      "date": "2026-12-15",
+      "headline": "Vernus AI's ReAIX Pharmaceutical Process Development Models Trained and Deployed on Zettabyte's zCLOUD AI Software Platform - The Manila Times",
+      "source": "The Manila Times",
+      "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQX016OGhycGw0Z1FJdzhpSWZPY3V4UE0tWFd6TFU4ODVvSXllSHR4XzNFRlZtSEhySDJFWTBUSmtkQmZaRmhpekp5dEEzdDlUdFh5WjdqSThoeF92TE85a0taZ3g2ZFBITURCcW5FM1phSTZJYkw5UllQNEpIcDdSazdzR3JJYU1XX3ZOSEVCeUdPODFYR0VjdjVnbDVYM3E2TjYtV3NEWFlBM3NuXzdTNlJwOTVILXhLTmM0Y2pMbE56V1dqUTlSeDZjV1VuMHJNdmItc0Z2d2YzOVFPaE5KVldUYkdxeklrWnhVZmxuT3NQaGptX1hfRll4QkZGWVU2T01iWW5DWkFRYXNvREt6RFNnYnpBTVN6WFA5Mk1n0gGjAkFVX3lxTE1Qa0NFeG5XWVd1YUN2SUhuUHBhb2JKV2RDY3ZWSVJZNWlaZzZ5NmNCWnVOYnIyVUZKLWxwT1ZId05IOWt3eDlwT1FaR0xTZW9fcUZLNUFwT21HU25lWk5JdzFIbzZlMmtXREk2ZmIxWjJJb2R5MVY2NFRwUTU4Zng2TkJDUXViN2dQcUVILTZpWnZBSEU5QkQ3TV9mRElUQk9QbEx2R2R4QktVMEhmQ1ZURUJRQzRsMXRWRGF5X0V1WXlodm5UY1BfV05yRkw0ZDBkeFo2UzJ2VmxlM1l0bDZoOG1LMVlrTFlORlhEOVFyUl9lYWdwNndTOHNtTXBqTkxtWnlLWXpRcnFWMGh5eE1ETVF1ZzBrQ19HenBFVUowSGhyaw?oc=5",
+      "category": "Product"
+    },
+    {
+      "date": "2026-12-15",
+      "headline": "AI in Pathology: Transforming Cancer Diagnosis and Precision Medicine - Oncodaily",
+      "source": "Oncodaily",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9CMWJWMXhTRTdCendIMXN0NFpXaHNUUTN3eWpHRkMtcEhCUlV3STFDQlBDS203aGZqNEc2QThneU5qYnNhdHkwSU8yVjJKLV9DX1E?oc=5",
+      "category": "News"
+    },
+    {
+      "date": "2026-12-15",
+      "headline": "HPLM BioSolutions: AI for precision medicine - Startupbusiness.it",
+      "source": "Startupbusiness.it",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMDJORnBtNjhTZ3JNZTV5WkZwNktuTVdPNnowcEQ3Y2VYdDJodmNGbGNsY1p0T1hOeXJWODVZaWo5SF9HS1ZEdVBZZ0x6U0xIOHZHNkMzNDJOcVhZU1ROREp5OUpjUnRWVVdDSkttSHVKNlJvOWNSMXRIWTd1M2N6Wll0a3ZOTWJOTjZuVE9R?oc=5",
+      "category": "News"
     },
     {
       "date": "2026-12-14",
@@ -83,6 +237,13 @@
       "headline": "The Race to Preserve Brain Function With AI, Precision Surgery and Nuclear Medicine - GeneOnline",
       "source": "GeneOnline",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOM0VzYVQtOC1FTHV4Vlk3SHJZQ283akNJSVpsbHdlZ1pEb3k3QWxlTUNaNDFSU3lGSnVNWUFFdkZJcHZmOUg0ZEV3S2lTQjA5RGFXZENHcXJaemFZdlFnaWhjSXVabUg0QkZPdVEtMm1GU3RncEt6Tzk5WlJzXzY5YW1ZVTNUY3lZQ0lCYU1YNjNpVXoxdmozM2pHT2pnZk9DNFRLU19UZzVZWXAweDlv?oc=5",
+      "category": "News"
+    },
+    {
+      "date": "2026-12-14",
+      "headline": "Doctors are getting paid $500 an hour to create AI clones of themselves - MIT Technology Review",
+      "source": "MIT Technology Review",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNM052eUt2dEdrTFBmLUhFeVQ4dnJEeTBOQXhtOFNxdU1lWFZlbHhEWHJOR1ZVNzZRZks2SzF1Q1FHVmVpWlFQMl9GNjFReHo1YnpGOGpXVXA2em1sZnR4YTJkajY3QUxlRkI4UGJ3c2FBcnpQRng3VlJZalNZVTh4ZFhHSXI4NjN1ZTk5cnRRSjhSNldlZmo5bjhiWXlDSGlLbmFsTmhxNFV1ZnBqWHhoS0VlcUtUWUFMdUlZX1IxVETSAcYBQVVfeXFMTmtQUTVrMmJOR0FQZmxJTVhHQWFoZVM3VVF3aVo0azVaTjZKclpVSV93NzJoQ0Q1al9hVndwVjROOFR2NnhnNVF0X2tFandJMWV2c3VYanFpTWtpaExHUmVZSFRJR19Ea2NaNDh5UTdNb0tMY3FCQTBHTG5IM0hmcnZzSWgxOGl5akpWbi1oa0gtSGhpTVd6NHpNLWZEbjJXR21CeHRqeFpxalYtODlkVThjVzFmcS1MVEV2VFpJbkk0OTkxTDNn?oc=5",
       "category": "News"
     },
     {
@@ -969,8 +1130,8 @@
     },
     {
       "date": "2026-12-08",
-      "headline": "2026 Special Research Report on China's AI Pharmaceutical Industry - 36Kr",
-      "source": "36Kr",
+      "headline": "2026 Special Research Report on China's AI Pharmaceutical Industry - eu.36kr.com",
+      "source": "eu.36kr.com",
       "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBUYmFhWHZCNF9LZW4tcGFiOFpGLUZ4VmVDNW9feVpKNzlZLWdNbDhuNnFwdGVNRTJCNHZZbmF0eVQ1MF8zbTBYWDEzamRJbUliNUdz?oc=5",
       "category": "Research"
     },
@@ -1920,6 +2081,13 @@
       "category": "Research"
     },
     {
+      "date": "2026-12-03",
+      "headline": "Bayer CEO Anderson says AI will not revolutionize medicine overnight - Reuters",
+      "source": "Reuters",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNU1NEMWRQMTRNMUo0R0xkT0RHa0VUUGtpR1VSTHA1TWdSYVUxVEZsWHhMcjZ1UUxNSV85cDJKY1F2Q2dMTENRRVBTM1ZiTEJpRHZnTHF1bGpockRFTEVfOTMydURHWmJEbHQ0VXlpYWxsZjdBeXVIMjkwRTExSlVUbG1PbmJtQXJLZUZfZDdpa0RYYmppZFo1N3g4bS1Vbl9aYjFWMVE0ZDFvRFIzQjhr?oc=5",
+      "category": "News"
+    },
+    {
       "date": "2026-12-02",
       "headline": "Google unveils CellGemma AI drug discovery model, aims to map how cancer cells evade treatment - 디지털투데이",
       "source": "디지털투데이",
@@ -1932,174 +2100,6 @@
       "source": "theopenpress.in",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTm1RQVF4MjBmaTBCQk00aEFsazNBeEozZ3FFZks2LUpOZVZ6aFdwNkxpSDJtZHZtS1owTWtRVGxiaGFiLWVPQUF5OXhxLXFlOExoMTVBRkE4QlRha3pEVnZZUS1Rd1RuLWJSalNhOFU3d2gtQUV1NjFKQm5HRjViTjNsVzVyZU9xMm5xMy1Xcw?oc=5",
       "category": "Opinion"
-    },
-    {
-      "date": "2026-12-02",
-      "headline": "Palantir and FIS Transform Pharmaceutical Manufacturing with AI-Powered Intelligence - BioSpace",
-      "source": "BioSpace",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcDdKUWFuMXA5eHRWVVlfX3hITWhHYVVadzRfcEpRaklUcDBPVmFJVTJyNVA1bUxFZVVET0NmR1AtdW1iN1BEa2lHZ2lmVWs5UVVQdzVnOWhDZTVtNDU3WW9mUm9HakpCUE5lQmlLQ2dLbWlOVWw5UF9ZaFJCTWM1ZldfQ016LUpWV1hUVnRWeE9BenRJb2VjWFFuREs5QXI4OFQzdk9hdmxRWGhXcUxmUHg1MUxIcUhoN1p5YTJhNTN5UQ?oc=5",
-      "category": "News"
-    },
-    {
-      "date": "2026-12-02",
-      "headline": "Annals of Internal Medicine Study Finds None of 10 Consumer AI Skin Cancer Apps Meet Benchmarks - CASRAI",
-      "source": "CASRAI",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOX25JQ185X2FfUGRtbU5MSWZneWxxQjRpbl9zVWU1d1E2cnNIemgtNEJZSlBWWnh5Q3R0MTVnNXVZTU56M0Y5VDFlYkdIRkxyelNtbENCTFVUdDdKNEFvUWF5Z3ctNzFINFl6ejlGUVlkdUhxS0FLbGNuU2c4YWZqaTFtal9ZZ3VYQXpKaFM1SGNnT3pQ?oc=5",
-      "category": "Research"
-    },
-    {
-      "date": "2026-12-02",
-      "headline": "Lancet Randomized Trial Finds AI-Guided Supplemental MRI Cuts Delayed Breast Cancer Detection - CASRAI",
-      "source": "CASRAI",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUzJnVW1sdXJIdVQ1VU1Ha0ViWTBSeVN4eklZcDhLN0pEYmtJUWM5b3B5TXBwVkYyemlWdWEzbkVHTmtZRkJuTGpDbElldEQ0TkJEMk85WHNYYzNWbmpzNHY4WlNkcm5zUXFzYkN0eWZINm84Y0swcUhMVWV0bUlacklualRtbGZqRHFvamM2VEdpQmRx?oc=5",
-      "category": "News"
-    },
-    {
-      "date": "2026-12-02",
-      "headline": "Lilly and Biolojic Sign AI Antibody Deal: Milestones May Top $1 Billion, Cash Undisclosed - Tech Times",
-      "source": "Tech Times",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPejhYSVJNZFZTV0RSNnFtbXdydHg0MEhYWVZMZ29HZGFaZXZmX1paR3Job2dabTFSVmlRTG1SZVFvUUFYU1NreXRoaTFrRWRCb25VMXNQX3k0X2pUQjEzTHhaa0U4WU9OeENGdjlHUkk2LW5pQWV5MVJ3ejR6M1VyRmR1YmlIc1BrWk9nQnllRWtzSDlFMGkwREtEaC0zcVdEcXBwY2FFd2kybDRfbVFyenJFd2RYMThqbUE0RldmV3QtT080blFfWEhGS3UzYUJ2T0ZF?oc=5",
-      "category": "Funding/Deal"
-    },
-    {
-      "date": "2026-12-02",
-      "headline": "Genesis Molecular AI Expands Strategic Collaboration with Gilead Sciences to Advance AI-Driven Drug Discovery - GlobeNewswire",
-      "source": "GlobeNewswire",
-      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNTTdtMFNwbnJkam1XUzJkZ2NLdlBfdU4wUl9JNXZtTGxudFJROHpYOWdObktwWkNyVGtXU2J1WjFpNGpNUWlJdC15UFpjRjBaSy1SclhJR2VLRzlMODdGTDlWWEdYanZVaVRNbUxqLXNXUEh1MElxOUZtOHpzaXctN0FSc1QwaVRkVmZmVFFJcUNzRHdfSElTRURKbmtnUTFhcS16MWpSclc2V1lzbEFzeHB3UW5UaGtKaFlLbFdzeVgzemJGOTBBSWVNdWw4eGg1bFB1cnRlUUdpUzM4eTVjZW9jZkN2U0RqWFAwdmRPYUZ2Tm9IdU1QTHpMdEFYQnF1djFfOUUxcnc1djVpaWc?oc=5",
-      "category": "Funding/Deal"
-    },
-    {
-      "date": "2026-12-02",
-      "headline": "Talus Bio Adds $14 Million to Scale Structure-Free AI Drug Discovery Across the Entire Human Proteome - BioSpace",
-      "source": "BioSpace",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVzBCQjJwNWxuVk1RV3RSYWRNWlp6YzI5VTNqQzl4Z29jSTFDbkcxcm1uSVJOYjNrSml5NXo1Y0Vod253b1hRbVB0Nmh1SEoyYk5GOFFDTGVQVGdhejRkdk41M04wdXUxeThwRzVDNm41YUhtX2lGVXc2N0c2TC01RV9ZQTlZT3ZRS2IxM1cxOHpiWEZETHR1MThjdmFVc0tRUnJhS2dnWXNrNzVOY1NtZmNBNGMzMTBFTTUyYnMyM3lseHdSS3piQXpRSlF0c2NPdXhIdF9USQ?oc=5",
-      "category": "Funding/Deal"
-    },
-    {
-      "date": "2026-12-02",
-      "headline": "Google DeepMind launches CellGemma To Accelerate Cancer Drug Discovery - NDTV",
-      "source": "NDTV",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSUJQU1NpTWhIc1FxTHFYaDJrTjRyZzhzdnRGbUs4TEJFLWNrNThnSHkzdXJuUmp4eTA5ZEdFZV92S2pTRlB1THVSTkZmejRrdnA4ZWlFUUdFZnVSY3JzcEdLb3RfNDNyd0FDRFM2cHpXNUlzWWFpSUpuNFQtVjlwMTByd2RVaTQ3VFBXSmFfVHZLYjE2N3d6b0ZmRkdYSjhuRFFLZVJQMUcxVkE?oc=5",
-      "category": "Research"
-    },
-    {
-      "date": "2026-12-02",
-      "headline": "Novo expands AI drug discovery ambitions with $250M R&D facility - FirstWord Pharma",
-      "source": "FirstWord Pharma",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBtT0VoN3BZbkZ6VV9HWnhNUkRjcG5ZUkhvWEtRMFplXzRSS2t5S1lhNnNqT1FrUnZGS21mYkFiZlFFT2RIcm9RVC10Wm85U2RfV2dJ?oc=5",
-      "category": "Research"
-    },
-    {
-      "date": "2026-12-02",
-      "headline": "AI Drug Discovery in 2027: Clinical Results Will Reset the Leaderboard - Unite.AI",
-      "source": "Unite.AI",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUnAxM2hVMVJkbGxoc3BaVWZpZ0d3eDVicWlHaXFUcmxFZzR4QVhPaDgwTEtjckFYWnlWbkpRS3djY2dtT3dJcjZhd0w1UGNBSTc4ei1YUWhCaG9rbDJuRm5oS1ZKSElTMVNqOUpkdFBNOFJ2RjFPSXVvU1N0Mkk1RnBlQlVZTWQxQ2o5MC13MVdzTWpaMkE?oc=5",
-      "category": "Research"
-    },
-    {
-      "date": "2026-12-02",
-      "headline": "Seattle startup Talus Bio lands $14M for AI that targets floppy, hard-to-drug proteins - GeekWire",
-      "source": "GeekWire",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4xZGpsQTNweDJpREFObWdta0tnRW9zSUxKYW9LX1N4WWZmRF9UYXVUUl84RHlOcXVRdXNFWEo2SkJoX0RCNzBSWWdn?oc=5",
-      "category": "News"
-    },
-    {
-      "date": "2026-12-02",
-      "headline": "Gilead closes potential $1.3 billion deal with AI partner - San Francisco Business Times - The Business Journals",
-      "source": "The Business Journals",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNek1DQjNJaXlmWDZqVFRDMTFiV2hsVGJzeVE2cm9mM3NjcS1kaTRsYmRhSllUYWoxQW8tYnN2YjFjY0NoRUZlSVVwcTdLRDZXenJqWG10T0tHYlZ6WXBkTEplcjlqTmt4bVZ3UXlPbWNlcnVycWh0Tnl6UTZhVDhaMTV0LVJ6QXVnZ0J3UUZ3Z180emFPcHktYV9NUUJfb2Rvb0hqdGw5UQ?oc=5",
-      "category": "Funding/Deal"
-    },
-    {
-      "date": "2026-12-02",
-      "headline": "AI Learns to Design Molecules with Desirable Drug-Like Properties | Newswise - Newswise",
-      "source": "Newswise",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRDRUNURUeFBsR0tlam85aWRDNWRuZnBadFhKRlZ3RDlYYjJncHJLUEtlYnNhTjBjU2kzcVhmVE5nUTFfNVlRM0dTLVEzZ0NJcWRfaWVpQTRZYk1xc3lJMXdfbHRXMlNKRXJRRFhpTlBWV0xfbkJ3U2FSLTBFVEV0N3dWa0xDRjhzeGlvM2tnRy1DVkRMWmxIcF84LW1kdnlT0gGgAUFVX3lxTE9ENFQ1RFR4UGxHS2VqbzlpZEM1ZG5mcFp0WEpGVndEOVhiMmdwcktQS2Vic2FOMGNTaTNxWGZUTmdRMV81WVEzR1MtUTNnQ0lxZF9pZWlBNFliTXFzeUkxd19sdFcyU0pFclFEWGlOUFZXTF9uQndTYVItMEVURXQ3d1ZrTENGOHN4aW8za2dHLUNWRExabEhwXzgtbWR2eVM?oc=5",
-      "category": "News"
-    },
-    {
-      "date": "2026-12-02",
-      "headline": "Gilead tacks on two more targets to AI drug discovery pact with Genesis - FirstWord Pharma",
-      "source": "FirstWord Pharma",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBtdVdSdjFSVmx1YWEtZWpOb3kwNGRBMmdpVE5ndFE3OWlLWDZVTTlGVnJidXJnQk8xUGRFY3ZoRUp6T3ZfWlFRYXNjdnVkZ3c2ZVZn?oc=5",
-      "category": "Research"
-    },
-    {
-      "date": "2026-12-02",
-      "headline": "Gilead adds targets to Genesis AI alliance in expanded $1.3B deal - Fierce Biotech",
-      "source": "Fierce Biotech",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbFRDTVQ1eU9QdGNPdWhTTDhtU18zWXRVZFhSbVZLeUJKTVhnU2JTNnhmM0V6dE5TLWYtRzNUeklRWGVMcUYxQ3lxWGVvaDIxd0FTWW9vYTdNT0RyVG52QWk3bm9WYlJZUUV6aXFlcU4tX1Nlc0ctOTkxMGJMVnNyVkluRnktOFBCNUdFejNfamUyMFVHdTF2NFZHbw?oc=5",
-      "category": "News"
-    },
-    {
-      "date": "2026-12-02",
-      "headline": "XJTLU opens Centre of Excellence for AI-native drug discovery in China - BioSpectrum Asia",
-      "source": "BioSpectrum Asia",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPV0pRUWt2dTNid05QMmYxQlY1a0lpaWstZkJRNGNtVWdDZGJNVEdkZnlmNUFrYzR6YU11QWNoWVhiMlRDcHd3b3BYeW92ZG9yb0pISXpWdkhoRFNxNFpPY0JYOFc1UGcyVXQ5T0dWbzdNX0RUWGlwQUZkM0R6WG5MLWU0V1Z1QUg5ZU5uNy1VZ3kyVmMwMWN1Vk9DRU9tVE4ybzZTQV9ZcXNRWFJ3Tnh1OF9lNUNiYnRSbFNKSDVn?oc=5",
-      "category": "Research"
-    },
-    {
-      "date": "2026-12-02",
-      "headline": "U.S. pharma firm signs $1 billion AI drug deal with Israeli biotech - Haaretz",
-      "source": "Haaretz",
-      "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOZGQ4WXBQd0dXUnc5VGZEWmxZYkpNdlpuV1ZZTDlIdDR2Y2tZQzZ0dFllclN0N29leGtLNGd5cDJHTlNTUXBrLTBmSzd1ODlyRVVhRENuRGE3dUJ6R3JyMGcxODhTYTRWWWNWT3VnZ0tNUmZoNEIwMm5nY2RvYVV6TlJhbnNoX2JxemxYeXRNZklkMHRqYlhqUmNkeHJxMUppMmRacFE4Q1p2Vjg4VFoyeFhGUDhIRXBkOXA0bjlBdExrNGNORVhTLWx3bkNpTm5WazY2amFEQ2Fac293VUNzTm1vd2dzUWttdFVtblhYZlB6djRwc2NpVmhhSDYxUGx5aS14XzF4azNodXI1Qy1ZaUI2S3BTVTFESlR5M0VzQjhxNE4tRUdLbUN3?oc=5",
-      "category": "Funding/Deal"
-    },
-    {
-      "date": "2026-12-02",
-      "headline": "Biotech Megarounds Are On The Rise, Boosted By AI - Crunchbase News",
-      "source": "Crunchbase News",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUXVZVU9FZFc2M2c5UjFKRFBNemhreWtDd0tvQTBjNUhJZ3JaOTF6OGVQWWNhc05wbS1MQkd4T0FER2NENGlzWm80LUtFSDRreGNNRVJwYklScnJWVi1yZjZubHRNZnBwa3Voc0t6SEFKNk5SMG55RVh3NkVnZEQzY2d5eXlJcjlV?oc=5",
-      "category": "News"
-    },
-    {
-      "date": "2026-12-02",
-      "headline": "Talus Bio raises $14M for AI that drugs \"floppy\" proteins - Dealroom",
-      "source": "Dealroom",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWG1kM1VQZm91YkJ0OE9pTUs5THhlNUw0Y1ItWmdpT3lFQTZyV3IxbVN0cEliNlRMaVhqMUlReV80N0pFR0x0b2VDRmIxdjhUaG52OEwwVzdTQUFmYXdIb2NqbzZHZUhxOWxVZkNPbWpIYy1WY0dvNGYtTHNkNDFFbnczVHNBSkEwRUx0cnVTVUNUQQ?oc=5",
-      "category": "Funding/Deal"
-    },
-    {
-      "date": "2026-12-02",
-      "headline": "Talus Bio Adds $14 Million to Scale Structure-Free AI Drug Discovery Across the Entire Human Proteome - PR Newswire",
-      "source": "PR Newswire",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNTHVqMGxNQkdQWU9LREpBTXRqSWQyUDZ0ZmQzbTFoaTQwTnhacEg4blNzWUg1cUhzZjRpcExyNXprNE1HYlBjd2o5enhEc0VJTzZOWEZuOUFSN0VWbFBLZmpJNjJfRlhkZnlnb2JIcnV1el9lWGFsNTZXNUU1eTlEUGV0b1kwOHRaRmg3N2taNXgwZkVaTEtVRjBSYTlyUGd2ZEpNMzNVS1RxYTFYMWJFWDQ5NmdIczFodDNHdWF6cmdqWVh1di1jT04yN0xKczBCNnY4TU9XWGxRRVFGRmpwWmNEWDVOY3IxZldyaw?oc=5",
-      "category": "Funding/Deal"
-    },
-    {
-      "date": "2026-12-02",
-      "headline": "Google and Eli Lilly Advance AI Drug Discovery in a Tightening Pharmaceutical Market - CTOL Digital Solutions",
-      "source": "CTOL Digital Solutions",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYXNyTXN3MzVwYTgyN0JzallnZ015WnJ3R21wSzRQM0tMTVdzdTFxT1VSTC1PaFpJMnpjTzl0aXV5NGxBSF9mVkJub2d5RVNFdXY1dFVoNHR1NnRNWVZjR21rcVl1d2hSR1dsQVF0YlhVcGI4cWVuaWRQQ3BZMm9MSnlSc0pyLXBiSmpIX05UZFFYcjZvc0t6NmtCVHpRd1Vw?oc=5",
-      "category": "Research"
-    },
-    {
-      "date": "2026-12-02",
-      "headline": "Novo Nordisk Opens Autonomous AI Lab and Global Biotech Incubator - Unite.AI",
-      "source": "Unite.AI",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNzEtdVNIcWx3bTJlZnlmZ19Mb0ZQN21kSFlVRGIzbzdKOWJPZjNySEJyNlltdVZXVGREUjkycWktSVR5RjRMQjNMbUJzV3NuYVNUTUtkRVI2V0MxeUxPLWRlS2J1dWxPd1dmNXFwYjhkWlpGLTR0WDZFYllQMThuZ2JJRDZBN0tZTFBmSGZtZEg?oc=5",
-      "category": "News"
-    },
-    {
-      "date": "2026-12-02",
-      "headline": "Google’s CellGemma AI Runs on One GPU for Drug Research - TechRepublic",
-      "source": "TechRepublic",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObEVmZGN1d2RMdjY1a0JVbHJxaHlLaW5ma1IwWTc0OG1qMF96cU1weXFhTTJMdHAtVVp5RUg0X3N5RkpERkN4dEhOMGcwUGhvSHhtQWt5MEtLazFISmU1dEFLS0xoTlNPZlp2ck9XeG5CdlRhUm5qblhpS0x4UWI2am0xTVNyRE5Yc1E?oc=5",
-      "category": "Research"
-    },
-    {
-      "date": "2026-12-02",
-      "headline": "Lilly’s AI Appetite Is Getting Ridiculous - AIM Media House",
-      "source": "AIM Media House",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5Qbk5jNlVxdERmX05QU2FNQ2JEeUJuZDdYTzFLOGJGTldTUXlKTlp5RFVVa2RwUmdZQllIdFJxcWgtMW92SHZBQ0RxUGU1WW5VMnFSSHowbk5iTUVTcFJWaU1rX1g0RWtySGZyc0lZRWF5VkVZV1NqVFhXaFREdw?oc=5",
-      "category": "News"
-    },
-    {
-      "date": "2026-12-02",
-      "headline": "Google DeepMind Unveils CellGemma AI Model To Help Speed Up Cancer Drug Discovery - RTTNews",
-      "source": "RTTNews",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObkFZcFowb2VBUEhxZjZNcVYzb0RWVXFZaG1LVG42aXIwaDRPOGVZbUd4TlJVbzNnNjVad3MtVEh2LUJDdjR0UnpnWllCMVo4dkVuQURxMk5uaW9CU1pzbmlUekMwdkNlTi1raFhESEJ2OG9PbXk0Vk1hb3dVVGhFNDV5UjZYRGFjYzFLRFF2ZkIzRmJSUi1UcUR2bndzQWx3aFEyaXdWNmVGeURQUkdCVW9rTWJkUWJUVGc?oc=5",
-      "category": "Research"
     }
   ]
 }
