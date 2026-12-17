@@ -1,6 +1,13 @@
 {
-  "generated": "2026-12-16T18:50:33+00:00",
+  "generated": "2026-12-17T14:59:56+00:00",
   "items": [
+    {
+      "date": "2026-12-17",
+      "headline": "AI Drug Discovery Startup Valkai Reaches $1.5B Valuation With Backing From Sequoia, Index and a16z - AI Insider",
+      "source": "AI Insider",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNa0hHcnBTcGswc1BZYWhUNjFoVkg3bGhiakgycG9neUhxZDFtRkJpVDNVQWk0TUxBS0s2cTZVZlZldUYyUmhLejE5Wjlna1M3Nlo2dVBjYlBhazQ5QXVCM0hrV1pPVVlFRHFNS0IwZ1I4MVlacm1zOTJtdEJUb0hsREJqMFNDN3FSLTFtQjVtOUlNV1dtTDJZd1RRUFlxMnh6cDhleFNpa1dFcUZnNzcyU3BzVHBUSzU3RGpFVTEzc1FpaFFFVUdQVVl0dnRxVGs?oc=5",
+      "category": "Breakthrough"
+    },
     {
       "date": "2026-12-16",
       "headline": "Startup Spotlight: Angstrom AI puts drug solubility to the test in simulations - RuntimeWire",
@@ -21,6 +28,13 @@
       "source": "Wowtale",
       "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9BUjJqVGhoR0pva1ZSejdxOUpzamJaRTNBQ1E4Z2ZQTUpoZEFvamo0MkJsY21zVlFHdF9aUVN4endqaUdiY2xmUVEyRFktRUxibFRZ?oc=5",
       "category": "Funding"
+    },
+    {
+      "date": "2026-12-16",
+      "headline": "GSK gains COPD drug in buyout of stealthy startup - BioPharma Dive",
+      "source": "BioPharma Dive",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUjJrNDBzb3VBcm5DOF9FTFY2NEVrckZyckJ6Ykg2eVF5YnhGVmV1N1hHY3JRWFZtNjJkTU5qTlc0TmN6T3VlaHgwRUhqVXFnN2pwSVZERVVQVXEzeWI4Y0IyRHdTQ3JXZ1NyejNFTWdtaWxRTXhVRlI0T0ZlYXYybGpsbGdqTmlJNzJXVExvQmZrUQ?oc=5",
+      "category": "News"
     },
     {
       "date": "2026-12-13",
@@ -1736,20 +1750,6 @@
       "source": "Benzinga",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTHBtN1BCSlVleTJQNVBsTFdpZTFOUlRXR3I3Q0hWbUFtOWo3ekVzd1BzYWI2Z3BWa2k3MEdRc21pNFpnUHF6bmlJeThXRlc3YTVZdjdscVpKVDVYX21sZGdnQm9OUWRQZUNhbUlfQWpzZXF4MVg0V0c5ZldvQVdaQi1RTnIxSXNGN1R1MFQxSHlrTE1oSUJ6U1RXQmdVS0sxZGJoX09VeldWZnVFVU1ibHI5T0ZrLVA2NjNwWDlZSUhQZ25U?oc=5",
       "category": "News"
-    },
-    {
-      "date": "2026-09-21",
-      "headline": "Big Picture Bio Raises €2.55M for AI-Designed Cancer Therapies - Konsulteer",
-      "source": "Konsulteer",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZmJyQVpMNVZtZGpfRU1JVTk4aC1YQVBaU2pyOFc0N01uVXVZZHVnZkl2MFh3WVRqQWxUbUo5SWxwdVR0czFJcUZNZmtDUm1EWG5idFU0TEVSRC1Da0w5UWxKbVdyQVRmNUlFUEdrWERuT2EyUllUdnAwZ2dteVpYaW9KTlpTZzNPd2hYNTVLdFItSGRvc2FtemM3MU53U0xmMXJjYXJSMEFDUQ?oc=5",
-      "category": "Funding"
-    },
-    {
-      "date": "2026-09-21",
-      "headline": "AI Drug Discovery Startup Iambic Therapeutics Files for IPO - marketscreener.com",
-      "source": "marketscreener.com",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZndDMU1adVliOWlyeEU3UmNfNXRWVHNOQjgtZzBDQmMyYjVSNDNuMm9ZY1NzUTdDMlVXbU94dnR6OUVMaFNJb2xzWnBBZ21SNzE0S0JJQWJ3UTRfUjk3QWRjV3dWZ2tKazNLVFpnUnU4X0djaHJjM0FkVWNMUjZOX3VXMHdPUmFNbzlpZ0JxbDlFTHdzTFlnUTg1MUNvYWxwbFhvMkJNV05sYk80VVRnemJB?oc=5",
-      "category": "Breakthrough"
     }
   ]
 }
