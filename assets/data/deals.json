@@ -1,6 +1,28 @@
 {
-  "generated": "2026-12-16T17:09:04+00:00",
+  "generated": "2026-12-17T12:56:06+00:00",
   "deals": [
+    {
+      "date": "2026-12-17",
+      "headline": "Investor on AstraZeneca's obesity acquisition: It could have been Novo - medwatch.com",
+      "source": "medwatch.com",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBYTXI5dkZoaXBISU1ybXhhd241MkJUMDJ6QnBYeUladHNVVm9DUU5XOVY5WDBwVjlrOW5NN3JDYjNqSlVyVlpwTHpldVU2QW5aczBMTTBnRkdEODFvYmx4a1R3WGNLb2ZtQmtpSFJPRQ?oc=5",
+      "type": "M&A",
+      "value": "",
+      "area": "Metabolic",
+      "modality": "",
+      "stage": ""
+    },
+    {
+      "date": "2026-12-17",
+      "headline": "GTG Bio licenses 'dementia treatment' technology to G.L. Pharma… Deal worth up to 132.6 billion won - 머니투데이",
+      "source": "머니투데이",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBiSVNGSkxjUzF6cWRmcXgtd0drUnBSVVNWX1BqOGczS05aOU95bmFDdUtrNzI1QjBLbVFWdjVGVUdKZmdOaTFPZ1I1eTJpaVV1ZUhLNnlpS2FpckZHNnFOeUU3QVJ1Tk9uWi1qZ05n?oc=5",
+      "type": "Licensing",
+      "value": "",
+      "area": "",
+      "modality": "",
+      "stage": ""
+    },
     {
       "date": "2026-12-16",
       "headline": "Harmony to buy Neurelis and commercial epilepsy drug for $585M upfront",
@@ -9,6 +31,83 @@
       "type": "M&A",
       "value": "$585M",
       "area": "Neurology",
+      "modality": "",
+      "stage": ""
+    },
+    {
+      "date": "2026-12-16",
+      "headline": "AstraZeneca Enters Rare Obesity Disorders Through $10B Rhythm Pharma Acquisition - MedCity News",
+      "source": "MedCity News",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONlZlc2QwTExRTm1WRTZ6OTZvdmdyWXZXbHRJai1YeUljN2VDZ2xBaWp1d3UtRUM0V3k5RzJPZmlUSXBvTDMwdE5ZN1U0RldhS0ZSSW9EVWotMUU1anFtVUI1djBsV3daZ18zcTBCTTh6d1M2b05aSWpXZ0NIdTYxa1d4RUx3RTJBUm5hQmhuWndqU1VOWnI1LWdJQUxuSmNmbXQ1Y09rakRZOW5JNEdJVU1GbWM?oc=5",
+      "type": "M&A",
+      "value": "$10B",
+      "area": "Metabolic",
+      "modality": "",
+      "stage": ""
+    },
+    {
+      "date": "2026-12-16",
+      "headline": "GSK caps 2026 M&A run with up to $1.4B respiratory bispecific buyout - Fierce Biotech",
+      "source": "Fierce Biotech",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSFBvQU9TQm5rbEp2SUh2TTYwQktLOGdyb2Y3UVpidzVfYUVfWVJHZTFYbVBsaG0tZXdtbDBacmNaQ05qY3JOZEFxd2RIRklfS3hheXNnTnZnWC1iRGtyelVZTWJSUm5KQS1KUS1JUjJFTlRDbF9GQzZzbTNLemM4RGIzYkl3cUpMTUZwUFYwSjdRMHpU?oc=5",
+      "type": "M&A",
+      "value": "$1.4B",
+      "area": "Respiratory",
+      "modality": "Bispecific",
+      "stage": ""
+    },
+    {
+      "date": "2026-12-16",
+      "headline": "GSK gains COPD drug in buyout of stealthy startup - BioPharma Dive",
+      "source": "BioPharma Dive",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUjJrNDBzb3VBcm5DOF9FTFY2NEVrckZyckJ6Ykg2eVF5YnhGVmV1N1hHY3JRWFZtNjJkTU5qTlc0TmN6T3VlaHgwRUhqVXFnN2pwSVZERVVQVXEzeWI4Y0IyRHdTQ3JXZ1NyejNFTWdtaWxRTXhVRlI0T0ZlYXYybGpsbGdqTmlJNzJXVExvQmZrUQ?oc=5",
+      "type": "M&A",
+      "value": "",
+      "area": "Respiratory",
+      "modality": "",
+      "stage": ""
+    },
+    {
+      "date": "2026-12-16",
+      "headline": "Will AstraZeneca's USD 11.2 Billion Rhythm Takeover Spark More Biotech Deals? - kalkine.com",
+      "source": "kalkine.com",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOOEtwRjRiTVJZU3RBc1lUb3p6Q2FxSTF5dTFyRGI5Nkc2bl9MLTg0V3ZaaVZpYWdIclY2Y2E1NkhLQVplSmtJanNRcEY0NWR6UWhCX2M1ckNJT2lUd21nc3hLYnFfcTg2bGFPMnVYazZDbGxZOUpFUjgyMUI0NU53UzJ3VElfdVRDRTl0a3lNU0xRU0NkZUhybDh0QW9NUGVQTktKdmwwWFFqNS1vT29JMkw2eDdTZzBpd29Wa0lPbXZVX2hmeVQ0cjhMRlQyZw?oc=5",
+      "type": "M&A",
+      "value": "",
+      "area": "Neurology",
+      "modality": "",
+      "stage": ""
+    },
+    {
+      "date": "2026-12-16",
+      "headline": "Biotech Growth Trust Portfolio Company Agrees $10.1bn AstraZeneca Takeover - DirectorsTalk Interviews",
+      "source": "DirectorsTalk Interviews",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQV80UnoyN09LYjh6R2VyMDNDcVVyblUyY0oyOVFoYmdZckJtOE5yY2w3RHpQWDRlOVZSbzdpdFEtUzdZdVdPN0dmRVpwYy1wX1lYbWdHRlBQNjE0NzFGSkFfSEZ2Nm1taENfX1dUeVlTaXY0T200ZmxFVk5FemVPd2tlVFpDMzgxTFc1NmlQZXl6UE54V1VhV3dfbU44UWxvZ3FsUjAtZWRYNW1TcTdvNFB2aDlPSTItRy1WdlAxV25mdw?oc=5",
+      "type": "M&A",
+      "value": "$10.1bn",
+      "area": "",
+      "modality": "",
+      "stage": ""
+    },
+    {
+      "date": "2026-12-16",
+      "headline": "GSK gains COPD drug in buyout of stealthy startup",
+      "source": "",
+      "link": "https://www.biopharmadive.com/news/gsk-acquire-clement-copd-drug-tcg-labs-soleil/877312/",
+      "type": "M&A",
+      "value": "",
+      "area": "Respiratory",
+      "modality": "",
+      "stage": ""
+    },
+    {
+      "date": "2026-12-16",
+      "headline": "GSK signs $1.4B deal for COPD, asthma biotech Clement in 4th acquisition of 2026",
+      "source": "",
+      "link": "https://endpoints.news/gsk-signs-1-4b-deal-for-copd-asthma-biotech-clement-in-4th-acquisition-of-2026/",
+      "type": "M&A",
+      "value": "$1.4B",
+      "area": "Respiratory",
       "modality": "",
       "stage": ""
     },
@@ -174,6 +273,28 @@
       "type": "M&A",
       "value": "$10.1B",
       "area": "Metabolic",
+      "modality": "",
+      "stage": ""
+    },
+    {
+      "date": "2026-12-15",
+      "headline": "HK inno.N signs deal with Fuji Pharma to develop K-CAB in Japan - The Korea Herald",
+      "source": "The Korea Herald",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE16V21jcEJTMmJmVUczcUlVaWY3TVZiM1BQbEo2VXJra3lINjFYNWZnTk5peFU4a0Q3eGNHSkdxRDFVU212MDBfRldzS3AwYlJMVjZBbzJycw?oc=5",
+      "type": "Deal",
+      "value": "",
+      "area": "",
+      "modality": "",
+      "stage": ""
+    },
+    {
+      "date": "2026-12-15",
+      "headline": "HK inno.N Signs Fuji Pharma Deal for K-CAB in Japan's 1.6 Trillion-Won Market - 매일경제",
+      "source": "매일경제",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBWV3pFSzdMSFprSFFEenUxdUtDeVRWRG1SZGFTTlVQdVFuc0t2WVhCaE1hWk1SbVZuT1lNeTJ5RTJCZVdIUmJ2MVZpNA?oc=5",
+      "type": "Deal",
+      "value": "",
+      "area": "",
       "modality": "",
       "stage": ""
     },
@@ -409,6 +530,17 @@
       "stage": ""
     },
     {
+      "date": "2026-12-12",
+      "headline": "Sun Pharma completes $11.75 bn Organon buyout ahead of schedule - Rediff.com",
+      "source": "Rediff.com",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMmVxNE1ETnRfMVBTSFlTNGtKZDJGY1c5RWZ1SDRBd0VScmxoNUFLaWZjSU1WNnMyeUUzOGdyTkJMaEcwSDcxMTF0U000ZUpWck00eXRrVTNZOFdKWEh6VmFjR0RsSTZwa3llVE1OV1p0WXJCYVQxWHhJVUxPaTZ3QVg1WDQ2OEN1MVp6OFhLZmhSeDBDYzVRQ3JkWFlremZidS1NaWZNYVFHNTVSbmZ2ekJrZVFVZVBwWkltNkhnNTDSAcMBQVVfeXFMUHY5dHJ1N3hFUGdMUWJxUjl6czg4bk4yRzVKak9hOGZDcDFuc2RRRHVHbVl6WExHeG1ZTXhFT3J4ZkZYYlNrN2xoMVJYUWNzSnpNWk5IVUNvR0ZFcWg5UHFSSHZNYVBvMTR6OEhNeHRNQURZX2twNVc1VWRSOUZLZlBjWS1ZX0ROQkFDUGNTWTMxcTJMZ094Rk5Ja2tDbkxxZXpaZVFsLTNvNGZIVDBBN211ZUZ1MzR2TGs3OWpmSGY1YTRr?oc=5",
+      "type": "M&A",
+      "value": "$11.75 bn",
+      "area": "",
+      "modality": "",
+      "stage": ""
+    },
+    {
       "date": "2026-12-11",
       "headline": "BioNTech says it won't partner with founders' new company",
       "source": "",
@@ -487,8 +619,8 @@
     },
     {
       "date": "2026-12-11",
-      "headline": "Sun Pharma closes $11.75 Bn Organon buyout, eyes $350 Mn in synergies over 4 years - ETPharma",
-      "source": "ETPharma",
+      "headline": "Sun Pharma closes $11.75 Bn Organon buyout, eyes $350 Mn in synergies over 4 years - pharma.economictimes.indiatimes.com",
+      "source": "pharma.economictimes.indiatimes.com",
       "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQWmJKaHN4dkRUV2oxRFJyeEdfb1BldlN1SjJxM3lnXzhMdVJUSm11a0N1aUhQN0JsdlQ1dGw2UnNhTTZKYldnU3dwX0U0WlpSYmh1bVk1M0hVX2o3UUQ2MHpjbGE5bDBvUUF5dDFQZk9OUi1KeWlnSllEa2xxbWx4eld1TWZ5RVBFVVY3V1pLcnVOaVdQMTZDT0s5UXpPbVo4bTdXY0ktek05RVhsZ3UzSTlPdDlUdXFlUmdTYlhMTkMtLVJpWUt6MzlrbDFaM3VFWExoVW9SSmJadUZPczJmclN5OUZ5QlJUM2Ztel9RUUpHM1NFVEHSAfsBQVVfeXFMTnV3MUs1aUtQc29neVRldmVQVjB6YXhwdjVKY1drbzRFczNaVi1KV1hPZmdZcWxOQWdjR1ZBb0g5V0FsSnl5X2tLemhWZGtjcFZsWm5QNEZ6WWlQdS1iRGsxYjRWaTBMcEx1djZ6M3A5S05Tb1VMbHBvdlUydGhyVzFNQlJyeHlTdG1CWDR2cEVwUHV4SlIxdFE0b3FadkppSG1ickFtanBwWDUtTC10UHhwZC15N2dTMG9qeEhuOF9TMXREc0xlWVRCRUpadHdrN081VUJWaGtVUHZpdzhqTjBFSXJxVDZsbk9VLWdpbjA1ZUdId0IxdWIteHc?oc=5",
       "type": "M&A",
       "value": "$11.75 Bn",
@@ -629,6 +761,28 @@
       "stage": ""
     },
     {
+      "date": "2026-12-11",
+      "headline": "China's Suzhou Ribo signs $4.4 billion licensing deal with Swedish Orphan Biovitrum - pharma.economictimes.indiatimes.com",
+      "source": "pharma.economictimes.indiatimes.com",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOV1NuVGxBYnZlNTA2bWx6c3lJZm5FaVI5T1ZOd0lqY1dtWGpSQzI4Q01USVBvdUZSdmNRQlJsMUR1cno4MmxDVzE4YWd0YkZmNzRiOG5qUThWbXNhNFZhQXIxQjgzdFkwLUdrTTR2d0o1UVctZXQxX0JsUzdGeGdaUFhwblZpR21SdzZjNklycGlYelNldU5wTlgyQUhvUE4tMm9VNTFGM05oVnU5V3ZTUTZTVWY3UVNqbXU2bWJtLXlidzQzZ19yVlZXVDNMRGo0V2U2emZtR1R6SGhhaV9sNm9Oa01uTUg4TUdWONIB8gFBVV95cUxOekJSdEhYd0lFU2NUMU9jNzlMWGwyZE9mMnhnVk40WUlXaTZGZ2pDaGFjVUljNDBfNDU4aEVWRU9GQ2FLQ3VUZHI3dkpvbDgyQVdYLU1xakNJSVJyZlRvYnpUMDdURmtGQTc1MDNrdTdGeDk5WThtdXYxMVRxcHY1ZlIxaFp1QlBnamNMN1FxcjhYaHV0R2o0S21sblFSN0cyajI5RGpySm9GRk1WZlBXTzBvbTdGeHJva0xRWnh2QmhONE9rR1A4RWFwcDR3Qy13cV9WSWUwQ1hKajZUVG11TEFBcm1oZGFBWlhGaE8teGxxZw?oc=5",
+      "type": "Licensing",
+      "value": "$4.4 billion",
+      "area": "Rare disease",
+      "modality": "",
+      "stage": ""
+    },
+    {
+      "date": "2026-12-11",
+      "headline": "Sun Pharma Completes Acquisition of Organon, Creating a Top 25 Global Pharmaceutical Company - The Manila Times",
+      "source": "The Manila Times",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPYzF6ODN3a3V5S2h5WEhLeUU3al9Pd1dTNzVEX01pWXA2UjhOaWpaM0tyU1FQejlrVHc1cENncjVwUE9TMm1XTkc1dWZvTDdBVW9IbFVMeTd6YkVhSWZlR2dZbnFzQXdrWEhGc2c2aG5IUXZpS1RYRXVSZ0FKMDdMblp1anRWbUVILWNXUENCZEIzUDVnYjZrNlRTNGprSzlhbjhHaWg0clp5TmRXRUJ3VTgyekdFbFpmUGlxT3VLckVUcWJCYTEyeGtqWlRDVHM0NWJuLU1HRzFHTVlwNkdKb3QycUdsRzVDSUU5MTJWR1RlOXpIREHSAfsBQVVfeXFMTk9UNi1IVksyLXdwOXhtMGtWZXhFU1BkeXpDQXBlR2lOdFBXY1RwNl9pNnFUdGowdW5lbmxnS0F0ZDdMT2xZSTFDUGI1VHA1YjFnYWhheTgzTFpycUdzMzJnSUM5ZDYtRXdjc2VteHlfOGN6ZXAzR0RBLU1fTFMxNnpEZ2Q0NTdqQTlweTNDeVgtQjdaZERiZE4zUFBhc2NOR3VzeVdmSy1uYjhNMVVhVFlvbVhlNE16NmJjWnJ1LXE1WHRsTG1CcnF0QXBxdVhSUG0xYVdIUVVTV2NZX0pfWHI3Ukt0Y0VCdXViTnNxQXM5d3o0di1Gdzd3UjA?oc=5",
+      "type": "M&A",
+      "value": "",
+      "area": "",
+      "modality": "",
+      "stage": ""
+    },
+    {
       "date": "2026-12-10",
       "headline": "Vanda Rebuffs Bausch Health’s $454 Million Buyout Bid, Adopts Rights Plan - WSJ",
       "source": "WSJ",
@@ -713,17 +867,6 @@
       "type": "Licensing",
       "value": "$4.4bn",
       "area": "",
-      "modality": "",
-      "stage": ""
-    },
-    {
-      "date": "2026-12-10",
-      "headline": "China's Suzhou Ribo signs $4.4 billion licensing deal with Swedish Orphan Biovitrum - pharma.economictimes.indiatimes.com",
-      "source": "pharma.economictimes.indiatimes.com",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOV1NuVGxBYnZlNTA2bWx6c3lJZm5FaVI5T1ZOd0lqY1dtWGpSQzI4Q01USVBvdUZSdmNRQlJsMUR1cno4MmxDVzE4YWd0YkZmNzRiOG5qUThWbXNhNFZhQXIxQjgzdFkwLUdrTTR2d0o1UVctZXQxX0JsUzdGeGdaUFhwblZpR21SdzZjNklycGlYelNldU5wTlgyQUhvUE4tMm9VNTFGM05oVnU5V3ZTUTZTVWY3UVNqbXU2bWJtLXlidzQzZ19yVlZXVDNMRGo0V2U2emZtR1R6SGhhaV9sNm9Oa01uTUg4TUdWONIB8gFBVV95cUxOekJSdEhYd0lFU2NUMU9jNzlMWGwyZE9mMnhnVk40WUlXaTZGZ2pDaGFjVUljNDBfNDU4aEVWRU9GQ2FLQ3VUZHI3dkpvbDgyQVdYLU1xakNJSVJyZlRvYnpUMDdURmtGQTc1MDNrdTdGeDk5WThtdXYxMVRxcHY1ZlIxaFp1QlBnamNMN1FxcjhYaHV0R2o0S21sblFSN0cyajI5RGpySm9GRk1WZlBXTzBvbTdGeHJva0xRWnh2QmhONE9rR1A4RWFwcDR3Qy13cV9WSWUwQ1hKajZUVG11TEFBcm1oZGFBWlhGaE8teGxxZw?oc=5",
-      "type": "Licensing",
-      "value": "$4.4 billion",
-      "area": "Rare disease",
       "modality": "",
       "stage": ""
     },
@@ -1466,8 +1609,8 @@
     },
     {
       "date": "2026-11-25",
-      "headline": "Bayer Signs Cancer Drug Deal of Up to $3.25 Billion With Hansoh - Bloomberg.com",
-      "source": "Bloomberg.com",
+      "headline": "Bayer Signs Cancer Drug Deal of Up to $3.25 Billion With Hansoh - Bloomberg",
+      "source": "Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTU9IVENxaUxJaVBoaGFMN3c4clBJOFlpUm5JOEVlRVp3dnNFWnRPTmNPUTRmYUp3UzRMYWt6SXRqeUhnM2hSVUhxR3ltQk14ZV9tV2lJT2MtMGRZRnRtNTA0WWhHQ3FvakFwQS1yWWc0S05Cenl0QjF2S2kzU0l5VlJ2NDJzZHdyUGVRRVU4NWdVR21wNk10enNBRHE0cTJfZGVsYjJJakpvWVRxUFBOMmZxOA?oc=5",
       "type": "Deal",
       "value": "$3.25 Billion",
@@ -1587,8 +1730,8 @@
     },
     {
       "date": "2026-11-24",
-      "headline": "Watch Pharma M&A: Sanofi Agrees to Buy US Biotech Insmed for $41 Billion - Bloomberg.com",
-      "source": "Bloomberg.com",
+      "headline": "Watch Pharma M&A: Sanofi Agrees to Buy US Biotech Insmed for $41 Billion - Bloomberg",
+      "source": "Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYkRvSXFiZHp4MlNQcGJVOEQ4a0M3RG9aNUZSMWNwaWRsMzI1TVhlMGRHQVd2TkZtRnFqZGxkUTRZS2tYOWo3aUdlUGJ6MFBUWjdPZU5qTkFVa0s2WHdzdHhNOVphQVA5OGo3WHpyZGhLZzBGSVFyajA4cXU0SFBudW5yelBFeG1LaWFrQjVhazNvYXo4ZkxhY0otNXdubnA3c2p5cW4tN2p4LWw5?oc=5",
       "type": "M&A",
       "value": "$41 Billion",
@@ -1763,23 +1906,23 @@
     },
     {
       "date": "2026-11-24",
-      "headline": "Pharma Co. Exec Tipped Family On Acquisition, SEC Says - Law360",
-      "source": "Law360",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOU3dzY1ZMWDNhNWM2QXg3Y2UwUEllcUZ4SkxSekl6eUl2TkxsVzdaajVFOGlZUG82WWd4b2tjRFpKdEE0U25UWG1Sd0k5RFk4X1lHaUhQTGJrd0UzbHJFR0UtWWVqMjVVdERQci13dVA0ZmxtUDdUQ21OcGFiMk5HdVk4cHZKSFFBcmVsSFBJbnRtS211ejlV0gFWQVVfeXFMTTN2YkdldWFmUjhOWjBtLUVNNE5fbkJ0cmtCQ1JycXJWdk90bHFLTHBiU1QzVmVpSTRUWS11NDIyOURUWlVvM3dBWVVOOVV3VFQwTk1CeGc?oc=5",
-      "type": "M&A",
-      "value": "",
-      "area": "",
-      "modality": "",
-      "stage": ""
-    },
-    {
-      "date": "2026-11-24",
       "headline": "Cosette Pharmaceuticals® Establishes Oncology Franchise Through Acquisition of MARGENZA® (margetuximab-cmkb) from TerSera® Therapeutics - BioSpace",
       "source": "BioSpace",
       "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOdG9ZQXA2SFJxVmc1NVdIOWxEQjZ6VWw0UFdNc0M5ZnlJdmR5LXo1V0J1aWV5T0tSdHIySnhITXdsSDBuQU9VamRpVE00TXMwbEdpb0gxZEo1Rjg3Wmp1dUhPOTlsaTVuVXY2eE9sT01EalB1c0Z3NDByTW1Bdk5ZUUk5WEY3TE51OC04T0FoRWZjNzJ4b0tBYzdEb1VEVlpSV1RMakIyN1ZPajlZc0hELS1rb253UmFkYUtMcENmTHFMRFYtRVJOVEUtU1FCSjdBN1hYOXMtZjJDU1RJQkFUX21TVEdfYkwxRW1WMTlnbkwwbEJQLXJGSGVnZHZaS2c?oc=5",
       "type": "M&A",
       "value": "",
       "area": "Oncology",
+      "modality": "",
+      "stage": ""
+    },
+    {
+      "date": "2026-11-23",
+      "headline": "Pharma Co. Exec Tipped Family On Acquisition, SEC Says - Law360",
+      "source": "Law360",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOU3dzY1ZMWDNhNWM2QXg3Y2UwUEllcUZ4SkxSekl6eUl2TkxsVzdaajVFOGlZUG82WWd4b2tjRFpKdEE0U25UWG1Sd0k5RFk4X1lHaUhQTGJrd0UzbHJFR0UtWWVqMjVVdERQci13dVA0ZmxtUDdUQ21OcGFiMk5HdVk4cHZKSFFBcmVsSFBJbnRtS211ejlV0gFWQVVfeXFMTTN2YkdldWFmUjhOWjBtLUVNNE5fbkJ0cmtCQ1JycXJWdk90bHFLTHBiU1QzVmVpSTRUWS11NDIyOURUWlVvM3dBWVVOOVV3VFQwTk1CeGc?oc=5",
+      "type": "M&A",
+      "value": "",
+      "area": "",
       "modality": "",
       "stage": ""
     },
@@ -2049,8 +2192,8 @@
     },
     {
       "date": "2026-11-19",
-      "headline": "DISCO, AbbVie Sign AND-Gated Bispecific Deal Worth Up to $2.5B - Pharmaceutical Executive",
-      "source": "Pharmaceutical Executive",
+      "headline": "DISCO, AbbVie Sign AND-Gated Bispecific Deal Worth Up to $2.5B - PharmExec.com",
+      "source": "PharmExec.com",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBJVGIxTG5HSER2WUZ6S2VOVFFYMWVhTlRpV3RYcWNhaEZtRkJpV0xLQ21Td2xqQ3BYUTN1Mk1iV25ZWjRoWjU3NEdhXy1lSzNQVk4wRXFsODJ1MlVFanI3M1REYVQ2QVYtT0tYTGE5VjhhZXV4LUhkYVpB?oc=5",
       "type": "Deal",
       "value": "$2.5B",
@@ -2335,8 +2478,8 @@
     },
     {
       "date": "2026-11-17",
-      "headline": "Gilead Signs Royalty-Free Licensing Deals to Broaden Access to Obeldesivir - Pharmaceutical Executive",
-      "source": "Pharmaceutical Executive",
+      "headline": "Gilead Signs Royalty-Free Licensing Deals to Broaden Access to Obeldesivir - PharmExec.com",
+      "source": "PharmExec.com",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdDBvakRXM25VZjBrOUhzLWp5Q0wybFBlQUR2UFk3YlNQNzBLdVVmSG5kaXJ3cGhMci04dEg4V0tWYUpzTlRDb1VELW1jaVAzYkNNaTB2dGhmeFpIOTJEaENpVTRmSVY1NjlPRDdkdkVMTm53bzU4VDl0ZGtJX2tYWUtNMkpRUEdyalFiN21IZmhNX213SzhlU0dabE5rUExn?oc=5",
       "type": "Licensing",
       "value": "",
@@ -2606,149 +2749,6 @@
       "value": "$411m",
       "area": "",
       "modality": "Protein degrader",
-      "stage": ""
-    },
-    {
-      "date": "2026-11-16",
-      "headline": "J&J looks to buy Ollin Biosciences for up to $3.4 billion, FT says - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVDdoMUVmUElPQWl5cUQ5T05hRnlDZW5iR2xqRVlfOUowRnpJemQ3bmM5N2FHMEhabENZR0FQSWJWbzhteHlrVi0xdWY3dS1yZWNJMjA2WEZ3QlVabHRERXV3RVdSa0lwWlhrZkk2X1JMNkpTdHlXTXhNTk1ZbmdYUTdhYkdjUnc?oc=5",
-      "type": "M&A",
-      "value": "$3.4 billion",
-      "area": "",
-      "modality": "",
-      "stage": ""
-    },
-    {
-      "date": "2026-11-15",
-      "headline": "J&J looks to buy Ollin Biosciences for up to $3.4 billion, FT says - Reuters",
-      "source": "Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcHVBSHFIckhENXdQTFZQWjcxc2JtYlNRYklmMXRqR2JRNnZ6ay1uQ2EyRnNyUGRGS2g2OWxwcWxrRmVJTmVhSURlODFNNXRGZ3UzaFBVUVJudERlYTBoanZaSy1hMVNVOWpoYWNrWXgzQWQ0Ym1KeHZIV1B6ZUk4MFJ3NzA2ZTFkT1Blc194TmNldURfRVFRaW5pb0tfQUZtRGNpektRdUU?oc=5",
-      "type": "M&A",
-      "value": "$3.4 billion",
-      "area": "",
-      "modality": "",
-      "stage": ""
-    },
-    {
-      "date": "2026-11-13",
-      "headline": "Oura’s acquisition of health tech startup raises conflict-of-interest questions for Eli Lilly, experts say - STAT",
-      "source": "STAT",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPeVNJY0tiRHFLRU9QTzVTbmtXUWgxWmNnMFp2TE1tckREV3dWYXZBT3F5ODFWOVFfdkoxV04xVnozWFh6Q2E5UmdKZnRKOWxoeWJQcWdoS3lLMllpcC1pcXc1T0lkYnhOeG9pXzJiQm5EX0FSQVFVNVVWQ0ZXWFhLSnEyNUc?oc=5",
-      "type": "M&A",
-      "value": "",
-      "area": "",
-      "modality": "",
-      "stage": ""
-    },
-    {
-      "date": "2026-11-13",
-      "headline": "BDR Pharma to Acquire Controlling Stake in Acme’s Oral Solid Formulations Business - Chemical Industry Digest",
-      "source": "Chemical Industry Digest",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQendfMW1VSEVTT1Y5QmRNQ0hDMXAteVE0UWRFNHNyVTFDSTJ1RHdZam1PT251aThuZjVackZKZGdKbXBwVHVlZHlxVFpIVndtSGtKdmNRSUprblZ3N0hsdWwzVXZKdDhjRENYQ201OG9lUURNRHctUzU4WUdvX3ZYeE5hRmxpdnI2RjBCdFRiYTNXQ29LaFNMOGlJc0tva28tR3M2VHk1aFMtLTg?oc=5",
-      "type": "Deal",
-      "value": "",
-      "area": "",
-      "modality": "",
-      "stage": ""
-    },
-    {
-      "date": "2026-11-13",
-      "headline": "PAI Pharma: Nexus Pharmaceuticals Acquisition Adds Over 20 Hospital Injectable Products - Pulse 2.0",
-      "source": "Pulse 2.0",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTm5XTGRjWm5hMVdUd09neUM2Z1BmeHVqclFvRV8zdXE5YjVSN0VzUEdiUHRBbE03cjY0M0JuZmdJS2ZHZzVlWWE0SzhJWktHZXR3UGt0WGFTSUNQcGdLNG5KUU0xY1BWUWpzdzZqY1BmZlJUbEhQa2J3Wm9tVGZPcFd6RWdyS3BLcUtFRld5LXVNbTVqNHBXdU5TM0J3SDdaNUlZZEZaVEpZdw?oc=5",
-      "type": "M&A",
-      "value": "",
-      "area": "Neurology",
-      "modality": "",
-      "stage": ""
-    },
-    {
-      "date": "2026-11-13",
-      "headline": "Milestone cuts 20% of staff as Cardamyst sales hit $1M in Q3",
-      "source": "",
-      "link": "https://endpoints.news/milestone-cuts-20-of-staff-as-cardamyst-sales-hit-1m-in-q3/",
-      "type": "Deal",
-      "value": "$1M",
-      "area": "",
-      "modality": "",
-      "stage": ""
-    },
-    {
-      "date": "2026-11-13",
-      "headline": "OBI Pharma's ADC Platform Breaks Into Novartis Supply Chain with $30 Million Upfront, Total Deal Value Up to $2 Billion - BigGo Finance",
-      "source": "BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1LVmNkSzZNUl9hbVFzNURScUJnUnhMaDU4ak1SSTJpQndxLUNxMWlJS1NfRjJPeDhZQjJfZ29DSGxtck44M2IybjRYRmt5TFFOT3pKSGJWYkZISTh6SWVjdWUxV09TTEdWMXVab2RMbnpGaThvNlE?oc=5",
-      "type": "Deal",
-      "value": "$30 Million",
-      "area": "",
-      "modality": "ADC",
-      "stage": ""
-    },
-    {
-      "date": "2026-11-12",
-      "headline": "Radiopharma player PharmaLogic snaps up Lantheus' CDMO business, plant as Curium acquisition advances - Fierce Pharma",
-      "source": "Fierce Pharma",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbXNvM3FUeEtKYXlyd2NHVmxBbG8zWDBFeEpXdmhKT1l6ZUF6X1kzMktmdmQtbmdWWEFxbHlEU3hDcUhEYmxiRUhkdjUxb2c5enBuTHc5aTBKdjFFUmc4Z3R2SzBJVHlOY0lBcUxNaFNzQjZaSnRpUUJ4dlhfZF9BdElyLVI5eE1WcVJGNmI3ZVhFa2RVQVk0dDNnOWFSOUw4QV9yOG8xUGN5MHRpeERycmV2OTB3V20yZ2VKZg?oc=5",
-      "type": "M&A",
-      "value": "",
-      "area": "",
-      "modality": "Radiopharma",
-      "stage": ""
-    },
-    {
-      "date": "2026-11-12",
-      "headline": "Celairis signs first major licensing deal with Ocugen's gene therapy for retinitis pigmentosa - BiotechDispatch",
-      "source": "BiotechDispatch",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOS0VSZEJCUkVRSnFOT0s4TktzRnFjQng5ZHJva2RBeGVRNXFfYmJsWlBndkc2X0hLdXBZaWNha2hfVU11blBrRjhlckM0ejBvMEZWRzN6NW5TbThoNWthaVNScUVIWXl5UkI1cEE4TUJZSWVGM0syUzVSekx5dk91VHFXRU93VnNBeDViNXBkQU5yME91UHRTU2ZhV3NwRkpJOGp4SnJGcG5TNmNoOEZpZ090ME4xUDFrNmd6TVZReWtHRUg1SzNN?oc=5",
-      "type": "Licensing",
-      "value": "",
-      "area": "",
-      "modality": "Gene therapy",
-      "stage": ""
-    },
-    {
-      "date": "2026-11-11",
-      "headline": "Nuformix proposes acquisition of Biovara - The Pharma Letter",
-      "source": "The Pharma Letter",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSWxpUW9veFVPT1NyaW9OTlBoRW5sN0JKV1V4M2FTdU1tWW03OU83TEpwam1xeGhKNEVkRWY1Zi1yajV5QU9haFpyTEV3SkQ1R3dhSWxFY1A2cV96b3BuS2xyWGJEVEpvbXF2WVR0d2wwVjhrbmtOdUJjRm9RLVlVUDNGMUhad01iNnRwNQ?oc=5",
-      "type": "M&A",
-      "value": "",
-      "area": "",
-      "modality": "",
-      "stage": ""
-    },
-    {
-      "date": "2026-11-11",
-      "headline": "Nuformix proposes acquisition of Biovara - PMLiVE",
-      "source": "PMLiVE",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5QQmdLakNVUDNFOC1nOS1ubHEtX3R6MWJsVEg4YW5uMVFNTVdYeVl3akZfeEFkZ3ZvYjdMS3VybDRuaGhRUmVNYXd4RUgwQVIzZVRkbFZwdi1MNy1iYU9vXzRPc0IxeWVyVDhXRkZPRVpnZHhvaXNmZGdIRC0?oc=5",
-      "type": "M&A",
-      "value": "",
-      "area": "",
-      "modality": "",
-      "stage": ""
-    },
-    {
-      "date": "2026-11-11",
-      "headline": "BDR Pharma Expands US Market Presence Through Acme Acquisition - SMEStreet",
-      "source": "SMEStreet",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOa2x0STJhLWNOekVjbmt4WncyREVWV0ZuSVBBQTBGLU0ybEl4Mmd4M0xUNWxEUUVhVldzc04zMlRZQmNvQV9tcGROTVN3ZU1kLU5aU1A5OU5LNFJ6U0o4eWJFWXFzZl9QcU1sTUp1bzJ4blp2cDR2VmQ4VldkaV9lMGVtRHllVkdibG95S2tSZDlONGkzTzgyZVl3T05YeXZfQkHSAaIBQVVfeXFMTmtsdEkyYS1jTnpFY25reFp3MkRFVldGbklQQUEwRi1NMmxJeDJneDNMVDVsRFFFYVZXc3NOMzJUWUJjb0FfbXBkTk1Td2VNZC1OWlNQOTlOSzRSelNKOHliRVlxc2ZfUHFNbE1KdW8yeG5adnA0dlZkOFZXZGlfZTBlbUR5ZVZHYmxveUtrUmQ5TjRpM084MmVZd09OWHl2X0JB?oc=5",
-      "type": "M&A",
-      "value": "",
-      "area": "",
-      "modality": "",
-      "stage": ""
-    },
-    {
-      "date": "2026-11-11",
-      "headline": "Alivus Life Sciences Signs Shareholders Agreement With IQGen-X Pharma - Sahi",
-      "source": "Sahi",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPR3UtN1B2MjktaFVRNWFLV2NTM0xQRUpvTTNISmRuNE5NeGJBQ1dPXzFzMDM1Mloyd3pxdnQxU0s1NjVaWHVFRlYwa19wai02OS1mT3o1enZOa1VaNmFrM3dFWHVOaTl4YXhWVkpyUGd0enAzbEVfY1dKMFF4anF3N3VScF9jNklhNm80RmFhZHVReGc2b2lOYmJENA?oc=5",
-      "type": "Deal",
-      "value": "",
-      "area": "",
-      "modality": "",
       "stage": ""
     }
   ]
