@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T14:59:56+00:00",
+  "generated": "2026-12-18T14:53:42+00:00",
   "items": [
     {
       "date": "2026-12-17",
@@ -7,6 +7,13 @@
       "source": "AI Insider",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNa0hHcnBTcGswc1BZYWhUNjFoVkg3bGhiakgycG9neUhxZDFtRkJpVDNVQWk0TUxBS0s2cTZVZlZldUYyUmhLejE5Wjlna1M3Nlo2dVBjYlBhazQ5QXVCM0hrV1pPVVlFRHFNS0IwZ1I4MVlacm1zOTJtdEJUb0hsREJqMFNDN3FSLTFtQjVtOUlNV1dtTDJZd1RRUFlxMnh6cDhleFNpa1dFcUZnNzcyU3BzVHBUSzU3RGpFVTEzc1FpaFFFVUdQVVl0dnRxVGs?oc=5",
       "category": "Breakthrough"
+    },
+    {
+      "date": "2026-12-17",
+      "headline": "UoH-incubated Arthro Biotech secures Rs 24 cr BIRAC-RDI funding - The Hans India",
+      "source": "The Hans India",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQXzVqX01lcTVwMjVPMkVudktucmdPU3NHWGRta3hZNWl4UlJUTEZtLTZsS1FLTEVyU3pMWkZ2SXBBRWdPQmNxd1ZVUERSMEZvdjFodzBfSldJTDRUbHozcUhlZ0Fyb0dBTjg4aWxFemg2OFAta2prQmJONWYteVhZMWxGRmlFWjY4S3FYOUtRdXRoR2x4WFlkLVg1Q2kwVk1nV2lrTi1BR2ZTV1BsRXVkNXBBTkpBd0XSAbwBQVVfeXFMUFNaRUpZZzJhaTA1QkFzcWUtSURFb3Q3T2N5N3YzSWpvWXNGdXh2dDRIQ1Y2cEJuY1pfX1BmWUZSRE1HMXFnb3NaTkhPd0I5eWN0UWdxd2xpTjAtcGFQRlNBWmVHWHdCVTFtZ0lPcEVaSmR2dFFOTkx5czdrVkpjRlN5dVRLLWN6bWJuNWRmdEFVUThsZGhnb3Y5UktwRjBjY29USTFJOHBlMERGVURUM2tjbW5mWC1DWTZBeVI?oc=5",
+      "category": "Funding"
     },
     {
       "date": "2026-12-16",
@@ -331,6 +338,13 @@
       "category": "Funding"
     },
     {
+      "date": "2026-11-25",
+      "headline": "25 biotech startups to watch, according to VCs - Sifted",
+      "source": "Sifted",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAzSEkySGNVdU9DOFJzYnZ6RXY3RW40U2JFSzZycWVJalhuYUkyOGt6ZURMLTY3VjJPQVhfZkFpVThNNGE3M1BOYTh5dVVycXBNQXoxWmhWYzJGUjBjRVlEcHR3WVVLZGYzc1V1WjQ4ZjVKRmFibXVRMXJ0OWo?oc=5",
+      "category": "News"
+    },
+    {
       "date": "2026-11-24",
       "headline": "Top 8 Drug Discovery Activities Biotech Companies Commonly Outsource - TechBullion",
       "source": "TechBullion",
@@ -433,6 +447,13 @@
       "headline": "Boltz raises $110 million as weekly use of its AI drug design models rises about 50-fold - MLQ.ai",
       "source": "MLQ.ai",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPN28zVkd6dkQ0d0ZrWlk0U01kMENWMUI3OWZkVUthdlBhdHlzUGxSZmdqQThBeWVVRm5fNUhDanhPNkgzM3RnUzhZWWxqRHVxalIzN1JrcnpIcUpmQ2MxSHVmYThBN0VmUlB1VnlQU2ZKRFBERzc0NG5vLXVYRE1aNXplNXkxbFZDUUZnVFBYLW85WWU1ZWk0ejR1TnNWUU1uOGxETjllbHhaX01r?oc=5",
+      "category": "Funding"
+    },
+    {
+      "date": "2026-11-18",
+      "headline": "AI Drug Design Lab Isomorphic Labs Raises $5B Series C - Wowtale",
+      "source": "Wowtale",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5EN3d3RGxtNXFTT0FoQnhuVXQ4VzVyb1dzbDc0cXVvX1VjZF9pbE5ib0VWR2E2SnQ5R0tmMHdVeDAxUHV3dWhjUWRENjAtTzVteVI0?oc=5",
       "category": "Funding"
     },
     {
@@ -1319,7 +1340,7 @@
     },
     {
       "date": "2026-10-15",
-      "headline": "AI startup Insitro nails deal worth up to $1.4 billion with pharma giant AstraZeneca - The Business Journals",
+      "headline": "AI startup Insitro nails deal worth up to $1.4 billion with pharma giant AstraZeneca - San Francisco Business Times - The Business Journals",
       "source": "The Business Journals",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRms1X0d6M201Z0stNTZncGVBREJVeHIyQWV5NVo0aGNLSnpFT1hUTUNVS0FtSzNXSWhrZFRhZ0N6RVU0SkdsLVBjclVDUHJ1QWRvZTA0VjRfYkR6aEd2Q0VxNW1JbXhUcTVLa0VmTldBVzQzbmdUbWZjRnctYWtnN05GNWxxZFBxMGdjUFJYNTZkYVhSYVN1dHZ0NmNLZ3B2VlBYSEZEZw?oc=5",
       "category": "Funding"
@@ -1626,6 +1647,13 @@
       "category": "News"
     },
     {
+      "date": "2026-09-28",
+      "headline": "Six Spanish biotech startups to watch in 2026 - European Biotechnology Magazine",
+      "source": "European Biotechnology Magazine",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcDVrV1RXc0I2UUlNMWNSMTRVMkt2VmU3Q0tVNVc0S1BCSXFGN01pTjRLVlhTNU9aSnVKbnBTSkg0bFVWUWduQnBoT1gtV1J3OUZPbkFVR0p5b29FQUJsVDdqWUZ5bkpLRW1WVVM2Nl9nUzJwTWdreUtxMjBtdzAtMnRUcnRRLUxDSnNyZ2ZSdzZkRE02Um4w?oc=5",
+      "category": "News"
+    },
+    {
       "date": "2026-09-27",
       "headline": "Exclusive | This Startup Is Using AI to Fight Off a Future AI Pandemic - WSJ",
       "source": "WSJ",
@@ -1722,34 +1750,6 @@
       "source": "KED Global",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Dd0UtaV9ZNlpNb1ZEbU5RVk55eXhQR0hqQTlZckI1eFBDblJNYndwNHdtQVc4OExBUktkTDM0NkVHRm5XaUloRkNBc2owVDZDMVFNOW9qeDFtTkZBSVB6N0FWMlR6eGFBUHBwaEZqS0RoQ2Fw?oc=5",
       "category": "Funding"
-    },
-    {
-      "date": "2026-09-23",
-      "headline": "AI drug hunter Enveda raises $311M for late-stage obesity, inflammatory disease push - BioSpace",
-      "source": "BioSpace",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWWxZQmtWSU45cE45UHh4TW9kVnkxTW9KdGc4UzBlcDdBWHQxMHp1cTRMbGVmOVBwSk9PN01aWEUyQWQ0aU5sT3hWSmcycHRFTkRvM0R4a29tN19saXl3aUVwWjdFQTNxaDRqQzh3bTdCOS1rd0czd05FcUtsQXpSV3lhZFZzVDNibEJ3Z25GWmhKaWd1ZExNXzFzbDlRYkRJRGtBX2FoVHRDLTFZelYwbERaLTl5ZGc?oc=5",
-      "category": "Funding"
-    },
-    {
-      "date": "2026-09-23",
-      "headline": "Basecamp raises $140M Series C, unveils six-program pipeline in test of its AI - Endpoints News",
-      "source": "Endpoints News",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaW5QRW1UczlOTzV5SzQ0ODl1UzJ0eDQ0WEZ5UTJJbFBTbHNvYzVMZFkxOEJvd2hYS3N6S3BER1U0VmRsdEJBcVNsSGdFcUUyWFlxcVhiSkVVM1NMTTZXV0cwdEFNYW9NZzA5N0tjRmhVRXFyVjNRUjVPVDBkU21oNjlPSkxjU2tObUdKZTdQb3hobkE?oc=5",
-      "category": "Funding"
-    },
-    {
-      "date": "2026-09-22",
-      "headline": "Iambic Therapeutics Files for U.S. IPO, Adding Another AI Drug-Discovery Startup to Nasdaq Pipeline - NAI500",
-      "source": "NAI500",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObEU2dnBUcTNmUkdDdXJPTzcyVXlWUHl4T2piUV9sVk5EVUMtdU54T3YwLVVTbzM5QUgwQWk3cjJLcWZPeHBpY0JzWW00M1FWMlNELUFxOTNjSXJjVk5ma0ZnZFU4UkpZQWRsdkJfTkFoV0J6M2lscXMxcWM2Nk9VN3hjYm00WWJ3V01MYTR3dnYxdVlTRjgtVnZWblloMmxmY2dVWTdqWXlBZFNQekl3Rlo3dHV0dGZqa2l2X3NqSDZvelFQSlFNYmR3?oc=5",
-      "category": "Breakthrough"
-    },
-    {
-      "date": "2026-09-21",
-      "headline": "Nvidia-Backed AI Drug Startup Iambic Therapeutics Files For IPO - NVIDIA (NASDAQ:NVDA) - Benzinga",
-      "source": "Benzinga",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTHBtN1BCSlVleTJQNVBsTFdpZTFOUlRXR3I3Q0hWbUFtOWo3ekVzd1BzYWI2Z3BWa2k3MEdRc21pNFpnUHF6bmlJeThXRlc3YTVZdjdscVpKVDVYX21sZGdnQm9OUWRQZUNhbUlfQWpzZXF4MVg0V0c5ZldvQVdaQi1RTnIxSXNGN1R1MFQxSHlrTE1oSUJ6U1RXQmdVS0sxZGJoX09VeldWZnVFVU1ibHI5T0ZrLVA2NjNwWDlZSUhQZ25U?oc=5",
-      "category": "News"
     }
   ]
 }
