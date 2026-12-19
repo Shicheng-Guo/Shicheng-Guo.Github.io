@@ -1,6 +1,28 @@
 {
-  "generated": "2026-12-18T13:26:10+00:00",
+  "generated": "2026-12-19T12:48:25+00:00",
   "trials": [
+    {
+      "date": "2026-12-19",
+      "headline": "Oral PCSK9 Inhibitor Enlicitide Plus Statin Beats Either Alone in Phase 3 Study - Patient Care Online",
+      "source": "Patient Care Online",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWXk2a1lYZERKajVxWjRzeGp3X0ZsN3NYMGxkSDc5eDMtZVR5QVBrRDhJWGozWWpBTGZZZGlrSnFhZ0RLWmZhX1c1ZTN1My1iT203TWxQN0lzVTRvQ25aSklTQ0UxY1hXYVFxQmI1V2JHZjBTN2dWRTgyYjU1TVVKVVRlQ1lmLWJseEJpLWJ5NFJkRHdaSWJmMUc2eHZWTGlzY2l4dXhMdy1xS1FwR0ltQkh2bTE2TWFVblE?oc=5",
+      "outcome": "Readout",
+      "phase": "Phase 3",
+      "significance": "",
+      "target": "PCSK9",
+      "moa": ""
+    },
+    {
+      "date": "2026-12-19",
+      "headline": "Herbal therapy fails to significantly slow ALS progression in Phase 2b trial - ALS News Today",
+      "source": "ALS News Today",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbTh3M0txLXFFZk5JVmFsNXJLZnV3ZFVwZDJDQ243NXprTzNwZGlxQkxpalBzQTBhaE90XzZ1RE9acG1MbkxJUVRsRWZuTDd0YUpnUmdvLVhGc2RXODZHaUdtT0Rvdm90WDRFUFNXTHNMejF5VlQxRExFc1NDUVFiVlVVbDdtbkxlQ3B2UkIwaGJCYTg4YmtV?oc=5",
+      "outcome": "Failed",
+      "phase": "Phase 2",
+      "significance": "Missed primary",
+      "target": "",
+      "moa": ""
+    },
     {
       "date": "2026-12-18",
       "headline": "Lilly’s retatrutide produced greater weight loss than tirzepatide in topline phase 3 TRIUMPH-5 results - 2 Minute Medicine",
@@ -8,6 +30,17 @@
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbW91YmlxYUR3TkFscHRmU21wbnF1RlhIdklSZzN0SjJRWXlQWEI1aWJFNGRfQXF2QWNlTHc3YXQxVXV4NmdPc1h0c0c3dmJmMmVRV0M4ZTdyZjNsRkdrQnJ2YnZIN000NjRKSGJkV0lhZk1SNS1JX3I4bV9pa1k4TWtTblFIeE1vUy1KQUlJd1NJZjAwcGR5N0tUa0J2WGZ6UmtKOGduZVhMa1JEejFqbXlneDB2amhxZjQ3bWNMY1owZFVLSGJCRms3UmV2aEU?oc=5",
       "outcome": "Readout",
       "phase": "Phase 3",
+      "significance": "",
+      "target": "",
+      "moa": ""
+    },
+    {
+      "date": "2026-12-18",
+      "headline": "How Phase 2 Bladder Cancer Results At Merck (MRK) Have Changed Its Investment Story - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZVRHaXo2RlR4aDQ0eklyekh4bDkxNld4dGtGWXZaV2pOcnZqSnJ1NEJpc2pLVnd5N0lqYkQ1WjhTVjVCMmpSTGhUbmxpUWhTck5IUVFheU9uMVdpQmg1RWF2clk0WElqaHF2bmlBb3JobnVfUlJrTnJ1cV8zcDBFSVRpbENkMEpRcjFmbzRDcTBCb2ZvaFE?oc=5",
+      "outcome": "Readout",
+      "phase": "Phase 2",
       "significance": "",
       "target": "",
       "moa": ""
@@ -146,7 +179,7 @@
     },
     {
       "date": "2026-12-17",
-      "headline": "Azetukalner Meets Endpoints in Phase 3 MDD Trial - Medical Professionals Reference",
+      "headline": "Azetukalner Meets Endpoints in Phase 3 MDD Trial - MPR - Medical Professionals Reference",
       "source": "Medical Professionals Reference",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZ09VNFVSRFRHd2p2a2V0V1AyWlZPcE92OHVZUUM0aTVPSUhrTzBSZlZmNW9DbkVNNzFFMDBCY1dtSC1zd0xWOV93VWtndmo3ajE5SlZUNjdBeFhLLXJPeDB6bGFRZTdCZFdvUm5HOXV1bHVIVVN1VWlaTFMzcW5kMnRaYXFPMVk?oc=5",
       "outcome": "Success",
@@ -1311,6 +1344,28 @@
       "moa": ""
     },
     {
+      "date": "2026-12-14",
+      "headline": "Bristol Myers Squibb milvexian misses primary endpoint in stroke trial - scanx.trade",
+      "source": "scanx.trade",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdzZWSVVNaWJEM1JoeUJrQ2NvNWJlRG1QOE02eXNObjFHSFhYeDJjaUNwSi03WTZjMU9WZmZGSkhiSHZOZUM5VDhPbWRtb211WEFKeDFXX2RCVEN1OWJSeE1nTmtLNG5wSEtQS3hYbHJ4OUh0MFRDbkM5WlBVSE1FYkp0c3NJUWJFSnJKY09iV2V5X2xlY3o5aWZqQ2t4RW9RekFtekQ3WDB0ZVFwSEl4Sll0VnJUUEo4cEViS09WdzVQZw?oc=5",
+      "outcome": "Failed",
+      "phase": "",
+      "significance": "Missed primary",
+      "target": "",
+      "moa": ""
+    },
+    {
+      "date": "2026-12-14",
+      "headline": "CAR T Cell Therapy for Light Chain (AL) Amyloidosis Achieves Strong Results in Clinical Trial - Memorial Sloan Kettering Cancer Center",
+      "source": "Memorial Sloan Kettering Cancer Center",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQblNIWmZrd09pcTVqcWh2OTJnRW9iQ09FcUFONmpfWGdJVXVFY1NmOG1pc1hxc2w0elhaNzJ6SWJBYy1CVWtRSW5weTRNSGQ3T2VQVzBjSGRfUWJzLVVJcTJDR1poOERRVEVzbHhjR0YwSzJpNktPQW1lQ3Bjb0pzVDJvbkJGV0g1bC1sMmdJN2pMOGpoTHhTVURYczZKVms?oc=5",
+      "outcome": "Readout",
+      "phase": "",
+      "significance": "",
+      "target": "",
+      "moa": "CAR-T / cell therapy"
+    },
+    {
       "date": "2026-12-13",
       "headline": "Epcoritamab plus lenalidomide reduced progression or death versus R-GemOx in topline phase 3 results - 2 Minute Medicine",
       "source": "2 Minute Medicine",
@@ -2422,6 +2477,17 @@
       "moa": ""
     },
     {
+      "date": "2026-12-07",
+      "headline": "Denali Therapeutics Inc. Announces Positive Topline Results from Pivotal Phase 1/2 Study of Zafinofusp Alfa (DNL126) in Sanfilippo Syndrome Type A (MPS IIIA) - Nasdaq",
+      "source": "Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOFpBeTdHMU5WZWE1YnE1cEZadFVpYnAwTEwtanZETTVFenR5V3JvUEdCV3M1b01FRVRQSWlZcmhLVUFHNlota0h2eWc1SnVhT1oxRFlGVmVZSGVvcUx2ZWczMWQ0c0JZSi1LT29GQUhjWWJSR0ZKeXg0SmJCOVZrTklROFN0QVBUdXpkYzJ0LXZ2Nk0wT3dpVTRTVy16bmhhbEdjOVFkMlQ2ci1Bek9hSnJGa3g?oc=5",
+      "outcome": "Success",
+      "phase": "Phase 1/2",
+      "significance": "Met primary",
+      "target": "",
+      "moa": ""
+    },
+    {
       "date": "2026-12-06",
       "headline": "Pulmonology Drug Pipeline 2026: Top 5 Phase 2 and 3 Trial Updates in COPD and IPF - HCPLive",
       "source": "HCPLive",
@@ -2679,72 +2745,6 @@
       "headline": "Biogen Announces Topline Phase 3 Results from the Litifilimab Program in Both Cutaneous Lupus Erythematosus and Systemic Lupus Erythematosus - Biogen",
       "source": "Biogen",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZmZJYlVrVkMwUTRwYzlCSnBwSXlJMFoyc1hNUlp2Z1pKeXpxLXEwckFRZEs5Um1wX2pRZWljTnVTd3QwUkFvREY5Z1RsWk9mVHFSaTNQckFCaFJSODdXRS05MWpDUVpfVmVmX0FnaW9qT0h2M3ZMMVFBNUtFT0EyNUY0eGs4ZmhjOGpIbVZoeTEzSFRRX085T1dwOUd3ZWdPeFZ1ZXVPWjNrbEhOVHpBZ0RraWpETmstRkNfWWVTY05hdw?oc=5",
-      "outcome": "Readout",
-      "phase": "Phase 3",
-      "significance": "",
-      "target": "",
-      "moa": ""
-    },
-    {
-      "date": "2026-12-03",
-      "headline": "Phase 3 Povorcitinib Trials Meet Primary Endpoints in Prurigo Nodularis - Dermatology Times",
-      "source": "Dermatology Times",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbUJ5WnhDRU8wbHVTVUNwVkRrODVMZVd0X3RNeWNFcDRFZm5FMUhkZnBMVVB2RnM4ZEZ4c1ZwZVE3UHM2cGhvMmdSMVdzVTN2MmFzRl9tT1ZuckVvWTItTEV2RGFoOFhaVXB5MTRnSTdEMGZUX0V0TmRZdElqY2JuNG1WRnhVYldyR2d2akFzc2FZUUhvS3NHQUtDaEdFNEdQbXhaSWNBVnRoZy0zUkE?oc=5",
-      "outcome": "Success",
-      "phase": "Phase 3",
-      "significance": "Met primary",
-      "target": "",
-      "moa": ""
-    },
-    {
-      "date": "2026-12-03",
-      "headline": "Ostia Sciences Announces OSTIA SALI-10™ New Oral Probiotic Meets Primary Endpoint in Phase 2 Clinical Gingivitis Study - The Manila Times",
-      "source": "The Manila Times",
-      "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQNnVEZlE2SU14cTc0SGd5NEtwV0NVUXNac1FVNVZGc3Ffc0lHcGh3c3FzdThaVjFXczdmSnlPem5EX3dvMk9PUENjeGd2Nnk0R19PYmlxdUV4b0ljd3V3R09nSjZpVXRualdyS01OajE2aTJ3aEFqNDNad3VocnRnTUlWOWRWeDZHb25YMnBlalRtY09FTlUwVUVJbENOQ1NmUC11SEd5T3VPamVETmNHSEtaTnFhSTdNSGd1YkdTa1Q0MENZS2o4aXRwQ05PYVlpOWhSU0lBYUlyczh4bnh5bTZEeVRncU93bDFqTG5DbERhUWdONjQ3Uzh4OUUzSElIMXljRzh6S1NKMU9LYm52aXplWGdIbXA2TTBF0gGgAkFVX3lxTFBkYTVBTk1kZjVQaVcxZ0wxYkNpeVpCVEw1RVZsMzJ4OGVRX2wwNWIyRHdtTTh5dWVXbHJLY2hsSzhla2FQUm0yRkdGc2U1YW13MUZoNFFFOTFyS1FCRkVyV3BlVTB5VWc4SmVCaTI5RlllQS1ISXBrUW5KcGwyM2dxT1UtZGNPbWx4ckZ1bHZJelpDb0JXX2J5R1c1NEo5SjJiRmNKbzRyakRLYUJVNktMYnAyb0ZDbVlpd2ZHRnZOZ1VqMEVPVDE4VVVtSS16WEZqb0Fad0JReS1jZFptSTJmNk9hN1pKRUEwaWxlVjVrMlVYenVjMzB0RFpMVzRtaDVsMlRvbUsteWdsNXFxQkM0bDZJMjQ3M2pPTWhtdzBXYQ?oc=5",
-      "outcome": "Success",
-      "phase": "Phase 2",
-      "significance": "Met primary",
-      "target": "",
-      "moa": ""
-    },
-    {
-      "date": "2026-12-03",
-      "headline": "Biogen’s Litifilimab Hits Goals in Phase 3 Cutaneous Lupus Erythematosus Study - WSJ",
-      "source": "WSJ",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVnBTcEZiSU0zdGQ0VFZweWRGV2FhTHVsRDRQQmxyZm5mWjRuaVlpRTBidDMzZHFaV1lWaU1xWThJa0w1Q3p2WGVvYlhxVmNDVUtBU0ZkbWRKSlVnTlg4cW0td0x3SEJ5V1F5VlFUM1BVaDBPZkw2MXVMRmQ2UUhoQkVBVlBNeWJPalpkbG9GWGxDSy1BQ3RpaDNfYmM3MUZFR2JCeTJhaWtiVmkycE50cFNUNHY4bXJWYUhicg?oc=5",
-      "outcome": "Success",
-      "phase": "Phase 3",
-      "significance": "Met primary",
-      "target": "",
-      "moa": ""
-    },
-    {
-      "date": "2026-12-03",
-      "headline": "J&J’s intravesical Balversa beats chemo in phase 3 bladder cancer trial - Fierce Pharma",
-      "source": "Fierce Pharma",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNm82TktPU1BGMi0zZHpWVjh1ZGU2UGRLdWx5dlRPelJ6OFhuUHB3NzRWR3I1V1ZEMnR1SDkweHc3VVZkZHRITkhnRnNVT2k0cjgxZ2J1a0s4OGpIZ3RhRTVpV1YxU1ROMlFKSFpISnUxMHgtcktNbzBjMDZ5bGZCX1R1LTB3c1U5d1V6REw1LVQ5dWpHOGVneV9ZZ254MTh6RHZWQg?oc=5",
-      "outcome": "Readout",
-      "phase": "Phase 3",
-      "significance": "",
-      "target": "",
-      "moa": ""
-    },
-    {
-      "date": "2026-12-03",
-      "headline": "Erda-iDRS meets primary end point in phase 3 MoonRISe-1 trial - Urology Times",
-      "source": "Urology Times",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNa1RJcmdKdDFRSFQzZUFYUFZJOEVGcThZZUROOFVYR2dXT0V3dVVKX1ZKeGk0Q1FaUHlVMjFRUFVFelBPR3BtX2RJSjR0ZDJRaWpQRTA5Wlh4elZKMTZUeG1QUDBfQlpxa2NuRHRYVDh0N2NnbmNwZ2hWUFlqRGRNM3I2M19VMlVELXlmaEVMbzB4Z2ItVWhN?oc=5",
-      "outcome": "Success",
-      "phase": "Phase 3",
-      "significance": "Met primary",
-      "target": "",
-      "moa": ""
-    },
-    {
-      "date": "2026-12-03",
-      "headline": "Biogen cushions twin phase 3 systemic lupus failures with cutaneous win - Fierce Biotech",
-      "source": "Fierce Biotech",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYjJWTmp0c0RzZjg0OXpjRGtNQVZhUDEyOER0QTBPQzctNmhhQklwTTY3d2g4dG1lOFA5dG43VElmZlBlM0lEdlFtUHcyUE1zR3VEdk1sbkZsZWFkb3YxZ1Q3U1JvLWdQLVdaUXdWUFEwS2hTWE5TcFIwLVl5YVE3TFRMb1gtLVNGeW1CeDBTaVg1bjJZQ0VmdzN3WmsyUkJYcnVYS0FhTQ?oc=5",
       "outcome": "Readout",
       "phase": "Phase 3",
       "significance": "",
