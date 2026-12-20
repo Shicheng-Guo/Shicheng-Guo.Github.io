@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T12:48:25+00:00",
+  "generated": "2026-12-20T12:54:09+00:00",
   "trials": [
     {
       "date": "2026-12-19",
@@ -333,7 +333,7 @@
     },
     {
       "date": "2026-12-16",
-      "headline": "EyePoint cuts staff again as phase 3 DME trials of Duravyu continue - Ophthalmology Times",
+      "headline": "EyePoint cuts staff again as phase 3 DME trials of Duravyu continue | Eye Care Network - Ophthalmology Times",
       "source": "Ophthalmology Times",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVGItQktnN0NVVFIxUDJ4dV9IRjUzYW5QX1RuWk03TEVpMXlzdWo0Zkd5bmxCa3lDUDdVczB2a1FENzhzQ1VheDFOZk1tZHJGa2VWenFiU3JKUHNsbDFoelQ5TEFlQm9hajN2Ukc3aEJoVWFJcTJCSnMwWWo4X1FZa1dTbUhyMHl6d3VMTXljcFNFU1dBZlJicWE2ajBVU2FLWWhDYmVYOHVNR1FrZVhmZkxhaHkxOWtiVGlNNm9jWThyQQ?oc=5",
       "outcome": "Readout",
@@ -592,6 +592,17 @@
       "outcome": "Success",
       "phase": "Phase 3",
       "significance": "Met primary",
+      "target": "",
+      "moa": ""
+    },
+    {
+      "date": "2026-12-16",
+      "headline": "Clinuvel Pharmaceuticals to Review Vitiligo Program After Trial Setback - Small Caps",
+      "source": "Small Caps",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQ2oxbGpTa3hSUGFkems0eG9oOTY4TjNSbDRQa0V1OGhLT0RJSmswZVRXNUpON3FidnpITTlUTE5iRjA3SUU2Vk9OQjJsbXR4WTd4Zk9TTl9LVHVyVEFCQzlvRDBLRHdWZnlOV0dpS2ozTVlneEdxc3FlcXpXSnNlUHBUVTVOOHVXZUF4X1l1Y1pjR3EtdU50c29SajV3R2ZUbTNsSnUyTQ?oc=5",
+      "outcome": "Failed",
+      "phase": "",
+      "significance": "Missed primary",
       "target": "",
       "moa": ""
     },
@@ -1364,6 +1375,17 @@
       "significance": "",
       "target": "",
       "moa": "CAR-T / cell therapy"
+    },
+    {
+      "date": "2026-12-14",
+      "headline": "CLINUVEL Topline Results CUV105 - Investor Webinar - Nasdaq",
+      "source": "Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQm1HNzRpWElqcVpZUHpoZnRZWnN0ckZ0UXpvemxHQ3dLYWs2RXpra19pdVlpZ3A2LTdoRVdZRHNCODYzZmJsUkYwRU1iRklndHc2M0U0NzdMSEFPUC0ydHhZanhiYTBpM0M5aWV2MjJzR3RhS2c2VmdwNzl3MnZnOWtvbERtdHM?oc=5",
+      "outcome": "Readout",
+      "phase": "",
+      "significance": "",
+      "target": "",
+      "moa": ""
     },
     {
       "date": "2026-12-13",
@@ -2726,28 +2748,6 @@
       "outcome": "Success",
       "phase": "Phase 3",
       "significance": "Met primary",
-      "target": "",
-      "moa": ""
-    },
-    {
-      "date": "2026-12-03",
-      "headline": "Povorcitinib Hits Primary Endpoint in Phase 3 PN Trials - The Dermatology Digest",
-      "source": "The Dermatology Digest",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYmozdE15em1sU1liM2dfV1U3bGdDX2pXX29Ndk1GRHNWTkM2TVk3U0VXeFJMZTNzMDMtQzg1TXZGNDJDbzgtSERPUWJqY05Ncldnek4xbUtnTVM4c0lWck1uSENYLWJmNXo1YjQzRS0xcTRNUkZnWmtqd1ExWVdsN3BMdS0waVl0ZnJj?oc=5",
-      "outcome": "Success",
-      "phase": "Phase 3",
-      "significance": "Met primary",
-      "target": "",
-      "moa": ""
-    },
-    {
-      "date": "2026-12-03",
-      "headline": "Biogen Announces Topline Phase 3 Results from the Litifilimab Program in Both Cutaneous Lupus Erythematosus and Systemic Lupus Erythematosus - Biogen",
-      "source": "Biogen",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZmZJYlVrVkMwUTRwYzlCSnBwSXlJMFoyc1hNUlp2Z1pKeXpxLXEwckFRZEs5Um1wX2pRZWljTnVTd3QwUkFvREY5Z1RsWk9mVHFSaTNQckFCaFJSODdXRS05MWpDUVpfVmVmX0FnaW9qT0h2M3ZMMVFBNUtFT0EyNUY0eGs4ZmhjOGpIbVZoeTEzSFRRX085T1dwOUd3ZWdPeFZ1ZXVPWjNrbEhOVHpBZ0RraWpETmstRkNfWWVTY05hdw?oc=5",
-      "outcome": "Readout",
-      "phase": "Phase 3",
-      "significance": "",
       "target": "",
       "moa": ""
     }
