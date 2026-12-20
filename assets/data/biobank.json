@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T13:37:31+00:00",
+  "generated": "2026-12-20T13:49:12+00:00",
   "items": [
     {
       "date": "2026-12-19",
@@ -59,8 +59,8 @@
     },
     {
       "date": "2026-12-16",
-      "headline": "Changes in the retina may begin years before type 2 diabetes is diagnosed, UK Biobank study finds - www.diabetes.co.uk",
-      "source": "www.diabetes.co.uk",
+      "headline": "Changes in the retina may begin years before type 2 diabetes is diagnosed, UK Biobank study finds - Diabetes.co.uk",
+      "source": "Diabetes.co.uk",
       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOaGM2RHZfVEMtU3VkWnd1dldiRlo1c19GYXIyV1lwV2VLY3JRS0VlQ01sTjUzcWZ1Z0tGUVVieFJCdWxsbkNkeTRVUGF0NDVoLTM2M1hSbHZtREdvTzMxb1pLUWZ4NjNXNmlsZWRmZzBOU0cwV1ZFdWtyMnBNRGNKVUZpejlEOG1DUU1Qd3RPRlpPTDhYZEZBSEwxTlcxbzZHaE9DclNWVURsbGt0V1lRVEV6NlAtbFl6WF9ESjIwR2lMNFZhNlhxeUM1eHRoVVgyUVJHbXlSNlB1dw?oc=5",
       "category": "Research"
     },
@@ -121,18 +121,18 @@
       "category": "Partnership"
     },
     {
+      "date": "2026-12-08",
+      "headline": "Taiwan Biobank helped save NT$35bn: academy - Taipei Times",
+      "source": "Taipei Times",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBuako5b0YyT3JYaC1ZMjY5ZHUtQXk4QUJzXzRfM3N0MzJOYkVPaXZDSzM4VnBPXzBKRVV4RS1fUGVqXzIzeVFuTnF0N1RnZ0Yzck5QblRMY1ZxMFA5aHNFNTVabGVoczQ2Sks2OGo5R2laSlJ0NlNSeTlB?oc=5",
+      "category": "News"
+    },
+    {
       "date": "2026-12-07",
       "headline": "Hard domestic water linked to higher glaucoma risk in UK Biobank study - Optometry Times",
       "source": "Optometry Times",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZGo5YXBFUTVtX0FKbERIOUZOc0RzVHJUMUtYenR0eW1YSHhaRzlDRFRpLS1pLUVRRmlUX0dNRElRRVNIeVJHSmdXSjNwTWZITGw0RmNlaVFmVHBaWE1ReUdkSWtnUVJnTVhnUEVsU3JOMXRfN0d2bGFYU0VCS3JFNm03eDUwbGlrU0JGZExoRURyM1hfVDNxZG5vZnZjV2JfOGphVVB3MmthQQ?oc=5",
       "category": "Research"
-    },
-    {
-      "date": "2026-12-07",
-      "headline": "Taiwan Biobank helped save NT$35bn: academy - Taipei Times",
-      "source": "Taipei Times",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBuako5b0YyT3JYaC1ZMjY5ZHUtQXk4QUJzXzRfM3N0MzJOYkVPaXZDSzM4VnBPXzBKRVV4RS1fUGVqXzIzeVFuTnF0N1RnZ0Yzck5QblRMY1ZxMFA5aHNFNTVabGVoczQ2Sks2OGo5R2laSlJ0NlNSeTlB?oc=5",
-      "category": "News"
     },
     {
       "date": "2026-12-07",
@@ -615,6 +615,13 @@
       "headline": "UPDATE -- Alamar Biosciences and Nightingale Health to Lead UK Biobank 80,000-Sample Neurodegenerative Disease Study - Finansavisen",
       "source": "Finansavisen",
       "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNRGdnR1U1Zm9WOFpxcHlaNTE0N1R6OWExUTY3WDQtUHZLTTNtT052SGdlMFVDREtfUGNSakp3Q1hScEZKX3VIN1M3UGwzR1hwUnpjTWdNSFY2RXFfVDFOM3FNazNibllJWnVKYnpYTl8tZ1VJRDlLU1JqN3hpU194X3VwTlBSVjJIM0FzeTlhMEpFdlhrSGRkNkQ2cWl0Y0tGTVBkVHAydDZaMXFWbi1rdWhPRWRHdjNHcXlidEZHbXJGbW8wbTVINzZGTjhTYnh2RXhyMlNGWnVKS3o5ZDVCaldkZjJ1OUdpM01Xb3dNT3BvTHhEOEpyZHBMQkVSNjNSejBvQjlNQWhjNXZoZDlKM2piWXRNZ0QzSzhmNzV0b0ZqWkZnYnczcUFUNk10QQ?oc=5",
+      "category": "Research"
+    },
+    {
+      "date": "2026-11-02",
+      "headline": "Alamar Biosciences and Nightingale Health to Lead UK Biobank 80,000-Sample Neurodegenerative Disease Study - GlobeNewswire",
+      "source": "GlobeNewswire",
+      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQWnkxa1lCN2trRTJ3U3NkOXN1SE5oSmhlaV8zYk14bW9mVk5sbnExaUdacV9hVEpjdGZmZkFVaHBJYVhHMEhDeGt2ZkNCMFlyT0M4Mk9oMEZyVmJ5eFRXSkV2THhVazY3U01FLU84czdBVkdxdl9XVGF6VWFQcmZQa2hTT2Z6eUdHUUNQRVpJcVF6ODl2UXVVWlhyb2hhb0loMDVLOHF4Qy1DZ3BGY3M1ZHkxTFlQaTdkWFJrTWcxV3BlTFUyLVhNOGFsX1Z1V2Y3dC1xbWp3NzB3dmlWSUtHZW5sOC1CcllxNWFwUGV2dFM0RWU5c0FMRzZ5R01FUGdtSHdVY0JYWTNrUQ?oc=5",
       "category": "Research"
     },
     {
@@ -2092,13 +2099,6 @@
       "headline": "Discrepancies between instant and filtered coffee in biological aging: evidence from the UK Biobank - Nature",
       "source": "Nature",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE00TTBLTmFjd012ZmRzdzdCaW9DSmJmTE9fTUV5bVM0elE3QVpuMVJkQlJLNzZ4NFVwLTNsem5iM0lITmwzdVNtUjNVZlBxeUlpZC1PcVlobkZQaGh3RFRB?oc=5",
-      "category": "News"
-    },
-    {
-      "date": "2026-07-14",
-      "headline": "A genetic window on ‘All of Us’ - Harvard Gazette",
-      "source": "Harvard Gazette",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQYVZ3VGY0U3Z6MFZROE1nRE5LdHdNaXR2OFZpSGU0eDNLTkMwVnpKNURZYWktMkxqcnRDN2UzbHhLbjBiQXlpX3czZHhiSlN6N1o1Z0NreUFOQVhmRXZOUEU2blBqWXNibVlfR25SQ05HWk41RDRhWGtyZkZIMVIyV3IyZw?oc=5",
       "category": "News"
     }
   ]
