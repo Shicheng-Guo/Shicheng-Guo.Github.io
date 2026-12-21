@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T13:49:12+00:00",
+  "generated": "2026-12-21T17:15:05+00:00",
   "items": [
     {
       "date": "2026-12-19",
@@ -310,7 +310,7 @@
       "category": "News"
     },
     {
-      "date": "2026-11-19",
+      "date": "2026-11-18",
       "headline": "Genomic data from the Blood Service Biobank helped identify donors with rare blood groups - Veripalvelu",
       "source": "Veripalvelu",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQzBnLXlyclUweDJoLUI4VGNab0lkamkxWF92YjdNS1hrVTBqRTlyTy1pRWFydlhCTGdRREZVRFZCOWlHS0ZMVnVLZUR6QVRDNVkwbm1lSmEzYWl6Z0RDZC1aLUFCQXEwSlVmZ0l4bDIwVVRJMDFhRDJfSU9VUGd1TTd4LW16a2RCZVZ4a3NoRFp6UDhUV0dEOXQtZmRDcVdLbUNUMGZMYTF0YVlsVl9ORVZGY21IWWlBN3ZDTA?oc=5",
@@ -325,8 +325,8 @@
     },
     {
       "date": "2026-11-18",
-      "headline": "The biobank acts as a bridge between research and healthcare - HUS.fi",
-      "source": "HUS.fi",
+      "headline": "The biobank acts as a bridge between research and healthcare - www.hus.fi",
+      "source": "www.hus.fi",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTmN5eHpxT0J2cFI2UzhqcFMyckZtckJZUlY1YUxEbHJKT3Nwb1hyZ0N1SW5TdjlidElQcDFTV1pYQkpObUpQc215M1dJaXJlellFbWNHZ1NkLU45VFlodTFmcnNZbmhFTEk5R3lkU2twU1NjLV92WmpyVDJ1dGlpaVZjVlNUamVRcnc?oc=5",
       "category": "News"
     },
@@ -342,6 +342,13 @@
       "headline": "Wine linked to lower risk of cardiovascular death in UK Biobank project — ScienceDaily - UA.NEWS",
       "source": "UA.NEWS",
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQX1V2c0dlN2JUcTRDeS15RThocGlHZHpqWkRrcDZManJYMjFqYlZob3V6NjN6VVAteFpuaWlQbWRoTnd1d3NJaVVLczlEeFR0aVR3RzB1b3VzWTFMTGhBdjBwZERfc2JlZnk3SU1SZmR2WGlvNjlORXd5SUhMVFN2X0NuOEE0WGFyYzJKYlpjbnA3UEVQcl9VOTl6ZEtlenFiUVhqZjF2VXRaeEtsSFVwZFQ1MXJQQjV6V213dVozRy1BSndua3N1OGpXaDFOczlOTnJMcUFR?oc=5",
+      "category": "News"
+    },
+    {
+      "date": "2026-11-17",
+      "headline": "Abu Dhabi Biobank strengthens emirate’s life sciences ecosystem with AABB accreditation - www.wam.ae",
+      "source": "www.wam.ae",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdmk4OUl0TnBacnU3WW1TM000VktCdVlqQWZua1BlMG9QZGttc3JpLUtCX1loVmRPbE1oclZKNG1vM0xtaUI4QzQ3aWxOTjlMMWpLcmNQQkQtbXlSVEs0Wjc5SHdmbng5WDNyWm90VF9ieHRvbGw2bVBSNl9HcFFZREw2aXkxMFpwVW5feFJlR3hJVXdP?oc=5",
       "category": "News"
     },
     {
@@ -2093,13 +2100,6 @@
       "source": "Frontiers",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNXFQRHhmUU5QczQwMU5ZN1RLNk96RWdBb2VSdl9vMjR5UUI0cFIwbi1HY3l3bGRIWXplTUNKRnU0X0did1VwQlR5QU95YVE4VEliS0NSSkRzVG1oamhXZkZjUkR3SjA4RENUTXdnZDlWck10NnF0SnNMcWpUU056ZUxsa3JjSDhEcFNXSFVlOA?oc=5",
       "category": "Funding/Deal"
-    },
-    {
-      "date": "2026-07-15",
-      "headline": "Discrepancies between instant and filtered coffee in biological aging: evidence from the UK Biobank - Nature",
-      "source": "Nature",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE00TTBLTmFjd012ZmRzdzdCaW9DSmJmTE9fTUV5bVM0elE3QVpuMVJkQlJLNzZ4NFVwLTNsem5iM0lITmwzdVNtUjNVZlBxeUlpZC1PcVlobkZQaGh3RFRB?oc=5",
-      "category": "News"
     }
   ]
 }
