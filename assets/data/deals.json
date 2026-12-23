@@ -1,6 +1,17 @@
 {
-  "generated": "2026-12-22T13:54:37+00:00",
+  "generated": "2026-12-23T13:40:04+00:00",
   "deals": [
+    {
+      "date": "2026-12-23",
+      "headline": "AstraZeneca licenses SpliSense program in deal worth up to $440m - The Pharma Letter",
+      "source": "The Pharma Letter",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNa1A2WWJiNS1oT1E1eXVNWWoxUGMzaHNMa1pHWnhFTDkzcDM2bDllOTA2N3lOR0dlOG9VQWxzVWNEbEViaGpKV1AwNzVhZVdtdm1pZ21mR1FGT1JwUk1zQ3h5SWJUOHZvV01SdXRDWjlpR2NMcWo4enNrQ0tXSlN2TmNUa3pHaVNVTC10ZVFjV2hWZjNqS0NrOUZjbTVZaXBBM3ZkczJyaGhMeWVF?oc=5",
+      "type": "Licensing",
+      "value": "$440m",
+      "area": "",
+      "modality": "",
+      "stage": ""
+    },
     {
       "date": "2026-12-22",
       "headline": "Strides Pharma to Invest USD 22 Million to Fund Sandoz Portfolio Acquisition in Africa - Medical Dialogues",
@@ -14,8 +25,8 @@
     },
     {
       "date": "2026-12-22",
-      "headline": "AstraZeneca signs $440 million licensing deal with Israeli biotech SpliSense - www.calcalistech.com",
-      "source": "www.calcalistech.com",
+      "headline": "AstraZeneca signs $440 million licensing deal with Israeli biotech SpliSense - CTech",
+      "source": "CTech",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0xdkFFRlpHNmlURllxYXFFSGN4cUx0bVFSQl9aTFVDTmo1NWd6MG5hY1ZSaVh0d1FhR3hRM1lJRHRkVS1qSVVLaXhPVE9wdWwweFpqdEd3MG9QZVROTEZaN0NzT2RFaldm?oc=5",
       "type": "Licensing",
       "value": "$440 million",
@@ -25,8 +36,8 @@
     },
     {
       "date": "2026-12-22",
-      "headline": "Ipsen signs licensing deal with Corellia for experimental cancer drug - ETPharma",
-      "source": "ETPharma",
+      "headline": "Ipsen signs licensing deal with Corellia for experimental cancer drug - pharma.economictimes.indiatimes.com",
+      "source": "pharma.economictimes.indiatimes.com",
       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMlZVVnlBQUY4b0xrUU0zaXFmTlNnekVvaXBNNnBPQnpHenBxaTVZblJtdkNrci01WGFCTGxOVTducHFNbVR6Vk9NLXd3cTVsUjlHd3NzdHp2LVZPeEN5eVpCa0QxSUV6WFdET29wWkNHQ2VZN2NKUGVEVTBuOGhIbGdQellJSWkyYjNhSDVGX0ZkLWpoQ2Z1TW9HeEhpOWI3YVZHLW5TSUl0ZE1QYmJPTlhNRl9HUF9rV0NkWWFaMEVuSjFGdUdjY2JVOTN5ZDRyZ2lDVDZnOFFxa2ly0gHiAUFVX3lxTE4xQ1F4cDlzeGNVOGVETkxHV2JyT2h5VjRZRFJDbDhtTTkyZnBWOGpCeDJQOWpxdlNISHY4bDNfZGFGMUREV1BIaVBIZGg0SUlVY3N0R3pRUC1vX2NERWtqZjBYRi1tQ1hWZG5nR2hJRVE3Y0t4c2RGbl83dngwZnZ2X2RvQXF1aXZWN0Z0dGtHakQ3S0ZfU3ZHa2tXMXNDQW1qZDdram5HZW9CYTdXeURJbWREQXN4RGsyQ2piOW5Vbkk3RXdzRjZzZjBxWUVvSnJsTTd1Z1JHM3pINlYydkRiYkE?oc=5",
       "type": "Licensing",
       "value": "",
@@ -42,6 +53,17 @@
       "type": "Deal",
       "value": "",
       "area": "Neurology",
+      "modality": "",
+      "stage": ""
+    },
+    {
+      "date": "2026-12-22",
+      "headline": "AbTis Signs Licensing Agreement with U.S. Biotech Company - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUGtPSWZsY1ZrZHdabFcwLVhEZFBpd0JJeDRQOGZJaHY2aXE1NHFCOXZQQjhRZ2VzVnZJV3doZnk0MEJqRkFFWEtmM0JzUkszQjl4WUtlLVhlcUNuUVU1M0N2emR1eGE4bUhJc01Bd3FrRTRiZmRRRFFNdEJkUGZiMERmWHJoQTFOTHFHMUgxcGpHeUJuOFpKbk5R?oc=5",
+      "type": "Licensing",
+      "value": "",
+      "area": "",
       "modality": "",
       "stage": ""
     },
@@ -189,7 +211,7 @@
       "stage": ""
     },
     {
-      "date": "2026-12-19",
+      "date": "2026-12-21",
       "headline": "Aurobindo acquires US supplements firm Lightning Intermediate for $115 Mn upfront - ETPharma",
       "source": "ETPharma",
       "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNLWs1R1poblJ6RE1oZU5LZWg3QzM5d2hjSTkwMHVRRF9MbzZ2VktyOXhuOGNHOW5sX1Z1bUtkQ3VZOXkxNFRqVllPdmgyNVRkVGN5V1NHZ200Y1B2Vm1FVGdzeVJLVFFKQlJZQmV2VkRKbk1UNnNmQlRrTHhIVWR0TWwxRWgzLUZUbjI1aVR2NVpuOVlQVWRQXzNpb1RPN2dINDhsSWdiWVAxenRpSTZpbnJvODJ2S1hHY25vVXY2ekh6VVBzdnd4TmVoY2lrOFVORFRfTlhRcVQxY0VZSk1HX3NZYzFvcl9kUGhxSVprZzJXSnJ3d1Bj0gH8AUFVX3lxTE1ILWprSlhwbl9hdjRQSUFBdi1yVW9Qa2RhWnc0MWY3UXBCeU12ZnR1SHJfVVdzVXdLQmZpN1lUa3B0c1FoZ05hVl96R3BTMDZZMWFuTUhmbTM3Qm44OS1nSXUwWGt5cklnd3owNzVNMF9jNkNuNThGckRSYjVRcjN5cXp0RDkxT3o2ZEJ6Z0NJdTJMSFlRTFBoY281LUhRSUc4Z0FGRGltYWoyS1V6ZmF0TkptQjRhbU5oUkM3UHU3cGlBNXJPaV85NVp6RC1fQWkyYWx4RHU0TU1SRzh4T2I4bER1MU9RZnZ1YTFNQTRKUmJnQjE1azB5b0xKNg?oc=5",
@@ -385,6 +407,17 @@
       "area": "Neurology",
       "modality": "",
       "stage": ""
+    },
+    {
+      "date": "2026-12-17",
+      "headline": "Acquisition Of Pharma Companies: Do You Need To Secure The Turkish Competition Board's Approval? - Legal 500",
+      "source": "Legal 500",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNaGFUcWMzdVc4S2NYeTBPOHZ3MkdyYjBObmpiQXFrQ1E1X19EOFRDLThqZF9NbDZZSDJsY1ZGRVRzZW5rTnJiU0dPdE1WTWRWVlNYWnIxOUhKV1FoamlRUVVIVTFoNlpqNnlXbmY4blR5Y3VUd19jdlc0bExfbUNVdWltTUZ0MHdlY19XSDJIWldIVXZyUVNIQWlZTUxRTU1vMkQtR2dmS1JuSVhxb0tjYWJDOUFWOE15Qm1GTmxENTloWjdhUUdjUW9MVkNIQkkyeG1lM2gtT05HUzNyQml0WExwRHFDS01mbXpzTzVmTUttOG1JNTdF?oc=5",
+      "type": "M&A",
+      "value": "",
+      "area": "",
+      "modality": "",
+      "stage": "Approved"
     },
     {
       "date": "2026-12-16",
@@ -1268,8 +1301,8 @@
     },
     {
       "date": "2026-12-10",
-      "headline": "Sobi signs $4.4bn licensing deal with China's Ribo - Pharmaphorum",
-      "source": "Pharmaphorum",
+      "headline": "Sobi signs $4.4bn licensing deal with China's Ribo - pharmaphorum",
+      "source": "pharmaphorum",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE14OWVrWHhtUEhhNUJwaUN0dFpTb2hSRDVKNDhoRHoyc1JJOHNVZC1mUTN2Tm9seWpnN1oydEloa292d2toQWxVYm12WjJOSWxJaVRWWTRQTGRXMGVodWUwYkplb25fcHNXWFlNVUxKVmxzVVZPZV82MUw4Q3k?oc=5",
       "type": "Licensing",
       "value": "$4.4bn",
@@ -1829,8 +1862,8 @@
     },
     {
       "date": "2026-12-01",
-      "headline": "Israeli biotech Biolojic Design signs Eli Lilly deal that could be worth more than $1 billion - calcalistech.com",
-      "source": "calcalistech.com",
+      "headline": "Israeli biotech Biolojic Design signs Eli Lilly deal that could be worth more than $1 billion - CTech",
+      "source": "CTech",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ZVVhJZ0NZYTgzWmxzMGxWYmMtWGxpTmk5bVRrNWFQcEZ1anNRRGNGUU5zT0NlQ1VHekw1c2c4UER0Y3l1bkVxUTJPWUVPZWc4dC1fc2RkRkdhOXdWeUtEbENLb1YtUlk?oc=5",
       "type": "Deal",
       "value": "$1 billion",
@@ -2643,8 +2676,8 @@
     },
     {
       "date": "2026-11-19",
-      "headline": "Isomorphic adds MSD to partner roster, and other deals - pharmaphorum",
-      "source": "pharmaphorum",
+      "headline": "Isomorphic adds MSD to partner roster, and other deals - Pharmaphorum",
+      "source": "Pharmaphorum",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdU8zbFY5SDQzODFRSEgyZXlPSEF0cDRGNWFqWVZVNk5zVlFJUTE1VURaOVlPVWtsX05CSFFBYzRvY3cxeEo3UUVsUEdKSExwcE5BNm4xQXFiOHI3ZHVienhMY05rX1d6QmQtY3ZqMXQwanRYRFN6MGVRODNMQTk2OWJKU3Z5MWs?oc=5",
       "type": "Partnership",
       "value": "",
@@ -2712,39 +2745,6 @@
       "headline": "BioSyent Inc. (TSXV:RX): Oral Science Acquisition, Rising Dividend and Share Repurchases Broaden the Specialty Pharma Profile - kalkine.ca",
       "source": "kalkine.ca",
       "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOdzJMT2d4cHhmS2VpbFVvQTZUUjBJenZsUzlWMDY5N0R5UDBHOEJyc0JkeDFTN2ZIWS1JUVQ0RE1vYkVFX3djR3JTUW9lekNtc1oxdmQ4ZDJVWVdPNFduVjJPbUJQYlNEQjJKZ09qc1U1dFMzX25lZHllOHl0SVVoaXhyZWRiczZVaVpsT0FqcXdnbVFHRGQ4aE1vbFQ2RFFHaWZNbHMtQ3ZGZ05wZ3pwN2V5Nm11NG01NUUzRHlVTVpQMTNhRVNLMU5TSHhCRjZabm5qQUE5RFV2bGhtYVEzN242LXFzcmZXbWc?oc=5",
-      "type": "M&A",
-      "value": "",
-      "area": "",
-      "modality": "",
-      "stage": ""
-    },
-    {
-      "date": "2026-11-18",
-      "headline": "Mayne Pharma (ASX:MYX) Edges Toward a Takeover by Gedeon Richter - Kalkine Media",
-      "source": "Kalkine Media",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNampTUW16RDVzSnVNbnlHMkRYVzhIb3lQT0Q2S1ltd3BwZEFWejE3NjlxNFp1ald0Zzc4UENlMmJ0Z1dNekIwb1BjYjBPZklIQnhOUkpqdkFjZm1TMWl3YS1OdjdSbmpvckVoTV9Gb3lQeEpycjF0RjdjN1pxOU5DQ3FMZXE2Q3M1UkdscXVFU3NBVE9kaDB3dno0S0l4ZmJvZEwzS3lR?oc=5",
-      "type": "M&A",
-      "value": "",
-      "area": "",
-      "modality": "",
-      "stage": ""
-    },
-    {
-      "date": "2026-11-18",
-      "headline": "Piramal Pharma to acquire remaining 26% stake in Yapan Bio - Business Upturn",
-      "source": "Business Upturn",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWXJ4QjhuQ0JrVnhiNm5fUHpEdVlZRDgxTlBqTFRZUUVYMEVmMFhDNURVVTF4NlhXT0ZaT3p5S3RUT2d6RnNOZWRNSTQ2dzJSQzBHaHRBazd1QjByQktKWGJnTEFrTG15QUpHcm9ZNWxfNURfam1JWEtxZW5GRFo2U01YUlhLaU9MYk9xdDUta2MyM1VuY216TXRB?oc=5",
-      "type": "Deal",
-      "value": "",
-      "area": "",
-      "modality": "",
-      "stage": ""
-    },
-    {
-      "date": "2026-11-18",
-      "headline": "FDA publishes rejection letter for Summit drug; Nuvalent buyout pays more dividends for GSK",
-      "source": "",
-      "link": "https://www.biopharmadive.com/news/summit-crl-sellas-data-nelkarmi-lilly-astrazeneca-biogen/874825/",
       "type": "M&A",
       "value": "",
       "area": "",
