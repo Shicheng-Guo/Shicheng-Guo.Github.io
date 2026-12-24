@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T13:40:04+00:00",
+  "generated": "2026-12-24T13:45:18+00:00",
   "deals": [
     {
       "date": "2026-12-23",
@@ -8,6 +8,17 @@
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNa1A2WWJiNS1oT1E1eXVNWWoxUGMzaHNMa1pHWnhFTDkzcDM2bDllOTA2N3lOR0dlOG9VQWxzVWNEbEViaGpKV1AwNzVhZVdtdm1pZ21mR1FGT1JwUk1zQ3h5SWJUOHZvV01SdXRDWjlpR2NMcWo4enNrQ0tXSlN2TmNUa3pHaVNVTC10ZVFjV2hWZjNqS0NrOUZjbTVZaXBBM3ZkczJyaGhMeWVF?oc=5",
       "type": "Licensing",
       "value": "$440m",
+      "area": "",
+      "modality": "",
+      "stage": ""
+    },
+    {
+      "date": "2026-12-23",
+      "headline": "AbTis Signs Licensing Agreement with U.S. Biotech Company - StreetInsider",
+      "source": "StreetInsider",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOa0RBRWY2bTA5UHJMMkxwY09mbFZsSTl1X3lyTGVuSEkwR2JiaTdNQlVzclUtbUo4dW05YkxHWHQ5VzBrTkJOUzFENWJzTWZZUTFWN003X0p4cDJNZl9VUWFqMzBsa3hBWGlvdk02RERTT1oxMjdNb1h4ektyd0NFX0Q3Xy1jb0U5cThSZjJVc1NNaWZ6V2tzU3F4WjhKeXFIaG1ESHVkMTItdE84dmExRE51ckJ2UQ?oc=5",
+      "type": "Licensing",
+      "value": "",
       "area": "",
       "modality": "",
       "stage": ""
@@ -212,12 +223,45 @@
     },
     {
       "date": "2026-12-21",
-      "headline": "Aurobindo acquires US supplements firm Lightning Intermediate for $115 Mn upfront - ETPharma",
-      "source": "ETPharma",
+      "headline": "Aurobindo acquires US supplements firm Lightning Intermediate for $115 Mn upfront - pharma.economictimes.indiatimes.com",
+      "source": "pharma.economictimes.indiatimes.com",
       "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNLWs1R1poblJ6RE1oZU5LZWg3QzM5d2hjSTkwMHVRRF9MbzZ2VktyOXhuOGNHOW5sX1Z1bUtkQ3VZOXkxNFRqVllPdmgyNVRkVGN5V1NHZ200Y1B2Vm1FVGdzeVJLVFFKQlJZQmV2VkRKbk1UNnNmQlRrTHhIVWR0TWwxRWgzLUZUbjI1aVR2NVpuOVlQVWRQXzNpb1RPN2dINDhsSWdiWVAxenRpSTZpbnJvODJ2S1hHY25vVXY2ekh6VVBzdnd4TmVoY2lrOFVORFRfTlhRcVQxY0VZSk1HX3NZYzFvcl9kUGhxSVprZzJXSnJ3d1Bj0gH8AUFVX3lxTE1ILWprSlhwbl9hdjRQSUFBdi1yVW9Qa2RhWnc0MWY3UXBCeU12ZnR1SHJfVVdzVXdLQmZpN1lUa3B0c1FoZ05hVl96R3BTMDZZMWFuTUhmbTM3Qm44OS1nSXUwWGt5cklnd3owNzVNMF9jNkNuNThGckRSYjVRcjN5cXp0RDkxT3o2ZEJ6Z0NJdTJMSFlRTFBoY281LUhRSUc4Z0FGRGltYWoyS1V6ZmF0TkptQjRhbU5oUkM3UHU3cGlBNXJPaV85NVp6RC1fQWkyYWx4RHU0TU1SRzh4T2I4bER1MU9RZnZ1YTFNQTRKUmJnQjE1azB5b0xKNg?oc=5",
       "type": "Deal",
       "value": "$115 Mn",
       "area": "",
+      "modality": "",
+      "stage": ""
+    },
+    {
+      "date": "2026-12-21",
+      "headline": "Ipsen signs licensing deal with Corellia for experimental cancer drug - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeHh2ZnRoTjVNNFU1ZnU2RWQzbUpHUnFiN1E5VmRhb29RMEktdy1RN01qTEUxQm1adkdzM0lCOEFUYXM3ZlVLQUlLU2hYTXZVQk5WNEtBZWNSdmhjZUxKekhGajJMOHJTeXo2VWlnMGV1UmxzOWdwUlRNS2s0akh6Z29oUll1UFJRNDlqWW1CeWxsN3RySVY3WWx3Q1E?oc=5",
+      "type": "Licensing",
+      "value": "",
+      "area": "Oncology",
+      "modality": "",
+      "stage": ""
+    },
+    {
+      "date": "2026-12-21",
+      "headline": "AbbVie agrees to license a Chinese weight loss drug, with $150 million upfront - Quartz",
+      "source": "Quartz",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBzMzRKWFNndjNmbGVNelZDaHN2UmFBOG9rT2I2N0NIbEVmc2ExaHhfSVZkeHU3UU0xQW0wRDRVNVozTGFmSEw2bldZZ3JXVmptWlBhT0N5WXRjOVhYOGRCX3NLanZqM1NkVHhGWG9CQTNGbW5VZTVpUV9XYw?oc=5",
+      "type": "Licensing",
+      "value": "$150 million",
+      "area": "Metabolic",
+      "modality": "",
+      "stage": ""
+    },
+    {
+      "date": "2026-12-21",
+      "headline": "Taiwan's PharmaEssentia inks global licensing agreement with Biocytogen to expand oncology pipeline - BioSpectrum Asia",
+      "source": "BioSpectrum Asia",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQclVJMGxsX3d1UExmRFEtNmY1ZTZtWnhQLTdTSFU1aWxIa1g0RmhpUDJNWnFhQ3FVeXpLdEEyVEpObzRPc3VCLW0xUkYtb0lBX1dpMzdrZkViNE1ld2w3SWM2bUJxT3cweDNkSHpDcDJzSHNYV2FtQlMyRlZTSU1rREQ2MGJIWTl4ZFNYNEd3MDI2MkxGV0JWdGVORlhJWEZxZVFZZ3I0RDNtN2JVZTM5QzIxN2J4OXVKV21uVU9NbVVuQnRoY0V2eW9hSDNKOTRKWlpDTWhMZk01NlpfZmtVSHNacw?oc=5",
+      "type": "Licensing",
+      "value": "",
+      "area": "Oncology",
       "modality": "",
       "stage": ""
     },
@@ -1301,8 +1345,8 @@
     },
     {
       "date": "2026-12-10",
-      "headline": "Sobi signs $4.4bn licensing deal with China's Ribo - pharmaphorum",
-      "source": "pharmaphorum",
+      "headline": "Sobi signs $4.4bn licensing deal with China's Ribo - Pharmaphorum",
+      "source": "Pharmaphorum",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE14OWVrWHhtUEhhNUJwaUN0dFpTb2hSRDVKNDhoRHoyc1JJOHNVZC1mUTN2Tm9seWpnN1oydEloa292d2toQWxVYm12WjJOSWxJaVRWWTRQTGRXMGVodWUwYkplb25fcHNXWFlNVUxKVmxzVVZPZV82MUw4Q3k?oc=5",
       "type": "Licensing",
       "value": "$4.4bn",
@@ -2705,50 +2749,6 @@
       "value": "$2.6B",
       "area": "",
       "modality": "Cell therapy",
-      "stage": ""
-    },
-    {
-      "date": "2026-11-19",
-      "headline": "HK-listed Guangzhou Innogen signs over $1 billion licensing deal for diabetes drug - Reuters",
-      "source": "Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNHh6NUdBM0VaWWpBdFF5ZWpkbVVZaFlaXzNmX2hQN3dTanBrTk8xVXhQSEJ1WnZHS09EcG9mRV9TdEtBYkZlS2Mxc21WbWVCSUNDcThtOVlFVU1pNDJNbTdxN2J6QUI4WkJLcXVlWURyejFGQVFJR2cxMWRVSmN2d3VwQnd1T2RhUG9PZU90ZWh3Qks1UEpzSXBSWXVXUEItbXhVVDh3Um45TV9OSFBMdU1IRklVd1NocHI5Q2htUWhDLTFlRHBoY1ZB?oc=5",
-      "type": "Licensing",
-      "value": "$1 billion",
-      "area": "Metabolic",
-      "modality": "",
-      "stage": ""
-    },
-    {
-      "date": "2026-11-19",
-      "headline": "Hogan Lovells Cadwalader advises Gedeon Richter on pending acquisition of Mayne Pharma - Hogan Lovells Cadwalader",
-      "source": "Hogan Lovells Cadwalader",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVTJUNHZWbHVwZW1NNnJxYjA4emUzeDFIdDhQc3cwSGpvLXBFdERmcFFrbi1wZ1laMWtzXzNfQlRoeTRSdnR2WEZRVV9hT21rSE5sWnZhRXJYbmFPU0RDblhUU0lxaUM5eXItRUFyVWZGRS1wRHg1MktjaUcwelkyUmlCeEZ1SXp3c0Vqd2dHa1AwejdXYU5oVjRwejFfUkNDMVhrU3hhZWJVZmlNTkg4QjZYYXo?oc=5",
-      "type": "M&A",
-      "value": "",
-      "area": "",
-      "modality": "",
-      "stage": ""
-    },
-    {
-      "date": "2026-11-18",
-      "headline": "Wolfram Resources Announces Proposed Acquisition Of Ellipses Pharma Limited - TradingView",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPNllDQXppSmI1S0w5TUQ4SkEwSWZSS1pCSl9sbl9OR0ZmVWZlc1dYd0Zwbm9aUWxKQ2pQajBrakowdnlhYk9TVDZKUG5QMXBBckdSWHVyYURKcnVvR3F6R0RUXzV3OUlVaDA3Q2tqUEwxam5RSEZrNGFNRmZrVTJYdWtqeWNTRVhuMVZ3Q1RrNVBaeHVfZUhiUTdFRk1nbWp3RXpvNEVPbE1XcGU4LWhOSDhKTElLQ1VNbXdLb2ZYX2ROa0kyOTdPeE9nbHlyTE9pTmZvaGZVRlQ4Y2dxY0E?oc=5",
-      "type": "M&A",
-      "value": "",
-      "area": "",
-      "modality": "",
-      "stage": ""
-    },
-    {
-      "date": "2026-11-18",
-      "headline": "BioSyent Inc. (TSXV:RX): Oral Science Acquisition, Rising Dividend and Share Repurchases Broaden the Specialty Pharma Profile - kalkine.ca",
-      "source": "kalkine.ca",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOdzJMT2d4cHhmS2VpbFVvQTZUUjBJenZsUzlWMDY5N0R5UDBHOEJyc0JkeDFTN2ZIWS1JUVQ0RE1vYkVFX3djR3JTUW9lekNtc1oxdmQ4ZDJVWVdPNFduVjJPbUJQYlNEQjJKZ09qc1U1dFMzX25lZHllOHl0SVVoaXhyZWRiczZVaVpsT0FqcXdnbVFHRGQ4aE1vbFQ2RFFHaWZNbHMtQ3ZGZ05wZ3pwN2V5Nm11NG01NUUzRHlVTVpQMTNhRVNLMU5TSHhCRjZabm5qQUE5RFV2bGhtYVEzN242LXFzcmZXbWc?oc=5",
-      "type": "M&A",
-      "value": "",
-      "area": "",
-      "modality": "",
       "stage": ""
     }
   ]
