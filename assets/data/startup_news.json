@@ -1,11 +1,18 @@
 {
-  "generated": "2026-12-23T15:41:16+00:00",
+  "generated": "2026-12-24T15:37:01+00:00",
   "items": [
     {
       "date": "2026-12-23",
       "headline": "Just 11 AI companies took over half of November’s startup funding, Crunchbase finds - Superpower Daily",
       "source": "Superpower Daily",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSlF2Rnp3dFVsRHhNZEYxMEkwdmdUT20wMEllcEVtZUV2cG5GM2dvczNjNUp2d0VteGhvNGVDaEhxUGVfTGtqWXI1WHkyVjlMWGNDVWdFNkNXWF9ZbzIwOU9FV1B6V0xVS1d3ZENtWkZId3padGdyYktvUnhERkhHM0kwc2EwdFpXOG1sQjZjc0VscXpLcTBvd2hsckpYNlptS3NRLW53NnJDa0U0aUJPNU1Wb0J0YXM?oc=5",
+      "category": "Funding"
+    },
+    {
+      "date": "2026-12-23",
+      "headline": "In 2026, Series A rounds swelled while biotech seed funding dries up - The Business Journals",
+      "source": "The Business Journals",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQ2JEeHd6VzFrLXdZclAzaWw2UFp5VTFSeF9wNy16U2lJR3k3SU9aeWtMckxwWWx6LUZUcGtFaEZ3UVd1c1gxWE01b3kyRDhTWnExUGlDRkFiWWpzWV9BeV94TzhOWUpDczViOC01UWhBTjBObVRPSktiUEM0NzJWdTlYYW5LQ0xvOXEw?oc=5",
       "category": "Funding"
     },
     {
@@ -20,6 +27,13 @@
       "headline": "Terray Raises $157M Series C Led by Apandion, With NVIDIA and Jane Street, for Agentic AI Drug Discovery - Wowtale",
       "source": "Wowtale",
       "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBNVFNBcDh6R0thZWpjSWR2dEJOb3hQeW4zUXBoNzRITms0MnZCOURSWFhGc1JiQWNyUXRIV3RjQXkydnR3dHV6eVoxU2NlRk9xdGxr?oc=5",
+      "category": "Funding"
+    },
+    {
+      "date": "2026-12-21",
+      "headline": "AI-for-science startup ChemLex raises USD 45M, launching self-driving lab for drug discovery in Singapore - Singapore Economic Development Board (EDB)",
+      "source": "Singapore Economic Development Board (EDB)",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbGxWTDNDRG9YWW1mSDNxcXoxS2hsa0FOOTgxQzdoaEQ4SXVLcmF3Yml5X0ZRaDJraG5wbFh4UFJaOVFxTEZaNXJrVERURXpnalB1UDVPdXdjXzlVWk9KVmtBSFo3Q1hzamlYUG9pY3lDc0dLMFpmZ2l1b08zdVJJa0dCT3pJZEdoRWdmQW9WSE9aSkotN1NacnpRcy12TTRKZkFXMC15bWdQYkFF?oc=5",
       "category": "Funding"
     },
     {
@@ -455,13 +469,6 @@
       "source": "Brookings",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNmVyM01ZRmI5NU4tQml5Y20xbno5cTNId3VZYWRVN0MzWHY2MHY5WXZEQnYwWmw5N0tyNGkxNGFTM1JnU00telNKbUdkRmZuMXg0cGIzdlZWVEszcDNhM3FoSWNrZkp5cXo4WVpWNWlmOXEyZTdlN1JhMjA4amdZQnNWVVp0bmxTZjVwejVrR01PU3FkS3hlZ2ZR?oc=5",
       "category": "News"
-    },
-    {
-      "date": "2026-11-19",
-      "headline": "AI-for-science startup ChemLex raises USD 45M, launching self-driving lab for drug discovery in Singapore - Singapore Economic Development Board (EDB)",
-      "source": "Singapore Economic Development Board (EDB)",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbGxWTDNDRG9YWW1mSDNxcXoxS2hsa0FOOTgxQzdoaEQ4SXVLcmF3Yml5X0ZRaDJraG5wbFh4UFJaOVFxTEZaNXJrVERURXpnalB1UDVPdXdjXzlVWk9KVmtBSFo3Q1hzamlYUG9pY3lDc0dLMFpmZ2l1b08zdVJJa0dCT3pJZEdoRWdmQW9WSE9aSkotN1NacnpRcy12TTRKZkFXMC15bWdQYkFF?oc=5",
-      "category": "Funding"
     },
     {
       "date": "2026-11-18",
@@ -1529,8 +1536,8 @@
     },
     {
       "date": "2026-10-08",
-      "headline": "Tetra Pharm founders step down from management to launch new biotech company - medwatch.com",
-      "source": "medwatch.com",
+      "headline": "Tetra Pharm founders step down from management to launch new biotech company - MedWatch",
+      "source": "MedWatch",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5HQTZTdGV4VzdQS2FtajU3d1N1YmtyY0ZodDl6eUlBQTB2UWV0cEFvaGRNT3plbjV1WFpaUC1DSm5nSkFjVGNxMnc3TlRvZ3YwcVdVRWltREFlOWdSbmUyNC1TUUVrUzJmNkUwRUtIRQ?oc=5",
       "category": "Launch"
     },
@@ -1742,13 +1749,6 @@
       "headline": "Six Spanish biotech startups to watch in 2026 - European Biotechnology Magazine",
       "source": "European Biotechnology Magazine",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcDVrV1RXc0I2UUlNMWNSMTRVMkt2VmU3Q0tVNVc0S1BCSXFGN01pTjRLVlhTNU9aSnVKbnBTSkg0bFVWUWduQnBoT1gtV1J3OUZPbkFVR0p5b29FQUJsVDdqWUZ5bkpLRW1WVVM2Nl9nUzJwTWdreUtxMjBtdzAtMnRUcnRRLUxDSnNyZ2ZSdzZkRE02Um4w?oc=5",
-      "category": "News"
-    },
-    {
-      "date": "2026-09-27",
-      "headline": "Exclusive | This Startup Is Using AI to Fight Off a Future AI Pandemic - WSJ",
-      "source": "WSJ",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRjNTaGI1bG05OVA4XzBrSnJBZkVTQ1l1ZVpPdjRTdEZjdDZTekdQeGE3dEpKcnlzSnktZHk2bW1XcDZKMlplY1BSbi13QS1hMGNYQnpybnZhMTlydkt1ZUhmTktTYk1UQnhRQmRlTWxBWklyYUFxZEZlWFM0MmJjczBhNHBGeFZtS0FsczBxZVNkVl85VE9OVHJ3?oc=5",
       "category": "News"
     }
   ]
