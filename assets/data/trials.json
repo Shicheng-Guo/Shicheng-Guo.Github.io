@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T14:25:44+00:00",
+  "generated": "2026-12-25T14:19:33+00:00",
   "trials": [
     {
       "date": "2026-12-24",
@@ -145,6 +145,28 @@
       "moa": ""
     },
     {
+      "date": "2026-12-23",
+      "headline": "MediciNova Announces Topline Results from the COMBAT-ALS Phase 2b/3 Clinical Trial of MN-166 (ibudilast) in Amyotrophic Lateral Sclerosis; Primary Endpoint Not Met in the Overall Studied ALS Population - The Manila Times",
+      "source": "The Manila Times",
+      "link": "https://news.google.com/rss/articles/CBMihgNBVV95cUxPbXl6cllwOGFtVWZEaEdhSTgtLWUtYnJXMnRyXzhET1hyT1d0dS1yWk8tMDJ1X0pnbC10RVZUanZ6VWNnVVFKWVpJMWRxX3ZQa0xMdFJqbFotdUNfckZNdlFSRVNneXo3Q1ZydUk5QWZKWlVvX1VKWWh2bmEzSmVRaEVIdUszczFlOUMzQUtFWjI4VC0tZDFSekJ3RGF5NlE2RUdDeDlvNzUydmFYemZkOU56MTFlc2tNSlBuVmVYSzFpN1FTUXFwWkpVLUtHbDJCU3hacDFHc0Z3VEY2WGJlLXNQWE8zRTdfQlphaWVKaXp4VG5MWkJ3M1dpNVpSb01FQi1qVno4ZV92U3I4NXROQnZ2U3lLYTl3UjEtMkV6LXNjaW5FMzlGdUt1VXA4eVFwQzZiNFp4bHVkRkczZ2NnSU1CYTNncHZKWEljSnF2UGlhU0NDWnlmMkRzc0ZoMENiem4zb3VPNDd5bE5jUEhfT2FQZ1ZpMmlwNUJhc1hGRF91ZUZaZGfSAYsDQVVfeXFMTzAycFBudVFRenBDMEJBTzFydjUxeUY3NEVZbmlJbi0xbFdZbE9FQ2Faam5QSzBOZll5MU1wa1VHSktCT2VXYWVreWt6bmpwZ3VjS3B4WEtSY1lOU0haZDNGRkk0LW5US3RqdWU0SlNhNW0xbEpuenA4YVRZSE15MWNhZW1JdHpqYXo0UlZmV1FxWTVsdlRWV0tuZWtaWkFEN0pqc3czMm1pRk9WeWhDbktVNTlSRnF6M0JoYWlaZktZdHBLQ3R2cDlpWGRROEE1ZGw2QXpwSlVSQWtqWW9TOV9UYUM0N2NOUFoxNGk0Q0Y0WU1hRzNHVmJTeFVwQnBMVzRVWEc2Vk55ckZrNzY5blE4NlZNdm5GNHJqR1d3OVd0U0lZZ1ZsTURhektUZE9yS29pZHZUNlVkd0xyUFlMT093b05jb1Fvbnd1ZmpUZ09XcEpkQUdzWWRpWUFiWHpuekhoTU5EUE1aX0RIYWViOW9FaS1rX3RRWTVvRF9tU2MwYmR2TEpoeHZxa2M?oc=5",
+      "outcome": "Readout",
+      "phase": "Phase 2",
+      "significance": "",
+      "target": "",
+      "moa": ""
+    },
+    {
+      "date": "2026-12-23",
+      "headline": "MediciNova ALS drug trial misses primary endpoint in phase study - Investing.com",
+      "source": "Investing.com",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSnNWMEFPaVIxLVJQcW93UTI4OVlyYmlnSHVEVXRpSC1CaWxncXdpb1ZZU3NWVUVBRFJPMUZzek95Uk1nVFNTVU56RXlMSlBXN2t5RTJ1bFZGOGVpUzRfMlp6Z2R5dWRrLWd6ekRaN0RIOGU1WkIzdnEySnRQa3QwQm1mWTRUa0doOW9CbVZIVTEwSzNLSnNyN1RUeTFoWWNUaWhpM3lWdG1KX0s2OVdkaVdVb3J6Nkd5dUFpNTF3?oc=5",
+      "outcome": "Failed",
+      "phase": "",
+      "significance": "Missed primary",
+      "target": "",
+      "moa": ""
+    },
+    {
       "date": "2026-12-22",
       "headline": "Saphnelo LAVENDER Phase III trial met primary endpoint and all key secondary endpoints with statistically significant and highly clinically meaningful results in cutaneous lupus erythematosus - AstraZeneca",
       "source": "AstraZeneca",
@@ -234,8 +256,8 @@
     },
     {
       "date": "2026-12-22",
-      "headline": "The Five Biggest Clinical Trial Misses Of 2026 - Scrip",
-      "source": "Scrip",
+      "headline": "The Five Biggest Clinical Trial Misses Of 2026 - insights.citeline.com",
+      "source": "insights.citeline.com",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQU0hTeUcyc3JmOGlReUJnQmExaE82MHJQSGhjQkdqRWdqTGtUeThVVGs0aHRRVXVfMXZ6SHhyTFBrVklUOTFyejhDM0F3Y2dteUJESnRCZlRlcEtHLS12VHJzQnp1YldsbGtpQjNrWEtlUFc2UjUzU2FhRlhtYUFDQVVlN1RZVkp5Z1BQVlZaZllUOUM1ZURoNU9NbC1qQ05RT3o4N0ljeldrMW9aMklPZjlwVEZGLV94UWtGdkFyZVcxYTBzM1B6VlFqMHptODg?oc=5",
       "outcome": "Readout",
       "phase": "",
@@ -394,6 +416,17 @@
       "outcome": "Failed",
       "phase": "Phase 3",
       "significance": "Missed primary",
+      "target": "",
+      "moa": ""
+    },
+    {
+      "date": "2026-12-22",
+      "headline": "SAPHNELO® LAVENDER Phase III trial met primary endpoint and all key secondary endpoints with statistically significant and highly clinically meaningful results in cutaneous lupus erythematosus - BioSpace",
+      "source": "BioSpace",
+      "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxOcjJjNWFxSnB3RERTRDBHYTFKaEZteXNfZU9Vdk5ubm53dFRkd3ZVakVnWHBGYzF1Z0Q3a2NEcVpFMm53dVFzXzdWNzBwTW8xeEpLdHFFaWlad2s2Q25ndkNkbHp4UGZFSlZWWmtmU0hiMTZuVXhBNXRaVll1TTlhY2lwc3RXbTA4UGdVaHUtcUhPNnlYcjk1bDV5dW5sdi1OTUtONk9iZXl6ZW9fVkotODR6VUZaZUYyZjBfeHNVallCczJwZ1RkejloTUN0NF94V3lWajFQb1hWTnFSVWpUVWpTSmZXdXA5X1g2cFpUVmRweTF2X1hfbEZQUE9iQnNKeFhsYUZMUjlwcklCY1pjempSMlVzUTJXQVpkVkI2Mm9Rdl9uaElTMGVkX2NMZUMwQ1FMaDFmaFREY1pVR1p5UWRjU2NjOHhvLUpobmVYdGM?oc=5",
+      "outcome": "Success",
+      "phase": "Phase 3",
+      "significance": "Statistically significant",
       "target": "",
       "moa": ""
     },
@@ -2712,39 +2745,6 @@
       "headline": "AbbVie announces full phase 3 menstrual migraine responder data for atogepant - Contemporary OB/GYN",
       "source": "Contemporary OB/GYN",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdy1GRER1S0htR0FIWXExNEdpSzFPUzRfc0xGMlZfcC1PSmx3dmM5Ui11eG9YUV9FUjR2WlJOSEozM3VXU0lucERtVU9mVHJEZm5ZR0lWa1dZRk1UNzNBTE5wUm02Vmg4S09lbUw1dHNrenJvOGtvMFFDN1lxQjRxcHFWSnhQaHgxZWc?oc=5",
-      "outcome": "Readout",
-      "phase": "Phase 3",
-      "significance": "",
-      "target": "",
-      "moa": ""
-    },
-    {
-      "date": "2026-12-08",
-      "headline": "Retatrutide produced greater weight loss than tirzepatide in topline phase 3 results - 2 Minute Medicine",
-      "source": "2 Minute Medicine",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNczNaR1hpZzdNRTkwckJ4UWxDLTM0OUVhUHZmdXJwTWk2ZEFQS0d2T3BjY1BEaG5VdUxGdllWVV80LW1fQkhYb2RfQzQ2amNYUWR1TUpoWXBkT2s2VE83NC1wVmhPdU1Pa0pTT2VhLUR3VkhEeXJnX1hNa21aWU1RbnYxVVBSVkhfRW8wX2NHNllRNFp2dGpXTklHbmtYemZpVHNXWUN2alVOX2RjQUhwZWhCT3lHQTYx?oc=5",
-      "outcome": "Readout",
-      "phase": "Phase 3",
-      "significance": "",
-      "target": "",
-      "moa": ""
-    },
-    {
-      "date": "2026-12-08",
-      "headline": "Immunic Announces Topline Results for Phase 3 ENSURE-1 and ENSURE-2 Trials of Vidofludimus Calcium in Relapsing Multiple Sclerosis - PR Newswire",
-      "source": "PR Newswire",
-      "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNZzFuQ2JrMDY0Q25fZ1NGUEItYWtLanlYenBOSGpVZDhyNDg4cTRLU2JGQVZTVlVQNnJRMGpYbk5PaFNERmZ4aVl5b0xCdEV6N3ZoTjRHcUZBNkxUQ21OM2gyc2ZuZkNYdGNtRDBnQW5XYjdFRHc3a1dZeVdabFFCSXluR3lTdlZDb3Q5d0pQOHhUTWYtTUZ2cFE1cEpzN0g3U2Y4MG5iX1NGajNtZGxTRHA3eWtsaV9td091S0htY08zenRzMmNfejFtNEUwWkRmM1UxNnpwQzhHVE5yVkxYa0JRUlkwQ3F2bl80NHd6U284T0ZqdFA2Wi1NRjh5cE1Sb09kZnJnNVQ3M1VKcjNINmxORXA?oc=5",
-      "outcome": "Readout",
-      "phase": "Phase 3",
-      "significance": "",
-      "target": "",
-      "moa": ""
-    },
-    {
-      "date": "2026-12-08",
-      "headline": "Immunic Announces Topline Results For Phase 3 ENSURE-1 And ENSURE-2 Trials Of Vidofludimus Calcium In Relapsing Multiple Sclerosis - www.marketscreener.com",
-      "source": "www.marketscreener.com",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQRjNuN3FtZFV5U1B6d290QWozcTBYUHp1UENSQlBycWhFT0swRG5oek9TelU2NTlBREgxV3VkOHBsSnFTVzVyMjFHMm5MUDlVS1h1a3lwRG0zYVRBVDlQSUI1SS12ekFsWEY1ZFVJUHVtLXNLRnlnWXB3ZUpnYy12X2xEMnpMd21tX2E3MVV4UzZ2MFphRFNuUzl3TXhNeUgtVTVxOEV3OEVlVHRIZG5DWS1RZlgwaXV3dWlQRGdURUtTNl9NTWRXTXVKVUxVZXZJWF9fdDBKVmNxNjVxWm9PYkp4QzBwZHhX?oc=5",
       "outcome": "Readout",
       "phase": "Phase 3",
       "significance": "",
