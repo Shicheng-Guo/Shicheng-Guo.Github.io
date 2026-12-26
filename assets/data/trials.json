@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T14:19:33+00:00",
+  "generated": "2026-12-26T13:46:09+00:00",
   "trials": [
     {
       "date": "2026-12-24",
@@ -47,11 +47,11 @@
     },
     {
       "date": "2026-12-23",
-      "headline": "MediciNova Announces Topline Results from the COMBAT-ALS - GlobeNewswire",
+      "headline": "MediciNova Announces Topline Results from the COMBAT-ALS Phase 2b/3 Clinical Trial of MN-166 (ibudilast) in Amyotrophic Lateral Sclerosis; Primary Endpoint Not Met in the Overall Studied ALS Population - GlobeNewswire",
       "source": "GlobeNewswire",
       "link": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxNV0hiRDRZMHpqWTdULVJEWXhrWHRSeXlxd0lrYXAyYVJ5QW10X3l4TzVrM00tc2s3TmdKTlZoTklFQjBRNE1aMDRTU3AtZG1EYkRaX1RoYWpaX1AyNGdhdDJ3VUN6cHQ3UDhvd28ydUVxT0hSX0VlM1gwSnVHV0Q1d1FqY2JveDhYaVVvTHVPZTFWSjZBRnhhVnZUeDRnbElWXy1aeWJfMXVzZHRWNXVLN2xYUllCcEJjbDFUeXlrR0R2UTcxdDVYN0dndGtGWUl3TzRpeXhyYjVTT2xkSjkta2xRZXpxUkVMV3BNWHdIaDk0T0p4REUwYVNuREJXcDdEWF9yNlZIejZEcmhxY2JRVlZDaEVpSDV1UDFhbkU4UlMwZE94dXBmckZWSEtPSGNkYkxtTVlUOFhscTBDZ0JUYkFYVWFoYzdIaVEzX3JLRFJ1Z2V2dkZjeWlwMzljZHE1M0NfZkZzS0xJQVpFUWpFTw?oc=5",
       "outcome": "Readout",
-      "phase": "",
+      "phase": "Phase 2",
       "significance": "",
       "target": "",
       "moa": ""
@@ -163,6 +163,17 @@
       "outcome": "Failed",
       "phase": "",
       "significance": "Missed primary",
+      "target": "",
+      "moa": ""
+    },
+    {
+      "date": "2026-12-23",
+      "headline": "MediciNova Announces Topline Results from the COMBAT-ALS Phase 2b/3 Clinical Trial of MN-166 (ibudilast) in Amyotrophic Lateral Sclerosis; Primary Endpoint Not Met in the Overall Studied ALS Population - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSUFpTm9NWWZub25TWHNyM2lzSzVFSmpWUTR0Q002VG8yTmdrdUh6ZWNCWk5EU2RrY3diRXJnN1lmZm5sOGVJeGRvYXFjS3JONXNwYUpGUEF5WGlqUlJIQllnWG1zVi1ENVh6WEY0a1lRTDRlV1pWSjItRGExWHVrS1pkZ0lNMFJyNFBoNHhzTVdydExrQnVWRHhEemIyY2ZEOGRPWGwzUQ?oc=5",
+      "outcome": "Readout",
+      "phase": "Phase 2",
+      "significance": "",
       "target": "",
       "moa": ""
     },
@@ -2734,17 +2745,6 @@
       "headline": "Immunic’s Aubagio rival flunks phase 3 trials, sparking rethink and cash preservation - Fierce Biotech",
       "source": "Fierce Biotech",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeFJ3dk5kZm1WcE1LRXFFanZ0aEJWSmNqdU83OXZkOGpDcWNFWVJNRkhpeUg0SVFlWmVnWTlRdnJMTkNOTWcyWFFERFE5SlBLTVY5M1ptdU5aMmFJd1BsU29RbHVEdW5PTFMzSzN6UEc0cktBWGRtZENQWmo0bWxaS1JYWEFMZmhHbXhPSjdiUHNTU29nVHhqOWR6OEQ2amY2UnZfcnRoSFFTVVdvOXlqZHZoSmV1bmtFTlFLYW5B?oc=5",
-      "outcome": "Readout",
-      "phase": "Phase 3",
-      "significance": "",
-      "target": "",
-      "moa": ""
-    },
-    {
-      "date": "2026-12-08",
-      "headline": "AbbVie announces full phase 3 menstrual migraine responder data for atogepant - Contemporary OB/GYN",
-      "source": "Contemporary OB/GYN",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdy1GRER1S0htR0FIWXExNEdpSzFPUzRfc0xGMlZfcC1PSmx3dmM5Ui11eG9YUV9FUjR2WlJOSEozM3VXU0lucERtVU9mVHJEZm5ZR0lWa1dZRk1UNzNBTE5wUm02Vmg4S09lbUw1dHNrenJvOGtvMFFDN1lxQjRxcHFWSnhQaHgxZWc?oc=5",
       "outcome": "Readout",
       "phase": "Phase 3",
       "significance": "",
