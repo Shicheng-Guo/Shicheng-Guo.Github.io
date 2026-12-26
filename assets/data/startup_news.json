@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T15:37:35+00:00",
+  "generated": "2026-12-26T14:50:15+00:00",
   "items": [
     {
       "date": "2026-12-24",
@@ -48,6 +48,13 @@
       "headline": "Terray Raises $157M Series C Led by Apandion, With NVIDIA and Jane Street, for Agentic AI Drug Discovery - Wowtale",
       "source": "Wowtale",
       "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBNVFNBcDh6R0thZWpjSWR2dEJOb3hQeW4zUXBoNzRITms0MnZCOURSWFhGc1JiQWNyUXRIV3RjQXkydnR3dHV6eVoxU2NlRk9xdGxr?oc=5",
+      "category": "Funding"
+    },
+    {
+      "date": "2026-12-21",
+      "headline": "AI-for-science startup ChemLex raises USD 45M, launching self-driving lab for drug discovery in Singapore - Singapore Economic Development Board (EDB)",
+      "source": "Singapore Economic Development Board (EDB)",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbGxWTDNDRG9YWW1mSDNxcXoxS2hsa0FOOTgxQzdoaEQ4SXVLcmF3Yml5X0ZRaDJraG5wbFh4UFJaOVFxTEZaNXJrVERURXpnalB1UDVPdXdjXzlVWk9KVmtBSFo3Q1hzamlYUG9pY3lDc0dLMFpmZ2l1b08zdVJJa0dCT3pJZEdoRWdmQW9WSE9aSkotN1NacnpRcy12TTRKZkFXMC15bWdQYkFF?oc=5",
       "category": "Funding"
     },
     {
@@ -836,8 +843,8 @@
     },
     {
       "date": "2026-11-05",
-      "headline": "UK backs start-up Potential Sciences' AI-powered drug hunt - Pharmaphorum",
-      "source": "Pharmaphorum",
+      "headline": "UK backs start-up Potential Sciences' AI-powered drug hunt - pharmaphorum",
+      "source": "pharmaphorum",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVGJkT0lNclA3NWgxU2JGc0cxTGRRX19hNjVYdDBjRzVSUnhFT0hVTGF3aklzdU9fOVNGRjZ0Wk1EanlzVFlzU002SzZ2WllkZzlBY1VhMy1GdnFaTEZVem16S1NKX3RsNkpDYWliMVlaQzRsckRXZzlYbVFocHV3eTVxQXlFUHhTbV83TQ?oc=5",
       "category": "News"
     },
@@ -1743,13 +1750,6 @@
       "source": "Dealroom",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWUdNMHktWXBDcXh2azZjQzdyVkUzMHp1ZnhtcEJfRV9NVHZFdGpRZ3N1bVVaT1Z6dGdZQU8yTV9HMDBRamQwYmNwR3lpQ3c2aEF2UGgzZUtmOVlzQzFaWUFMNmg4MzJMU1VLN3ZEcmNPNWxBZ1pjMXhVckpKcGFyRXFndW9XcW9hQ2wtLWJHamhRODBURHFBMWJrYXVzMkdNcVZMWnNndmF1ZnowSUpJMg?oc=5",
       "category": "Funding"
-    },
-    {
-      "date": "2026-09-28",
-      "headline": "Tolerance continues thymus-focused deals with $560M pact for Tanabe's clinical-stage IL-33 drug - Fierce Biotech",
-      "source": "Fierce Biotech",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdlY2dDYzZEhubGRhU29KWGJCdXVjQ19naC1fdDE1VmprVkJpYUlzVDhES1hvYmxCMzhGMGZ4X3VyQWVDY2xyTDE3YzZCSUlwQzlNZXg3bEdOVFlJcnRWT1p4aFNYeUtINFhPV1RjMmFpX3RfZEpiLU5RMWk5TjZ4WGFPbzhwaW84eHFYSjJhdHhMdXVKbXhGTFlTOA?oc=5",
-      "category": "News"
     }
   ]
 }
