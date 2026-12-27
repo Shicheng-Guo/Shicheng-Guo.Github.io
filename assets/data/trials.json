@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T13:46:09+00:00",
+  "generated": "2026-12-27T14:00:58+00:00",
   "trials": [
     {
       "date": "2026-12-24",
@@ -135,17 +135,6 @@
     },
     {
       "date": "2026-12-23",
-      "headline": "LeonaBio raises $80M to push breast cancer drug to Phase 3 readout - Dealroom",
-      "source": "Dealroom",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeHFZUVlsenBhVDFzUTJ2a2t4amVzT0RoZHNlaC1oLUhxalZnQldBcGxhY2ZuSk5xMUJsbTNjZnNpR1Ewa2RmbWxzc09Cdm9aY1pWYk56V1d2czZlbkxhRXlHRDVldEN5MnE0bUsycm9DZGZQeDByekpad0JoWVNzZFY3czcwTFZhZ2dSWHVjODNzVWFMTUJsd0RJZXB1cmpH?oc=5",
-      "outcome": "Readout",
-      "phase": "Phase 3",
-      "significance": "",
-      "target": "",
-      "moa": ""
-    },
-    {
-      "date": "2026-12-23",
       "headline": "MediciNova Announces Topline Results from the COMBAT-ALS Phase 2b/3 Clinical Trial of MN-166 (ibudilast) in Amyotrophic Lateral Sclerosis; Primary Endpoint Not Met in the Overall Studied ALS Population - The Manila Times",
       "source": "The Manila Times",
       "link": "https://news.google.com/rss/articles/CBMihgNBVV95cUxPbXl6cllwOGFtVWZEaEdhSTgtLWUtYnJXMnRyXzhET1hyT1d0dS1yWk8tMDJ1X0pnbC10RVZUanZ6VWNnVVFKWVpJMWRxX3ZQa0xMdFJqbFotdUNfckZNdlFSRVNneXo3Q1ZydUk5QWZKWlVvX1VKWWh2bmEzSmVRaEVIdUszczFlOUMzQUtFWjI4VC0tZDFSekJ3RGF5NlE2RUdDeDlvNzUydmFYemZkOU56MTFlc2tNSlBuVmVYSzFpN1FTUXFwWkpVLUtHbDJCU3hacDFHc0Z3VEY2WGJlLXNQWE8zRTdfQlphaWVKaXp4VG5MWkJ3M1dpNVpSb01FQi1qVno4ZV92U3I4NXROQnZ2U3lLYTl3UjEtMkV6LXNjaW5FMzlGdUt1VXA4eVFwQzZiNFp4bHVkRkczZ2NnSU1CYTNncHZKWEljSnF2UGlhU0NDWnlmMkRzc0ZoMENiem4zb3VPNDd5bE5jUEhfT2FQZ1ZpMmlwNUJhc1hGRF91ZUZaZGfSAYsDQVVfeXFMTzAycFBudVFRenBDMEJBTzFydjUxeUY3NEVZbmlJbi0xbFdZbE9FQ2Faam5QSzBOZll5MU1wa1VHSktCT2VXYWVreWt6bmpwZ3VjS3B4WEtSY1lOU0haZDNGRkk0LW5US3RqdWU0SlNhNW0xbEpuenA4YVRZSE15MWNhZW1JdHpqYXo0UlZmV1FxWTVsdlRWV0tuZWtaWkFEN0pqc3czMm1pRk9WeWhDbktVNTlSRnF6M0JoYWlaZktZdHBLQ3R2cDlpWGRROEE1ZGw2QXpwSlVSQWtqWW9TOV9UYUM0N2NOUFoxNGk0Q0Y0WU1hRzNHVmJTeFVwQnBMVzRVWEc2Vk55ckZrNzY5blE4NlZNdm5GNHJqR1d3OVd0U0lZZ1ZsTURhektUZE9yS29pZHZUNlVkd0xyUFlMT093b05jb1Fvbnd1ZmpUZ09XcEpkQUdzWWRpWUFiWHpuekhoTU5EUE1aX0RIYWViOW9FaS1rX3RRWTVvRF9tU2MwYmR2TEpoeHZxa2M?oc=5",
@@ -267,8 +256,8 @@
     },
     {
       "date": "2026-12-22",
-      "headline": "The Five Biggest Clinical Trial Misses Of 2026 - insights.citeline.com",
-      "source": "insights.citeline.com",
+      "headline": "The Five Biggest Clinical Trial Misses Of 2026 - Scrip",
+      "source": "Scrip",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQU0hTeUcyc3JmOGlReUJnQmExaE82MHJQSGhjQkdqRWdqTGtUeThVVGs0aHRRVXVfMXZ6SHhyTFBrVklUOTFyejhDM0F3Y2dteUJESnRCZlRlcEtHLS12VHJzQnp1YldsbGtpQjNrWEtlUFc2UjUzU2FhRlhtYUFDQVVlN1RZVkp5Z1BQVlZaZllUOUM1ZURoNU9NbC1qQ05RT3o4N0ljeldrMW9aMklPZjlwVEZGLV94UWtGdkFyZVcxYTBzM1B6VlFqMHptODg?oc=5",
       "outcome": "Readout",
       "phase": "",
@@ -713,6 +702,17 @@
       "outcome": "Failed",
       "phase": "",
       "significance": "Missed primary",
+      "target": "",
+      "moa": ""
+    },
+    {
+      "date": "2026-12-21",
+      "headline": "Daré Bioscience Expects Topline Results from Pivotal Phase - GlobeNewswire",
+      "source": "GlobeNewswire",
+      "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNdVczam80MWtsUml3Y3VoYlFBaUs4OXVacW9Xdm1PYUU1cHBtVmpHT0VIRjZZRnhvRGpMQnpQUmtBcmNwck5BdGwzVVdnOHYtdFE2amRqc05jSHZwc2pMdXE3QzYwbWhOaFg5TDRrV2ZiQ3NtcGNLa21qUEZxb0tRd3hKdmNMaEhFWGVfRUdWODVaaHFyeG54dVR5ZzBPTGcxclBhYjFUdlh5Tnk3emNfUkdBTGYtcTRJUWR6M2Z2SHA1NE1kS0I3NFM2VU12aWpZY2tkTXFqR2k5cnh2YjV4cjdGeTl5WEZsUmFJYXBOZkZiLUJUR2hjZGhFZFJ6YTZzQXpIQVJJcnNXUXBrR1phdlFGUGZpNTMtLU11c2RqTzR1dm42Q2hqZnViRjgyMms?oc=5",
+      "outcome": "Readout",
+      "phase": "",
+      "significance": "",
       "target": "",
       "moa": ""
     },
