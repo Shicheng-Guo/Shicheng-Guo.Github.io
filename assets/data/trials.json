@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T14:00:58+00:00",
+  "generated": "2026-12-28T17:17:11+00:00",
   "trials": [
     {
       "date": "2026-12-24",
@@ -162,6 +162,28 @@
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSUFpTm9NWWZub25TWHNyM2lzSzVFSmpWUTR0Q002VG8yTmdrdUh6ZWNCWk5EU2RrY3diRXJnN1lmZm5sOGVJeGRvYXFjS3JONXNwYUpGUEF5WGlqUlJIQllnWG1zVi1ENVh6WEY0a1lRTDRlV1pWSjItRGExWHVrS1pkZ0lNMFJyNFBoNHhzTVdydExrQnVWRHhEemIyY2ZEOGRPWGwzUQ?oc=5",
       "outcome": "Readout",
       "phase": "Phase 2",
+      "significance": "",
+      "target": "",
+      "moa": ""
+    },
+    {
+      "date": "2026-12-23",
+      "headline": "Eupraxia RESOLVE Phase 2b Interim Data: EP-104GI Meets Primary Endpoint - Minichart",
+      "source": "Minichart",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPVVA1bkJhOUhHWUQ1eG5CbjJPOGMyWlU4SG5CREppYzE4Ni1ndk9nQUVtN3ZFY2t3aDRjeGt0ZzM4cDQ1eHp3NW54aFJtZlFqTVJxemQzSkVMOWRjSDVDNmRNNGpKOG43Qm5kbXlSclMwYmp6ZmFQbDNEcHJ4YUZtOFFuSUZxSFVpVDljX3ZZdTE5RWY1VkRlUkFINUhPQXZDV2wyc0Y3NlJPVVlOdjBaX2tNT0NmZ0dYQkVBR280b3JkRXQwM0hIVnR6M2xBMjZ2dlBhdFVOVVFXd3FQWkEtWDlmaVFJdWc?oc=5",
+      "outcome": "Success",
+      "phase": "Phase 2",
+      "significance": "Met primary",
+      "target": "",
+      "moa": ""
+    },
+    {
+      "date": "2026-12-23",
+      "headline": "LeonaBio raises $80M to push breast cancer drug to Phase 3 readout - Dealroom",
+      "source": "Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeHFZUVlsenBhVDFzUTJ2a2t4amVzT0RoZHNlaC1oLUhxalZnQldBcGxhY2ZuSk5xMUJsbTNjZnNpR1Ewa2RmbWxzc09Cdm9aY1pWYk56V1d2czZlbkxhRXlHRDVldEN5MnE0bUsycm9DZGZQeDByekpad0JoWVNzZFY3czcwTFZhZ2dSWHVjODNzVWFMTUJsd0RJZXB1cmpH?oc=5",
+      "outcome": "Readout",
+      "phase": "Phase 3",
       "significance": "",
       "target": "",
       "moa": ""
@@ -710,6 +732,17 @@
       "headline": "Daré Bioscience Expects Topline Results from Pivotal Phase - GlobeNewswire",
       "source": "GlobeNewswire",
       "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNdVczam80MWtsUml3Y3VoYlFBaUs4OXVacW9Xdm1PYUU1cHBtVmpHT0VIRjZZRnhvRGpMQnpQUmtBcmNwck5BdGwzVVdnOHYtdFE2amRqc05jSHZwc2pMdXE3QzYwbWhOaFg5TDRrV2ZiQ3NtcGNLa21qUEZxb0tRd3hKdmNMaEhFWGVfRUdWODVaaHFyeG54dVR5ZzBPTGcxclBhYjFUdlh5Tnk3emNfUkdBTGYtcTRJUWR6M2Z2SHA1NE1kS0I3NFM2VU12aWpZY2tkTXFqR2k5cnh2YjV4cjdGeTl5WEZsUmFJYXBOZkZiLUJUR2hjZGhFZFJ6YTZzQXpIQVJJcnNXUXBrR1phdlFGUGZpNTMtLU11c2RqTzR1dm42Q2hqZnViRjgyMms?oc=5",
+      "outcome": "Readout",
+      "phase": "",
+      "significance": "",
+      "target": "",
+      "moa": ""
+    },
+    {
+      "date": "2026-12-21",
+      "headline": "QurAlis raises $86M as Lilly-partnered biotech prepares for pivotal test in ALS - Endpoints News",
+      "source": "Endpoints News",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTVdRMG1MWjdsQ2FXWXplNGRUbVp3b21YZ191SjVmQ2toNFZTejVyWVItWkdyeG1GX0EycjgxdzV5Z0JLenFLV2g4YjREMkp3TDhxckw0UTRXNWJlSHlRYUhwYzhiUjF4blBTWTNpSVNDbTF6U2lBM25kYUE0LUQzOFUtVkh4TnZKd2ZOWkM5cFNFSzFEVHJfanpMakNtQ3FFOTcwUg?oc=5",
       "outcome": "Readout",
       "phase": "",
       "significance": "",
@@ -2213,6 +2246,17 @@
       "moa": ""
     },
     {
+      "date": "2026-12-11",
+      "headline": "Otsuka’s TAAR1/5-HT1A agonist misses third Phase III schizophrenia trial - - AllSci",
+      "source": "AllSci",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMHlDM2w4WGRhX1NfUEFSa2pCVWRZY1pLV1Q2RDVTN09NWXl3RWVuaW1Cb0R5MHFaTm9HV3FEV2xXVFdhZWxrSTRqb1JhMjVXOS1xQ2Y0Y3RqNzdLdXV4OUZZMkRVX1h3aWhHNXh4bWdXRnpqRWlsOVQ5OG8xTm5NNURkQmY4cXptZW8tMDlaOUV5RXM?oc=5",
+      "outcome": "Readout",
+      "phase": "Phase 3",
+      "significance": "",
+      "target": "",
+      "moa": ""
+    },
+    {
       "date": "2026-12-10",
       "headline": "Otsuka spells out risk reduction benefits from phase 3 win for Ionis-partnered ALS drug - Fierce Biotech",
       "source": "Fierce Biotech",
@@ -2704,50 +2748,6 @@
       "outcome": "Failed",
       "phase": "Phase 3",
       "significance": "Missed primary",
-      "target": "",
-      "moa": ""
-    },
-    {
-      "date": "2026-12-08",
-      "headline": "Jasper Therapeutics Reports Briquilimab Meets Primary Endpoint in SCID Transplant Study and Targets 2027 FDA Filing - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQTV6N0xXM1lnS0cwTzRpcVNLOWpxMWRrM1cxZ3lEblBadjdQSmJEcFFzZ0M5c0dydl8ycXlxV01XM3VxWjA1bVZFRk9EUlJRU2pSUWlDQll1dUhmZUNFUm9LU0J5S25rM0N6VVU0cktPYk9sRVozZ2c3aEV6MDZjWFljUW51UEVLWlhWQWhuS0VPZmZ5OHNqLTF4UXphcXpnQlp5V2VYMkNEdw?oc=5",
-      "outcome": "Success",
-      "phase": "",
-      "significance": "Met primary",
-      "target": "",
-      "moa": ""
-    },
-    {
-      "date": "2026-12-08",
-      "headline": "A treatment candidate for age-related vision loss met its main trial goal. FDA grants a designation meant to speed review. - Stock Titan",
-      "source": "Stock Titan",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVllMd1p5ck5lUGcweUtGMGxQNmRtWHZiYkRxTU52ek5xTWVZeGpKY1hMWGxpZVdkT2dzcGZ5WFdyb2RjSk5fZURQSW92M3hUQXhob2JncG4tdFZtdkQ5WlZkb0V4UDZCLTlLdERSTU16dTZCWHpld0xScWUwZVZoeFFydk9fc2dSTFNiYk42N1gzSVo5akpNUkNTbVRBLTNzT1VfYnloejA0RXRsVzdvMERQb2RrYV9Z?oc=5",
-      "outcome": "Readout",
-      "phase": "",
-      "significance": "",
-      "target": "",
-      "moa": ""
-    },
-    {
-      "date": "2026-12-08",
-      "headline": "Immunic Announces Topline Results for Phase 3 ENSURE-1 and ENSURE-2 Trials of Vidofludimus Calcium in Relapsing Multiple Sclerosis - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUkhIR3Y1ZjM2dllmdUtKUFY0eFNZajJiUFZJcGlXVVdvdEczYnFnUlRRM3l4LTQ3WlB5VnJjb0cxNk9wMkVCaWcwUFltTHdhWUJid2syVS1iU3RtaGotcjVETEU5VHFVYThvTUxIM0tNMHFTTWRmekZ6bDItRGV1dnZfY2hJNktYd3M3UTEtNF9UTHhiMDA0MVc1ZF9kak4tTXc?oc=5",
-      "outcome": "Readout",
-      "phase": "Phase 3",
-      "significance": "",
-      "target": "",
-      "moa": ""
-    },
-    {
-      "date": "2026-12-08",
-      "headline": "Immunic’s Aubagio rival flunks phase 3 trials, sparking rethink and cash preservation - Fierce Biotech",
-      "source": "Fierce Biotech",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeFJ3dk5kZm1WcE1LRXFFanZ0aEJWSmNqdU83OXZkOGpDcWNFWVJNRkhpeUg0SVFlWmVnWTlRdnJMTkNOTWcyWFFERFE5SlBLTVY5M1ptdU5aMmFJd1BsU29RbHVEdW5PTFMzSzN6UEc0cktBWGRtZENQWmo0bWxaS1JYWEFMZmhHbXhPSjdiUHNTU29nVHhqOWR6OEQ2amY2UnZfcnRoSFFTVVdvOXlqZHZoSmV1bmtFTlFLYW5B?oc=5",
-      "outcome": "Readout",
-      "phase": "Phase 3",
-      "significance": "",
       "target": "",
       "moa": ""
     }
