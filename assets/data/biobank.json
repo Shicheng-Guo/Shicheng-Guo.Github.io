@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T15:35:04+00:00",
+  "generated": "2026-12-31T15:47:01+00:00",
   "items": [
     {
       "date": "2026-12-29",
@@ -549,8 +549,8 @@
     },
     {
       "date": "2026-11-04",
-      "headline": "Launch of the Nigerian National Cancer Biobank Network - IARC – INTERNATIONAL AGENCY FOR RESEARCH ON CANCER",
-      "source": "IARC – INTERNATIONAL AGENCY FOR RESEARCH ON CANCER",
+      "headline": "Launch of the Nigerian National Cancer Biobank Network - International Agency for Research on Cancer (IARC)",
+      "source": "International Agency for Research on Cancer (IARC)",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSk1rOVl1RE9WRHFGcE9OSW13TzVZb2hOUElwNGpZWUV2ZURWcjdsQllmbkt4R2FYOFQ1cF9wWjJUUDA0ck1sUWNxbXJqd2pUR1JtaUZxQjNnLThCTU4xYTRHTnVLdXZNbmtFenRKNjZhLXdNTWFDZkxNWUlTdURveUd3ckJfN2M4aG9FR3hUMnJwQUlySzlF?oc=5",
       "category": "News"
     },
@@ -1087,6 +1087,13 @@
       "category": "Research"
     },
     {
+      "date": "2026-10-20",
+      "headline": "Alcohol and acute kidney injury—prospective evidence from the UK Biobank in 250,791 alcohol consumers - Nature",
+      "source": "Nature",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8tVndtWENFcDdLWTJpTE85dkRNUHJLS2pEWU41enJSZkRycl9JVTZXbV9wVHc4VWo1LXh4ZFhUYnBxTnBkQzBjcVJ4a2p3SERKZjZNMGFRb19TY3NxRmdn?oc=5",
+      "category": "News"
+    },
+    {
       "date": "2026-10-19",
       "headline": "IMU Biosciences to Generate Single-Cell Immune Profiling Data for 80K UK Biobank Blood Samples - GenomeWeb",
       "source": "GenomeWeb",
@@ -1578,8 +1585,8 @@
     },
     {
       "date": "2026-09-14",
-      "headline": "All of Us diversity and scale yield context-dependent improvements in polygenic prediction - nature.com",
-      "source": "nature.com",
+      "headline": "All of Us diversity and scale yield context-dependent improvements in polygenic prediction - Nature",
+      "source": "Nature",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBuM1BsclktMnpKLWZPUnFFdGxjVzFmWEFHVDJ4MUtQX0RmZFNTU21lVWR0cThpOWVOZjJwR1RvNVJaVjVTQkdWNU5xSXpwYzNmcVBvMmdVTWxlRHpYUVNF?oc=5",
       "category": "News"
     },
@@ -2093,13 +2100,6 @@
       "source": "Newswise",
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPM2NMVzVJWk1XbVVOSkZKU2gwUGwyUUk5VFczVWFXM25FaEgyTDZ6NU9DV1phSkhqSWtfUWVHODBIVUR5YVhjb3kyRlVZUVFOcjBEa3R4V0s4RVZ3OTJqeUlYVHgwMFJBbW5rSk95YmhIY2czbkxlT1R6RTNERnJZY1UwbW1XZkdjZmpyS1prRENWQlZHdzZmM01rR2hFYVNtUjFTczVSTmpOVGJ0WkFRcjdYOU5OTExNR2cxS29VRGgyZVdFeko0ZG96NHVXUdIBzgFBVV95cUxPM2NMVzVJWk1XbVVOSkZKU2gwUGwyUUk5VFczVWFXM25FaEgyTDZ6NU9DV1phSkhqSWtfUWVHODBIVUR5YVhjb3kyRlVZUVFOcjBEa3R4V0s4RVZ3OTJqeUlYVHgwMFJBbW5rSk95YmhIY2czbkxlT1R6RTNERnJZY1UwbW1XZkdjZmpyS1prRENWQlZHdzZmM01rR2hFYVNtUjFTczVSTmpOVGJ0WkFRcjdYOU5OTExNR2cxS29VRGgyZVdFeko0ZG96NHVXUQ?oc=5",
       "category": "Research"
-    },
-    {
-      "date": "2026-07-23",
-      "headline": "Multiple sclerosis: shift work not linked to MS risk in UK Biobank - Vera Health",
-      "source": "Vera Health",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZkZLUFJVdEJyd0tjZ2JsazV5LXZ1U1lVV2F4OGJYbnBHSjd0ZWt2ZTdZcjR4OXNSRUwxVzlmWmh0QWpqOUhsamUzTFZNd3VONjM0V1Z2NVVEREdZdC1RWDNabm1SX3pLYXhhMWpCTWw2a1EzNl9jVnAta25UbUZwV1BwSF9kQVVVenFiMlM0WDl2UGpucU9B?oc=5",
-      "category": "News"
     }
   ]
 }
