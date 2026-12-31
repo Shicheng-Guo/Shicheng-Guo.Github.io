@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T14:13:00+00:00",
+  "generated": "2026-12-31T14:26:10+00:00",
   "deals": [
     {
       "date": "2026-12-30",
@@ -179,8 +179,8 @@
     },
     {
       "date": "2026-12-22",
-      "headline": "AstraZeneca signs $440 million licensing deal with Israeli biotech SpliSense - CTech",
-      "source": "CTech",
+      "headline": "AstraZeneca signs $440 million licensing deal with Israeli biotech SpliSense - CTech by Calcalist",
+      "source": "CTech by Calcalist",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0xdkFFRlpHNmlURllxYXFFSGN4cUx0bVFSQl9aTFVDTmo1NWd6MG5hY1ZSaVh0d1FhR3hRM1lJRHRkVS1qSVVLaXhPVE9wdWwweFpqdEd3MG9QZVROTEZaN0NzT2RFaldm?oc=5",
       "type": "Licensing",
       "value": "$440 million",
@@ -447,6 +447,17 @@
       "source": "StockTitan",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWlNLcFFJQjh0bWVjX0RkVm1GMV9HY3ozUFpHUy1RcFB1ZnNCOGkyendTbU4yUnBNajM4LWVLd1F3aVZ5UmllT0ZISE80bjdLYl9wSngzXzJtTjg1ZU0zQ3pnZl9fWk9aQkhPMzU3ajNVb1dHWmozNE5UUTlEVGFaWE5PTWJpX2taYUZSYnZ0UW5IYXVqa0xqSXZEOVFkc1lSNFFHanFFblFrMkh0c0hOQkxR?oc=5",
       "type": "Deal",
+      "value": "",
+      "area": "",
+      "modality": "",
+      "stage": ""
+    },
+    {
+      "date": "2026-12-21",
+      "headline": "MaxCyte (MXCT) Completes $157.6 Mln Acquisition Of Akron Bio - Nasdaq",
+      "source": "Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcklIVjNnbGkwX2FuSjY0VEVOdlhRUW9QZERrc0MtbUxudnY2UG9ZZk9FaWJMWE9CUjc0N2xyQVAtMmxtc3ZIOFc3QjBISTNvaVZVS21qRkk1cFVFeXl4U2w5Rk92cVkxcklsbldDNU9FaFRuMzlqMGViN0piSm9WN2NFdDZTOUk2d2V5MkRB?oc=5",
+      "type": "M&A",
       "value": "",
       "area": "",
       "modality": "",
@@ -1587,8 +1598,8 @@
     },
     {
       "date": "2026-12-10",
-      "headline": "Sobi signs $4.4bn licensing deal with China's Ribo - pharmaphorum",
-      "source": "pharmaphorum",
+      "headline": "Sobi signs $4.4bn licensing deal with China's Ribo - Pharmaphorum",
+      "source": "Pharmaphorum",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE14OWVrWHhtUEhhNUJwaUN0dFpTb2hSRDVKNDhoRHoyc1JJOHNVZC1mUTN2Tm9seWpnN1oydEloa292d2toQWxVYm12WjJOSWxJaVRWWTRQTGRXMGVodWUwYkplb25fcHNXWFlNVUxKVmxzVVZPZV82MUw4Q3k?oc=5",
       "type": "Licensing",
       "value": "$4.4bn",
@@ -2734,17 +2745,6 @@
       "headline": "UK: IQVIA completes acquisition of drug development specialist Quotient Sciences from Permira - Investors in Healthcare",
       "source": "Investors in Healthcare",
       "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOUlNlS0lLQm5ZRjQ2cGNFN1lKTFlfWVIybm9FU3BBRkFiYnAyekt4MDFpY1ptQnZVOTBrRkQ3dE9kZ0ExUzJRQ01mRTJRbzZ2eU9VQ0pkRHBKUWsycDBiMEtGQWJ2eDdwQmlna2hNUHR0bXdGVE53dEU1OVA4bGRGX2tPUmdUY29oT0pGbDA1Ml9hZUxScDFlZGVjTGJyd0p1b0JSa0Y2blFGVk02emUtWDVHbXR4eWdtaUJFX1NJdkRua2gwbEpNUlNRV2Q2T0MtTlRCSDVYQ3JRUllSZklmU2JFYTJGeGNXamc?oc=5",
-      "type": "M&A",
-      "value": "",
-      "area": "",
-      "modality": "",
-      "stage": ""
-    },
-    {
-      "date": "2026-11-23",
-      "headline": "What Could the Takeover Proposal Change for (ASX:MYX) Mayne Pharma? - Kalkine Media",
-      "source": "Kalkine Media",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcl9VWVBFME9hdEhud0RvRHUzVzZEcE8tbnBKVll3OEItOENicmprb2Jpem1uazVyRWR0eF9FMzBvdW8tVm1xeWVBQkQxTnZHbmZzODV3SUZ2ckpNb3VGbTdqbWRnb0hCRG5zcThUODZWVTdvRzM5U3dXSVVCZ0lwcXdTQm5BMGpIMWFHSVBmV2xseEcyYnZfbzNRUG9oUTNhOFRHYXZ3NERDeVFUckE?oc=5",
       "type": "M&A",
       "value": "",
       "area": "",
