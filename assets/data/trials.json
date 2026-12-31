@@ -1,6 +1,39 @@
 {
-  "generated": "2026-12-30T14:43:54+00:00",
+  "generated": "2026-12-31T14:56:06+00:00",
   "trials": [
+    {
+      "date": "2026-12-31",
+      "headline": "Ocumension reports that acoltremon eye drops met the primary endpoint in a Phase III dry eye trial in China - 2 Minute Medicine",
+      "source": "2 Minute Medicine",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdWdmZGo0WVl4OGxHMExQSW51TTRlREpUSEttZVZhMmhEbnVQczN0eHd4dGZnYUtSd0d4SjdkRkFJTF81OWpJdlJtdERyMlJyU0ltbmU0QVhGVmJhVmFiLVByYnphanJqNXpNbDRYeUpCSEpKamhFOEhPOHRPa2JneXlPUXg5VEdETmg3amNUaGYwMnRsSC04ZldQZVRaTWRPRFBrN3B6RHhVUzdwb2tzamFsaG9neWFhT2tfdFZ4V3ZjR2lmWm15UmFER1B4RlNCSUNmN0lSOA?oc=5",
+      "outcome": "Success",
+      "phase": "Phase 3",
+      "significance": "Met primary",
+      "target": "",
+      "moa": ""
+    },
+    {
+      "date": "2026-12-31",
+      "headline": "Pharma Stock Downgraded After ALS Trial Misses Endpoint - Streetwise Reports",
+      "source": "Streetwise Reports",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVmNPM3B2WTJfOXI1a2JtUG5LbkFfUFRBRXlYSmpSZ19EdzJBeWN6V1lITjZGNjRKTmVDY3Y3TE4ydDlnYVZQY1FLSXkzcE5EdU5IZm5VUS1DWmVaZzdkbWRxUm9Ja1BHRG5BVGRLck5jSGhNeWU2MDFMQWcwb0IwX0F6Z0JLaWVnMDVrTnI1bkhIengtbU9IVzJncndOQ2FXQUlaWWhVYVU2bW9TLVh4SkRMSQ?oc=5",
+      "outcome": "Failed",
+      "phase": "",
+      "significance": "Missed primary",
+      "target": "",
+      "moa": ""
+    },
+    {
+      "date": "2026-12-31",
+      "headline": "Small Phase II Trial Reports Responses to Two-Drug ACC Treatment - Bioengineer.org",
+      "source": "Bioengineer.org",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMlRzTXF2dllYRFBnNmExSDI4enA3a29hUDNnS0hiNVpUS3cyMFFFUUhobTN6MURXWlR2aWdfUjlseGFPMGRDOVVWZ1VjTDVSY2pzSHZveklNbVREWXlhWW1Ha0J4Qmk4NXhEX3d6OUNyUWJGV2kyUXJibGpDeTlPSUVfWWlRVVI1d04zRFRuNllvS0E?oc=5",
+      "outcome": "Readout",
+      "phase": "Phase 2",
+      "significance": "",
+      "target": "",
+      "moa": ""
+    },
     {
       "date": "2026-12-30",
       "headline": "OCUMENSION-B (01477.HK) OT-211 Eye Drops China Phase III Trial Meets Primary Endpoint, to Submit New Drug Application - AASTOCKS.com",
@@ -119,6 +152,17 @@
       "outcome": "Readout",
       "phase": "Phase 2",
       "significance": "",
+      "target": "",
+      "moa": ""
+    },
+    {
+      "date": "2026-12-24",
+      "headline": "FDA clears new hypertension drug and widens Cablivi use as Saphnelo succeeds in lupus trial - Manufacturing Chemist",
+      "source": "Manufacturing Chemist",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSExzcEtmeDZ0bXpRMTdaNVAyM3JBaVlzaktCamhtRFpFcE9zR0dzOThrekR5UkxIaE9zZkhhbWFYWldjT1BLQktXdmRnSkpQY00wU2doazdKbTJTR3Q0dUp6cmRHUzhqcUhJeXdGbGlfTVhhTG5BN01xLXFWRGtlMkYtSlMta2tzcHpHWg?oc=5",
+      "outcome": "Success",
+      "phase": "",
+      "significance": "Met primary",
       "target": "",
       "moa": ""
     },
@@ -1455,23 +1499,23 @@
     },
     {
       "date": "2026-12-16",
-      "headline": "Clinuvel Pharmaceuticals to Review Vitiligo Program After Trial Setback - Small Caps",
-      "source": "Small Caps",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQ2oxbGpTa3hSUGFkems0eG9oOTY4TjNSbDRQa0V1OGhLT0RJSmswZVRXNUpON3FidnpITTlUTE5iRjA3SUU2Vk9OQjJsbXR4WTd4Zk9TTl9LVHVyVEFCQzlvRDBLRHdWZnlOV0dpS2ozTVlneEdxc3FlcXpXSnNlUHBUVTVOOHVXZUF4X1l1Y1pjR3EtdU50c29SajV3R2ZUbTNsSnUyTQ?oc=5",
-      "outcome": "Failed",
-      "phase": "",
-      "significance": "Missed primary",
-      "target": "",
-      "moa": ""
-    },
-    {
-      "date": "2026-12-16",
       "headline": "Xenon Announces Positive Topline Data from Phase 3 X-NOVA2 Trial of Azetukalner in Major Depressive Disorder - Yahoo Finance",
       "source": "Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU29XcVJ1NTJsSEdTRE4zSlg0V3R1N1RGV01IT0hFM3IwTkxrUWRzLXo3LW9Wbk9jeVhYN2hUX0tmUzM3cGthOG5lRFZsV0E1eFdLSmdhVFhpYzBfWUlKd1NtamJBVmJFeXZpdHgtSWktd2Z1eEFBMUY3aG9LcUYzRE5vUWEzMG9Gb1ZnWE96SU84eEwtTkpUN2hYbjJhOFE?oc=5",
       "outcome": "Success",
       "phase": "Phase 3",
       "significance": "Met primary",
+      "target": "",
+      "moa": ""
+    },
+    {
+      "date": "2026-12-15",
+      "headline": "Clinuvel Pharmaceuticals to Review Vitiligo Program After Trial Setback - Small Caps",
+      "source": "Small Caps",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQ2oxbGpTa3hSUGFkems0eG9oOTY4TjNSbDRQa0V1OGhLT0RJSmswZVRXNUpON3FidnpITTlUTE5iRjA3SUU2Vk9OQjJsbXR4WTd4Zk9TTl9LVHVyVEFCQzlvRDBLRHdWZnlOV0dpS2ozTVlneEdxc3FlcXpXSnNlUHBUVTVOOHVXZUF4X1l1Y1pjR3EtdU50c29SajV3R2ZUbTNsSnUyTQ?oc=5",
+      "outcome": "Failed",
+      "phase": "",
+      "significance": "Missed primary",
       "target": "",
       "moa": ""
     },
@@ -2703,50 +2747,6 @@
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaFNJcmdhOUhFMFJqZTB6bTJldGttUGpEQTNHNFRGUHB0QVpsZExWWkc1NFJOQllZbkJFWk5vdUxZbEpraEFENFdSc1F6N2I3cGhfZEk3SURCd1dnanUtSFNmVXJPbXV0TDNlcVVMTlMtMUU0MzF5SnVsbzNNQmJVTFIxN1A3NFh4Y0FVZDBXa041U3ZTS1FrSm1ONjhhNDZsMVFJ?oc=5",
       "outcome": "Readout",
       "phase": "Phase 2",
-      "significance": "",
-      "target": "",
-      "moa": ""
-    },
-    {
-      "date": "2026-12-09",
-      "headline": "The Phase IIB Stage of the Clinical Trial Evaluating NV-387 Oral Gummies As a Treatment of Ebola Bundibugyo Has Started, Says NanoViricides - USA Today",
-      "source": "USA Today",
-      "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOTlY0ZUVNUjNSSjZoTE90aUpXRWlVQVZiVTBXVFJKMlptVTJQV3ZoYzc0b2VPaE5SVU5nLTZ3LVplak10c2Y4cXgxUC13VWh0VW1iNlFRRV9tLUJKWk9NU3RmMnZGNTJ6R3RGV1BGUFpaQ2M0UTRsVXg2WHltcWMyUFJCVGs0R3dWd2tmd3NOX01pTm1oSjF3ckx6MWNUcEpTTFBHSFFCYzFuSkdNU3dJTHNNSnY0M2p3ZlFwejhPcnVSeFFrNno1QzFET0l4Y0JhX0pZSlFRaERuWnp3ODVWMHdPakd4YzlVdXNSNEFfd1VZWDJXcVdUNU0ycnAwdEJ4b250XzFOQzZZcXNSUjBnNEF6a3J0TWpLR2c?oc=5",
-      "outcome": "Readout",
-      "phase": "",
-      "significance": "",
-      "target": "",
-      "moa": ""
-    },
-    {
-      "date": "2026-12-09",
-      "headline": "This biotech’s stock is rallying as rival delays clinical-trial results for liver-disease drug - MarketWatch",
-      "source": "MarketWatch",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWGstalBYU3h0LWJYMUVNMUxNXzhWRlY4QjVNZE0zam92Q0t6aTJSbnRzRjczdGpKVWQ5aUYxZ24xclA1aU1HcUZkYkRNWmt4WjhxRWNXSHJBZ05KdWNYWlBzczdZaW5MOEtoblZqanVHWE02bTJ0XzBPZWd2Z3I0aUJqd2czVDA3bmtRWWVMY19JeElIS2R1RkJ4Snl6TlpPUjJMb1Vwek9GRlViUkM2SE5iSlBEai1GVDZvcE81MkxacEc2QnNNMlJVMFJrT09lSkE?oc=5",
-      "outcome": "Readout",
-      "phase": "",
-      "significance": "",
-      "target": "",
-      "moa": ""
-    },
-    {
-      "date": "2026-12-09",
-      "headline": "Dianthus Reports Positive Phase 2 Neuropathy Trial Results - grafa.com",
-      "source": "grafa.com",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONUpUZ01PM2lSenAwUnlJMUQ2TlJrSThDWmIzalBfdHQ1bTVoOHQwZnZvd2tuR2tydFM1ak1ZdnpwOTFjNzVfOTBNRmFWU3NNY3Bnd2lCeGNrem43REVSSy1oejZmVHJRdHVSSVhFMzVLUVVYb2YxNl9kOEpwWEM4NHpJY3hUd05SSEJQb2tIb1Rnd0RzS3JPbWRFMldpMkhaaHJwdWV1MnY?oc=5",
-      "outcome": "Readout",
-      "phase": "Phase 2",
-      "significance": "",
-      "target": "",
-      "moa": ""
-    },
-    {
-      "date": "2026-12-09",
-      "headline": "A cataract implant may replace weeks of anti-inflammatory drops. Its trial enrolled the first patients. - Stock Titan",
-      "source": "Stock Titan",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObGpFeFVJTTR2U19HV3htZXpqano5RVMyWTdLLXJIMEFuQTNvQm9xckNKRnIxTnB6Sm1jOXhZMjdLdGo1eDZReVdhVGx1OU56Wl9JS3dhRlBxZlRyOUliUU5YQmt4eURNeEJiX1ZsY2FmdFlGT1JER1VCTEtNdFY5ZFNpdG1JX2hsc3Q5MVhPaFF0RU1wMF9CcUVrV2pWelE1T01DTTkxRlJGMkRfZkZkb1hpQlBWZw?oc=5",
-      "outcome": "Readout",
-      "phase": "",
       "significance": "",
       "target": "",
       "moa": ""
