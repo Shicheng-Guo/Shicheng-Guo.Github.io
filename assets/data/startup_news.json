@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T16:16:31+00:00",
+  "generated": "2027-01-01T16:32:40+00:00",
   "items": [
     {
       "date": "2026-12-28",
@@ -331,6 +331,13 @@
       "category": "News"
     },
     {
+      "date": "2026-12-02",
+      "headline": "First Alert Forward: STL biotech startup acquired by AstraZeneca - KMOV",
+      "source": "KMOV",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOGdfQkx1UHk4UEZkUnNvVWcxQmltTVFsTHhYUnhRYmFTTVpnQzNrNlJyb0pZQXdCUW9IdGw3MXN6TUNuMklaVzJLcUVsQ0xxMzhxZGVUQUNXc1BFaUYyYi1MblBuQ08wVUo2cGV5eXRjNHNQdjB6dUphVG44bEpuVkEtcFZyT0JYUjYxYWhLNk52bXhrbnJnaDJwUUhGUVhVTVZWX1VB0gG6AUFVX3lxTFBzaDRlVWFrbXlNS1RUamdDUzU2eFdfRGNuSTI3R2Q5d2t4NzhyYzhqTU5YQXQ3RzRSTGkyUHJpd0tRNXhnMmtwRU4xYVJiMGEzZWJJUXZqa2VjQ0FRMkhLdVZHTW9iLUJmOGh6c0JzMUQ4XzZoUl9JcHpSdUVuM3F0LVZsdWxBRlJuaVlFcDFXVGtadVFTVVFNblEycnN3RXVCbHNNWlBlRjdsdnhwbEtKREJOd3BHTjJKZw?oc=5",
+      "category": "Partnership"
+    },
+    {
       "date": "2026-12-01",
       "headline": "Biotech Funding: Legal & Regulatory Considerations For Startups - Legal 500",
       "source": "Legal 500",
@@ -367,8 +374,8 @@
     },
     {
       "date": "2026-11-29",
-      "headline": "South Korea's CHA Biotech Launches approximately $38.7 Million K-Bio Startup Project with Open Innovation Center in Pangyo - finance.biggo.com",
-      "source": "finance.biggo.com",
+      "headline": "South Korea's CHA Biotech Launches approximately $38.7 Million K-Bio Startup Project with Open Innovation Center in Pangyo - BigGo Finance",
+      "source": "BigGo Finance",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4xSXloUGNwZFdDRHZPQ3B4bmc4TVpLVk83dkVzYi1CT1hzcWF1WFlFUFAyazgyaGJaam9uS2FFYy1HQ3o2TmUxS1VTZk80WkFaUWpYVW5aaFNReXVmSlkyLXc4UGgxTGx2RFEyOHVkZzQydHhZcXc?oc=5",
       "category": "Funding"
     },
@@ -1743,13 +1750,6 @@
       "source": "The Financial Express",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcERzYmszZFV2UHR3TGEtQXdWd2o0TXhTM19zZ3RIRFk5dkdBaW5kUFFEMU5qa2JCUkVPSFdvMlVDRmwwZkVOYzB0bTBmNkhObHZYNW9ENmxoSzEyUGRUVUVocVRVTU5zVF80VEdlTjlyTGx4cW14RjdWWTZkb3liY0tIM0xpQkVqOE5IOXF5NDlxM0g2cmxuMFRkWnJiellBVi1pSEtVWlFvbzdhWDMzSWFlMjZzZjNLQ09uaXFENlPSAccBQVVfeXFMTzFYa3l4amtQcTY2SFRmMk44NU1OT1BMT1ZjRVJPYmtJLV9GWFhkS2FLOFg2czFPLUN1RTU2RDJ6NEY1UGRvQkMzamdUMmlZamJuYzVXdU9RcGpaNnNjQ1JuNHlKLWxBd2VxX3E3bDQ1am12cE83OTdFVEozQTVfQmVPb2xtQ3J4bE9RQW1VcFU3NWl4UmdXbkdEcGhCMEx6cHozWkpoTWhtLTZrbmNFSU95ZkpQZXJmb0dnQUF0MGtrUG91cmU0OA?oc=5",
       "category": "Funding"
-    },
-    {
-      "date": "2026-09-29",
-      "headline": "Dallas Biotech Startup Lands $2.6M Grant to Fight Cancer - Dallas Innovates",
-      "source": "Dallas Innovates",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRHRqT24wdGNIempjQWt3bnREdFRXSkdOd0VyWFAzOUFYN25NeUE4WktWVXMtMmdKMW4za1V6a1h0VEdaSnhvakJwSENodXBNY0dZcElDTGJXUnBEbjZkdWlQQU1sbFp1MDRIbi13SXZHV3dFcVBkaXl4SjVGdURjRlVlRXdrb0hZbi1sdw?oc=5",
-      "category": "News"
     }
   ]
 }
