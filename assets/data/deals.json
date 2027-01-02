@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T14:53:37+00:00",
+  "generated": "2027-01-02T13:35:56+00:00",
   "deals": [
     {
       "date": "2027-01-01",
@@ -119,6 +119,17 @@
       "type": "M&A",
       "value": "",
       "area": "",
+      "modality": "",
+      "stage": ""
+    },
+    {
+      "date": "2026-12-29",
+      "headline": "Crescent Biopharma Signs Kelun-Biotech License Deals - StockTitan",
+      "source": "StockTitan",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcnBMaUtab09PM1VCcF9DcG8waGtuQkF4TWo5azNDR0lhVGtndnJ1QlNvZTVvS01MSWNCeHVmbTJLaEhsQVcwMkNyblNGMmpYc19FeHFTQVp4bVN0QUZCa1FSbWVLelI5Znd4TS1rZXdpeV9XaV8wSnd2bUgtb185VDgxS0Utcmd4NzB0VGxYQjFOUnowNVhaazhzUFhoVmNuLUdfMEtCc3cyTEl4emdUaA?oc=5",
+      "type": "Licensing",
+      "value": "",
+      "area": "Neurology",
       "modality": "",
       "stage": ""
     },
@@ -2736,17 +2747,6 @@
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZlhrcjJSaEZqT0R2UGUweF9zVkFqQjlBZktvRWc4c2F1MzZfZV9oa0xwS01NeW9CLWdtMkxJUkpoTWZyZmowb2VmQUlSLUs0S2VJTHEzWXVVSTZjaENtNGwxM0F6SGNTR19QR3k4dlowVW1SS0F2R0F1WHFWdFhHbU43OE9SOFhuTk9LaTFvUG11SzdTcWt6QWNnVEFoRDZUUnc?oc=5",
       "type": "M&A",
       "value": "",
-      "area": "",
-      "modality": "",
-      "stage": ""
-    },
-    {
-      "date": "2026-11-24",
-      "headline": "Sanofi Strikes $41 Billion Deal to Buy U.S. Drugmaker Insmed - WSJ",
-      "source": "WSJ",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaVBfakx5WUY1dzBVU0lscUpnMDNrd19fN25wcFpwMU9Wb2ZxdUpOZVJSX2I4NV9sWXlKY2lUeTduMjdLdURsaVVwc2U5dEtQblVuUS12S2RPWl80SjBYdDMzQlpKcTctOFg1SzdRdi1QSWsyakx3ZDFtWWxxSU9DdzRQclZTUHhL?oc=5",
-      "type": "M&A",
-      "value": "$41 Billion",
       "area": "",
       "modality": "",
       "stage": ""
