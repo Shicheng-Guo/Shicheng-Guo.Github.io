@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T15:25:21+00:00",
+  "generated": "2027-01-02T14:05:21+00:00",
   "trials": [
     {
       "date": "2027-01-01",
@@ -9,6 +9,17 @@
       "outcome": "Readout",
       "phase": "",
       "significance": "",
+      "target": "",
+      "moa": ""
+    },
+    {
+      "date": "2027-01-01",
+      "headline": "Licaminlimab misses primary end point in phase 2b/3 dry eye trial - Ophthalmology Times",
+      "source": "Ophthalmology Times",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVjAzMFJ1M0tfX2xHTXU2RndBaDl0ZGE3b05MYW1EMVZ6VkI3SFJKZEVPX0J3eFhLRlRYZnJyR1hDekktY1BvUWZBUzhIenNwY2I3UHNrRWNvVlV5RC0xU1dna0hRSmx2ODJObEs5X2gzcGdscVpjWGlwbGdhaDJEQjdVMThpa1QxUzBPaWRFMFhoUmJ3N0Y1WjNlMVNBVy00M2Fmbg?oc=5",
+      "outcome": "Failed",
+      "phase": "Phase 2",
+      "significance": "Missed primary",
       "target": "",
       "moa": ""
     },
@@ -2737,17 +2748,6 @@
       "outcome": "Readout",
       "phase": "",
       "significance": "",
-      "target": "",
-      "moa": ""
-    },
-    {
-      "date": "2026-12-09",
-      "headline": "Vidofludimus Calcium Discontinued in Relapsing MS After Phase 3 Setback - Neurology Advisor",
-      "source": "Neurology Advisor",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQmJtRi1IS2lGaG9IYjhPWkl6ekw3UkVRcWkyWlZ6ZFRaUUNFRkxoT0EyUUZRNkYwT2FCRXF5VExVRnNaLW1xSlkzNGdSdHZHZmFJVXdqQVlmeVBjNGRQenJ0Z1hlVTRWZUVDTHQyb2tLZjlodHlnNDBZSlhRYWs3ZktiYU5GZTFMalRmclNrRVM2cmRENVgwTmRpN0J4WWJKMll6V1pGYjJoNkE?oc=5",
-      "outcome": "Failed",
-      "phase": "Phase 3",
-      "significance": "Missed primary",
       "target": "",
       "moa": ""
     }
