@@ -1,6 +1,13 @@
 {
-  "generated": "2027-01-01T16:08:13+00:00",
+  "generated": "2027-01-02T14:51:04+00:00",
   "items": [
+    {
+      "date": "2027-01-01",
+      "headline": "UK Biobank Study Links Widespread Pain Signatures to Arthritis, Depression - Bioengineer.org",
+      "source": "Bioengineer.org",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObVNueVktMzBqWVptSFo3bFZndnBvVHRJZFBnSU1uTVhpUnBzZU9uYTlqejU4SGhTWTE2NzlVb1cwZG5qb0ZhSTlHQ2JCYnRHZlZzeTltaUc3Q3ZsVFJMeWptZDJiRHZHTWZVZm5tdmNvMXZpMEVWZWdSWXlkeWNzYVBIbTVXcWpnMXlYTTQ0ekVRRHo0Q01JZ3VEVnZfeUk?oc=5",
+      "category": "Research"
+    },
     {
       "date": "2026-12-29",
       "headline": "UK Biobank Protein Study Finds Linear and Curved CAD Associations - Bioengineer.org",
@@ -563,8 +570,8 @@
     },
     {
       "date": "2026-11-04",
-      "headline": "Launch of the Nigerian National Cancer Biobank Network - IARC – INTERNATIONAL AGENCY FOR RESEARCH ON CANCER",
-      "source": "IARC – INTERNATIONAL AGENCY FOR RESEARCH ON CANCER",
+      "headline": "Launch of the Nigerian National Cancer Biobank Network - International Agency for Research on Cancer (IARC)",
+      "source": "International Agency for Research on Cancer (IARC)",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMmltSnBDak4xYWVVRDNHVUFCdE5NWFVVc2twMUtQZXZNaGlBa1VRUXRBMmRLeUp4Q3JSSTVCbVVEc0hFbERWN0xOVjVUc081TXl1UG1zS1IxQUNfMzNzWlZTeWxDa1Vlcmt0Vm40Q1h1MEZIZlRrRWd4U3EtQlpseFk5Rl9mYV9seDJZUmVySm0zTl82SzR4bXFTdw?oc=5",
       "category": "News"
     },
@@ -2093,13 +2100,6 @@
       "source": "CASRAI",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNT1NiVWNENlRnUndOQXV5cVFibFZKYVhmTTEtWHpHdEVucnB6RzhoZlJlV0hCSHlZZ1huckl1dUsyX25wa2tvWHF4RlJlR1pUX2tOVW1pNjNpdXFQM2hkT3YwSVJiRExwZDJ4djF2XzVyOGVwX19GclItSDQ5NGd6VzJVR1I?oc=5",
       "category": "Regulatory"
-    },
-    {
-      "date": "2026-07-23",
-      "headline": "Study Demonstrates Recall-by-Genotype in a Healthcare System Biobank, Advancing Precision Psychiatry | Newswise - Newswise",
-      "source": "Newswise",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPM2NMVzVJWk1XbVVOSkZKU2gwUGwyUUk5VFczVWFXM25FaEgyTDZ6NU9DV1phSkhqSWtfUWVHODBIVUR5YVhjb3kyRlVZUVFOcjBEa3R4V0s4RVZ3OTJqeUlYVHgwMFJBbW5rSk95YmhIY2czbkxlT1R6RTNERnJZY1UwbW1XZkdjZmpyS1prRENWQlZHdzZmM01rR2hFYVNtUjFTczVSTmpOVGJ0WkFRcjdYOU5OTExNR2cxS29VRGgyZVdFeko0ZG96NHVXUdIBzgFBVV95cUxPM2NMVzVJWk1XbVVOSkZKU2gwUGwyUUk5VFczVWFXM25FaEgyTDZ6NU9DV1phSkhqSWtfUWVHODBIVUR5YVhjb3kyRlVZUVFOcjBEa3R4V0s4RVZ3OTJqeUlYVHgwMFJBbW5rSk95YmhIY2czbkxlT1R6RTNERnJZY1UwbW1XZkdjZmpyS1prRENWQlZHdzZmM01rR2hFYVNtUjFTczVSTmpOVGJ0WkFRcjdYOU5OTExNR2cxS29VRGgyZVdFeko0ZG96NHVXUQ?oc=5",
-      "category": "Research"
     }
   ]
 }
